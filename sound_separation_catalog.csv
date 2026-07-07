@@ -1,0 +1,107 @@
+﻿arxiv_id,title,year,authors,venue,key_tech
+1907.01160,WHAM!: Extending Speech Separation to Noisy Environments,2019,,,场景: 语音分离
+1908.06593,Audio Query-Based Music Source Separation,2019,,,场景: 音乐源分离
+1909.01174,Demucs: Deep Extractor for Music Sources,2019,,,General
+2005.11262,LibriMix: An Open-Source Dataset for Generalizable Speech Separation,2020,,,场景: 语音分离
+2007.13975,Dual-Path Transformer Network: Direct Context-Aware Modeling for End-to-End Monaural Speech Separation,2020,,,"方法: Transformer; 场景: 语音分离, 单声道"
+2104.08506,Visually Guided Sound Source Separation and Localization Using Self-Supervised Motion Representations,2021,,,方法: Self-supervised
+2111.03600,Hybrid Spectrogram and Waveform Source Separation,2021,,,方法: 时频掩码
+2203.15147,Separate What You Describe: Language-Queried Audio Source Separation,2022,,,General
+2209.03952,TF-GridNet: Integrating Full- and Sub-Band Modeling for Speech Separation,2022,,,场景: 语音分离
+2209.15174,Music Source Separation with Band-Split RNN,2022,,,场景: 音乐源分离
+2212.07891,Zero-Shot Audio Source Separation through Query-Based Learning,2022,,,General
+2302.02257,Multi-Source Diffusion Models for Simultaneous Music Generation and Separation,2023,,,方法: Diffusion
+2305.07489,Benchmarks and leaderboards for sound demixing tasks,2023,,,General
+2305.07447,Universal source separation with weakly labelled data,2023,,,General
+2305.16932,A Neural State-Space Model Approach to Efficient Speech Separation,2023,,,场景: 语音分离; 优化: 轻量/低延迟
+2306.09382,Sound Demixing Challenge 2023 Music Demixing Track Technical Report: TFC-TDF-UNet v3,2023,,,General
+2307.15913,MoisesDB: A Dataset for Source Separation Beyond 4-Stems,2023,,,General
+2307.16516,SpatialNet: Extensively Learning Spatial Information for Multichannel Joint Speech Separation,2023,,,场景: 语音分离
+2308.06979,The Sound Demixing Challenge 2023 Music Demixing Track,2023,,,General
+2308.06981,The Sound Demixing Challenge 2023 Cinematic Demixing Track,2023,,,General
+2308.05037,Separate Anything You Describe,2023,,,General
+2308.10415,TokenSplit: Using Discrete Speech Representations for Direct Speech Separation and Recognition,2023,,,场景: 语音分离
+2310.03480,The ICASSP SP Cadenza Challenge: Music Demixing/Remixing for Hearing Aids,2023,,,General
+2310.01809,Mel-Band RoFormer for Music Source Separation,2023,,,场景: 音乐源分离
+2311.07345,Zero-Shot Duet Singing Voices Separation with Diffusion Models,2023,,,方法: Diffusion
+2401.08678,Sub-band and Full-band Interactive U-Net with DPRNN for Demixing Cross-talk Stereo Music,2024,,,General
+2401.00758,Music Source Separation with Band-Split RoPE Transformer,2024,,,方法: Transformer; 场景: 音乐源分离
+2403.18636,A Diffusion-Based Generative Equalizer for Music Restoration,2024,,,方法: Diffusion
+2406.05983,Separate and Reconstruct: Asymmetric Encoder-Decoder for Speech Separation,2024,,,场景: 语音分离
+2406.18747,A Stem-Agnostic Single-Decoder System for Music Source Separation Beyond Four Stems,2024,,,场景: 音乐源分离
+2407.01857,SpeakerBeam-SS: Real-time Target Speaker Extraction,2024,,,"场景: 目标说话人提取, 实时/流式"
+2407.04936,A Reference-Free Metric for Language-Queried Audio Source Separation,2024,,,General
+2407.09732,Speech Slytherin: Examining the Performance and Efficiency of Mamba for Speech Separation,2024,,,场景: 语音分离
+2407.16516,SpatialNet: Extensively Learning Spatial Information for Multichannel Joint Speech Separation,2024,,,场景: 语音分离
+2408.05037,Separate Anything You Describe (IEEE TASLP version),2024,,,General
+2408.07472,Unsupervised Blind Joint Dereverberation and Room Acoustics Estimation with Diffusion Models,2024,,,方法: Diffusion
+2408.08143,IIANet: An Intra-and Inter-Modality Attention Network for Audio-Visual Speech Separation,2024,,,场景: 语音分离
+2409.02615,USEF-TSE: Universal Speaker Embedding Free Target Speaker Extraction,2024,,,场景: 目标说话人提取
+2409.12528,SoundBeam meets M2D: Target Sound Extraction with Audio Foundation Model,2024,,,General
+2412.06965,Improving Music Source Separation with Diffusion and Flow Matching,2024,,,方法: Diffusion; 场景: 音乐源分离
+2501.02832,Samba-ASR: State-of-the-art Speech Recognition Leveraging Structured State-Space Models,2025,,,General
+2501.05959,Estimation and Restoration of Unknown Nonlinear Distortion Using Diffusion,2025,,,方法: Diffusion
+2501.14350,FireRedASR: Open-source Industrial-grade Mandarin Speech Recognition,2025,,,General
+2502.16611,Target Speaker Extraction through Comparing Noisy Positive and Negative Audio Enrollments,2025,,,场景: 目标说话人提取
+2502.20583,LiteASR: Efficient Automatic Speech Recognition with Low-Rank Approximation,2025,,,优化: 轻量/低延迟
+2503.00493,LLaSE-g1: Incentivizing Generalization Capability for LLaMA-Based Speech Enhancement,2025,,,General
+2503.12837,Mask2Flow-TSE: Two-Stage Target Speaker Extraction with Masking and Flow Matching,2026,,,方法: 时频掩码; 场景: 目标说话人提取
+2503.22088,Baseline Systems and Evaluation Metrics for Spatial Semantic Segmentation of Sound Scenes,2025,,,General
+2503.23762,UniSep: Universal Target Audio Separation with Language Models at Scale,2025,,,General
+2504.04751,Unsupervised Estimation of Nonlinear Audio Effects: Comparing Diffusion-Based and Adversarial Approaches,2025,,,"方法: Diffusion, Adversarial"
+2504.07402,Lauratse: Target Speaker Extraction Using Auto-Regressive Decoder-Only Language Models,2025,,,场景: 目标说话人提取
+2504.08801,Learnable Multi-Scale Wavelet Transformer: A Novel Alternative to Self-Attention,2025,,,方法: Transformer
+2504.16936,Multifaceted Evaluation of Audio-Visual Capability for MLLMs,2025,,,General
+2504.17782,Unleashing the Power of Natural Audio Featuring Multiple Sound Sources,2025,,,General
+2504.18501,Audio-Visual Target Speaker Extraction with Reverse Selective Auditory Attention,2024,,,场景: 目标说话人提取
+2504.19605,A Comparative Study on Positional Encoding for Time-frequency Domain Dual-path Transformer-based Source Separation,2025,,,"方法: 时频掩码, Transformer"
+2505.05114,Listen to Extract: Onset-Prompted Target Speaker Extraction,2025,,,场景: 目标说话人提取
+2505.05657,ArrayDPS: Unsupervised Blind Speech Separation with a Diffusion Prior,2025,,,方法: Diffusion; 场景: 语音分离
+2505.07631,Is MixIT Really Unsuitable for Correlated Sources? Exploring MixIT for Unsupervised Pre-training in Music Source Separation,2025,,,场景: 音乐源分离
+2505.11286,Adaptive Diagonal Loading Using Krylov Subspaces for Robust Beamforming,2025,,,General
+2505.12079,SepPrune: Structured Pruning for Efficient Deep Speech Separation,2025,,,场景: 语音分离; 优化: 轻量/低延迟
+2505.15417,AnyEnhance: A Unified Generative Model with Prompt-Guidance and Self-Critic for Voice Enhancement,2025,,,General
+2505.15969,All-In-One Metrical And Functional Structure Analysis With Neighborhood Attentions on Demixed Audio,2023,,,General
+2505.19314,SoloSpeech: Enhancing Intelligibility and Quality in Target Speech Extraction,2025,,,General
+2505.19476,FlowSE: Efficient and High-Quality Speech Enhancement via Flow Matching,2025,,,优化: 轻量/低延迟
+2505.21805,An Investigation on Speaker Augmentation for End-to-End Speaker Extraction,2025,,,General
+2505.21827,Music Source Restoration: A New Challenge,2025,,,General
+2505.23625,ZeroSep: separate anything in audio with zero training,2025,,,General
+2506.02858,DGMO: Training-Free Audio Source Separation Through Diffusion-Guided Mask Optimization,2025,,,方法: Diffusion
+2506.06689,A Fast and Lightweight Model for Causal Audio-Visual Speech Separation,2025,,,"场景: 语音分离, 实时/流式; 优化: 轻量/低延迟"
+2506.10676,Description and Discussion on DCASE2025 Challenge Task 4,2025,,,General
+2506.19398,ClearerVoice-Studio: Bridging Advanced Speech Processing Research and Practical Deployment,2025,,,General
+2507.01857,SpeakerBeam-SS: Real-time Target Speaker Extraction with Lightweight Conv-TasNet,2025,,,"场景: 目标说话人提取, 实时/流式; 优化: 轻量/低延迟"
+2507.20926,End-to-End DOA-Guided Speech Extraction in Noisy Multi-Talker Scenarios,2025,,,General
+2508.02071,Unsupervised Multi-channel Speech Dereverberation via Diffusion,2025,,,方法: Diffusion; 场景: 多通道
+2508.03448,SonicMaster: Towards Controllable All-in-One Music Restoration and Mastering,2025,,,General
+2508.10830,"Advances in Speech Separation: Techniques, Challenges, and Future Trends",2025,,,场景: 语音分离
+2508.19528,FLASepformer: Efficient Speech Separation with Gated Focused Linear Attention Transformer,2025,,,方法: Transformer; 场景: 语音分离; 优化: 轻量/低延迟
+2509.13741,Self-Guided Target Sound Extraction and Classification,2025,,,General
+2509.14379,Diffusion-based Unsupervised Audio-Visual Speech Separation,2025,,,方法: Diffusion; 场景: 语音分离
+2509.15899,Sound Separation and Classification with Object and Semantic Guidance,2025,,,General
+2509.16715,QASTAnet: A DNN-based Quality Metric for Spatial Audio,2025,,,General
+2509.17247,DeepASA: An Object-Oriented One-for-All Network for Auditory Scene Analysis,2025,,,General
+2509.23610,Dolphin: Efficient Audio-Visual Speech Separation with Discrete Lip Semantics,2025,,,场景: 语音分离; 优化: 轻量/低延迟
+2509.24708,SenSE: Semantic-Aware High-Fidelity Universal Speech Enhancement,2025,,,General
+2509.26580,Source Separation for A Cappella Music,2025,,,General
+2510.09065,MMAudioSep: Taming Video-to-Audio Generative Model for Sound Separation,2025,,,General
+2510.10509,MARS-Sep: Multimodal-Aligned Reinforced Sound Separation,2025,,,General
+2510.10995,MSRBench: A Benchmarking Dataset for Music Source Restoration,2025,,,General
+2510.25745,Efficient Vocal Source Separation Through Windowed Sink Attention,2025,,,优化: 轻量/低延迟
+2512.04945,TripleC Learning and Lightweight Speech Enhancement for Multi-Condition Target Speech Extraction,2025,,,优化: 轻量/低延迟
+2512.18099,SAM Audio: Segment Anything in Audio,2025,,,General
+2601.04343,Summary of the Inaugural Music Source Restoration Challenge,2026,,,General
+2601.16603,Omni-directional Attention Mechanism Based on Mamba for Speech Separation,2026,,,场景: 语音分离
+2601.19533,SLM-SS: Speech Language Model for Generative Speech Separation,2026,,,场景: 语音分离
+2601.19702,Musical Source Separation Bake-off: Quality Metrics with Human Perception,2026,,,General
+2601.22504,CLASS-AWARE PERMUTATION-INVARIANT SIGNAL-TO-DISTORTION RATIO FOR SEMANTIC SEGMENTATION OF SOUND SCENE,2026,,,General
+2601.22599,A Semantically Consistent Dataset for Query-Based Universal Sound Separation,2026,,,General
+2602.01394,SSNAPS: Audio-Visual Separation of Speech and Background Noise with Diffusion,2026,,,方法: Diffusion
+2602.08671,Input-Adaptive Spectral Feature Compression by Sequence Modeling for Source Separation,2026,,,General
+2602.09042,The SJTU X-LANCE Lab System for MSR Challenge 2025,2026,,,General
+2602.19825,DTT-BSR: GAN-Based DTTNet with RoPE Transformer Enhancement for Music Source Restoration,2026,,,"方法: Transformer, Adversarial"
+2603.09187,Music Source Separation Based on a Lightweight Deep Learning Framework (DTTNet),2026,,,方法: 神经网络; 场景: 音乐源分离; 优化: 轻量/低延迟
+2603.12837,Mask2Flow-TSE: Two-Stage Target Speaker Extraction with Masking and Flow Matching,2026,,,方法: 时频掩码; 场景: 目标说话人提取
+2604.01120,Diff-VS: Efficient Audio-Aware Diffusion U-Net for Vocals Separation,2026,,,方法: Diffusion; 优化: 轻量/低延迟
+2604.04973,StrADiff: Structured Source-Wise Adaptive Diffusion for Blind Source Separation,2026,,,方法: Diffusion

@@ -1,0 +1,103 @@
+﻿arxiv_id,title,year,authors,venue,key_tech
+2005.07143,"ECAPA-TDNN: Emphasized Channel Attention, Propagation and Aggregation in TDNN Based Speaker Veriﬁcation Brecht Desplanques, Jenthe Thienpondt, Kris Demuynck",2020,"Brecht Desplanques, Jenthe Thienpondt, Kris Demuynck",,方法: ECAPA-TDNN
+2202.05407,Liquid Time Crystals,2022,"Optical Sciences Centre, Swinburne University of Technology, Melbourne, Australia",,General
+2205.14294,Deep Representation Decomposition for Rate-Invariant Speaker Verification,2022,,,任务: 说话人验证
+2308.02160,Speaker Diarization of Scripted Audiovisual Content,2023,,,任务: 说话人分割; 场景: 多模态
+2309.10674,"USED: Universal Speaker Extraction and Junyi Ao, Mehmet Sinan Yıldırım, Ruijie Tao, Meng Ge, Shuai Wang, Member, IEEE, Yanmin Qian, Senior Member, IEEE, Haizhou Li, Fellow, IEEE",2023,"Junyi Ao, Mehmet Sinan Yıldırım, Ruijie Tao, Meng Ge, Shuai Wang, Member, IEEE, Yanmin Qian, Senior",,General
+2406.14464,A Review of Common Online Speaker Diarization 1st Roman Aperdannier Faculty of Business,2024,,,任务: 说话人分割
+2407.12743,"TalTech-IRIT-LIS Speaker and Language Diarization Systems for DISPLACE 2024 Joonas Kalda1, Tanel Alum¨ae1, Martin Lebourdais2,",2024,"Joonas Kalda, Tanel Alum¨ae, Martin Lebourdais",,任务: 说话人分割
+2409.14476,Origin of Black Hole Spin in Lower-Mass-Gap Black Hole-Neutron Star Mergers,2024,"Ying Qin, Zhen-Han-Tao Wang, Georges Meynet, , Rui-Chong Hu, , Chengjie Fu, Xin-Wen Shu, Zi-Yuan",,General
+2411.10828,Memory-Efficient Training for Text-Dependent SV with Independent Pre-trained Models Seyed Ali Farokh,2024,Verification Challenge (TdSV) . Conven-,,General
+2501.05729,"JOURNAL OF LATEX CLASS FILES, VOL. 14, NO. 8, AUGUST 2015 1 ExPO: Explainable Phonetic Trait-Oriented Network for Speaker Verification",2025,"Yi Ma, Student Member, IEEE, Shuai Wang, Member, IEEE, Tianchi Liu, Student Member, IEEE, Haizhou Li",,任务: 说话人验证
+2501.17893,Language Modelling for Speaker Diarization in Telephonic Interviews,2025,,,任务: 说话人分割
+2501.06282,MinMo: A Multimodal Large Language Model for Seamless Voice Interaction FunAudioLLM Team,2025,"Tongyi Lab, Alibaba Group",,General
+2502.06012,Speaker Embedding Informed Audiovisual Active Speaker Detection for Egocentric Recordings,2025,,,场景: 多模态
+2502.11094,"SYNCSPEECH: EFFICIENT AND LOW-LA TENCY TEXT-TO-SPEECH BASED ON TEMPORAL MASKED TRANSFORMER Zhengyan Sheng1, Zhihao Du2, Shiliang Zhang2, Zhijie Yan2, Liping Chen1∗",2025,"Zhengyan Sheng, Zhihao Du, Shiliang Zhang, Zhijie Yan, Liping Chen∗",,General
+2503.10446,"WHISPER SPEAKER IDENTIFICATION: LEVERAGING PRE-TRAINED MULTILINGUAL TRANSFORMERS FOR ROBUST SPEAKER EMBEDDINGS Jakaria Islam Emon1, Md Abu Salek 1, Kazi Tamanna Alam2",2025,"Jakaria Islam Emon, Md Abu Salek, Kazi Tamanna Alam",,任务: 说话人辨识; 场景: 跨语言
+2504.18950,"Speaker Retrieval in the Wild: Challenges, Effectiveness and Robustness Erfan Loweimi (Member, IEEE) , Mengjie Qian (Member, IEEE) , Kate Knill (Senior Member, IEEE) ,",2025,"Erfan Loweimi (Member, IEEE), Mengjie Qian (Member, IEEE), Kate Knill (Senior Member, IEEE)",,General
+2504.20629,"AlignDiT: Multimodal Aligned Diffusion Transformer for Synchronized Speech Generation Daejeon, Republic of Korea",2025,,,General
+2505.01263,FlowDubber: Movie Dubbing with LLM-based Semantic-aware Learning and Flow Matching based Voice Enhancing Chinese Academy of Sciences &,2025,Jiadong Pan,,General
+2505.03228,MGFF-TDNN: A Multi-Granularity Feature Fusion TDNN Model with Depth-Wise Separable Module for Speaker Verification,2025,"Information Technology Co., Ltd.",,任务: 说话人验证; 方法: ECAPA-TDNN
+2505.13971,"The Multimodal Information Based Speech Processing (MISP) 2025 Challenge: Audio-Visual Diarization and Recognition Ming Gao1, Shilong Wu1, Hang Chen1, Jun Du1,∗, Chin-Hui Lee2, Shinji Watanabe3, Jingdong",2025,The Multimodal Information Based Speech Processing (MISP),,任务: 说话人分割; 场景: 多模态
+2505.14910,TCSinger 2: Customizable Multilingual Zero-shot Singing V oice Synthesis Yu Zhang* Wenxiang Guo* Changhao Pan* Dongyu Yao Zhiyuan Zhu Ziyue Jiang Yuhan Wang Tao Jin Zhou Zhao †,2025,Yu Zhang Wenxiang Guo Changhao Pan Dongyu Yao,,场景: 跨语言
+2505.16387,"Multi-Channel Sequence-to-Sequence Neural Diarization: Experimental Results for The MISP 2025 Challenge Ming Cheng1, Fei Su1, Cancan Li1, Juan Liu1,2, Ming Li1,3",2025,"Ming Cheng, Fei Su, Cancan Li, Juan Liu, , Ming Li, ",,任务: 说话人分割
+2505.17589,"CosyV oice 3: Towards In-the-wild Speech Generation via Scaling-up and Post-training Zhihao Du, Changfeng Gao, Yuxuan Wang, Fan Yu, Tianyu Zhao, Hao Wang, Xiang Lv, Hui",2025,"Zhihao Du, Changfeng Gao, Yuxuan Wang, Fan Yu, Tianyu Zhao, Hao Wang, Xiang Lv, Hui",,General
+2505.18273,"ATMM-SAGA: Alternating Training for Multi-Module with Score-Aware Gated Attention SASV system Amro Asali1, Yehuda Ben-Shimol1, Itshak Lapidot2,3",2025,"Amro Asali, Yehuda Ben-Shimol, Itshak Lapidot, ",,General
+2505.22013,"Overlap-Adaptive Hybrid Speaker Diarization and ASR-Aware Observation Addition for MISP 2025 Challenge Shangkun Huang1∗, Yuxuan Du1∗, Jingwen Yang1, Dejun Zhang1, Xupeng Jia1, Jing Deng1, Jintao",2025,"Shangkun Huang∗, Yuxuan Du∗, Jingwen Yang, Dejun Zhang, Xupeng Jia, Jing Deng, Jintao",,任务: 说话人分割
+2505.23036,Diarization paper moved from ASR,2025,,,任务: 说话人分割
+2505.16387,"Multi-Channel Sequence-to-Sequence Neural Diarization: Experimental Results for The MISP 2025 Challenge Ming Cheng1, Fei Su1, Cancan Li1, Juan Liu1,2, Ming Li1,3",2025,"Ming Cheng, Fei Su, Cancan Li, Juan Liu, , Ming Li, ",,任务: 说话人分割
+2506.01020,"DS-TTS: Zero-Shot Speaker Style Adaptation from V oice Clips via Dynamic Dual-Style Feature Ming Meng, Ziyi Yang, Jian Yang, Zhenjie Su, Yonggui Zhu, Zhaoxin Fan,",2025,"Ming Meng, Ziyi Yang, Jian Yang, Zhenjie Su, Yonggui Zhu, Zhaoxin Fan",,General
+2506.02621,Cross-attention and Self-attention for Audio-visual Speaker Diarization in MISP-Meeting Challenge,2025,,,任务: 说话人分割; 场景: 多模态
+2506.05796,Diarization-Aware Multi-Speaker Automatic Speech Recognition via Large Language Models,2025,,,任务: 说话人分割
+2507.03887,Traceable TTS: Toward Watermark-Free TTS with Strong yuxiangzhao@sjtu.edu.cn,2025,,,General
+2507.12743,Invariance Guarantees using Continuously Parametrized Control Barrier Functions,2027,"Inkyu Jang, H. Jin Kim",,General
+2508.05554,"SPGISpeech 2.0: Transcribed multi-speaker financial audio for speaker-tagged Raymond Grossman1, Taejin Park2, Kunal Dhawan2, Andrew Titus1, Sophia Zhi1, Yulia Shchadilova1, Weiqing Wang2, Jagadeesh Balam2, Boris Ginsburg2",2025,"Raymond Grossman, Taejin Park, Kunal Dhawan, Andrew Titus, Sophia Zhi, Yulia Shchadilova",,General
+2508.06372,"SpeakerLM: End-to-End Versatile Speaker Diarization and Recognition with Multimodal Large Language Models Han Yin*, Yafeng Chen*, Chong Deng, Luyao Cheng, Hui Wang,",2025,"Han Yin, Yafeng Chen, Chong Deng, Luyao Cheng, Hui Wang",,任务: 说话人分割
+2509.06656,"Group Effect Enhanced Generative Adversarial Imitation Learning for Individual Travel Behavior Modeling under Incentives Yuanyuan Wu1, Zhenlin Qin1, Leizhen Wang1, Xiaolei Ma1, Zhenliang Ma1,",2025,"Yuanyuan Wu, Zhenlin Qin, Leizhen Wang, Xiaolei Ma, Zhenliang Ma",,方法: Adversarial
+2509.09631,"DiFlow-TTS: Compact and Low-Latency Zero-Shot Text-to-Speech with Discrete Flow Matching Ngoc-Son Nguyen1, Thanh V . T. Tran1, Hieu-Nghia Huynh-Nguyen1, Truong-Son Hy2, Van Nguyen1,†",2025,"Index Terms: text-to-speech synthesis, discrete flow matching",,General
+2509.24391,Preprint. Under review. UNIFLOW-AUDIO: UNIFIEDFLOWMATCHING FOR AUDIOGENERATION FROMOMNI-MODALITIES,2025,"Xuenan Xu, , ∗, Jiahao Mei, , ∗, Zihao Zheng, , Ye Tao, , Zeyu Xie, Yaoyun Zhang",,General
+2509.24650,VoxCPM: Tokenizer-Free TTS for Context-Aware Speech Generation and True-to-Life Voice Cloning,2025,,,General
+2509.24781,"SeaPO: Strategic Error Amplification for Robust Preference Optimization of Large Language Models Jun Rao1, Yunjie Liao1, Xuebo Liu 1*, Zepeng Lin1,",2025,"Jun Rao, Yunjie Liao, Xuebo Liu, Zepeng Lin",,General
+2509.26514,BATONVOICE: AnOperationalistFramework for Controllable TTS BATONVOICE: AnOperationalistFramework for Enhancing Con- trollable Speech Synthesis with Linguistic Intelligence from LLMs,2025,"Yue Wang, , Ruotian Ma, Xingyu Chen, Zhengliang Shi, Wanshun Chen, Huang Liu",,General
+2509.18377,"Interactive In-Meeting Speaker Correction with Human Xinlu He1, Yiwen Guan 1, Badrivishal Paurana 1, Pitipat Kongsomjit 1,Zilin Dai 1,Jacob Whitehill 1",2025,"Xinlu He, Yiwen Guan, Badrivishal Paurana",,General
+2510.03723,Adapting Diarization-Conditioned Whisper for End-to-End Multi-Talker Speech Recognition,2025,,,任务: 说话人分割
+2510.06927,Position: Towards Responsible Evaluation for Text-to-Speech Recent advances in text-to-speech (TTS) tech- nology have enabled systems to generate speech,2025,Yifan Yang  Hui Wang   Bing Han  Shujie Liu  Jinyu Li  Yong Qin Xie Chen,,General
+2510.04213,"ENHANCING SPEAKER VERIFICATION WITH W2V-BERT 2.0 AND KNOWLEDGE DISTILLATION GUIDED STRUCTURED PRUNING Ze Li1,3, Ming Cheng 1,3, Ming Li 2,3†",2025,"Ze Li, , Ming Cheng, , Ming Li, ",,任务: 说话人验证
+2601.02914,"Vulnerabilities of Audio-Based Biometric Authentication Systems Against Deepfake Speech Synthesis Mengze Hong1, Di Jiang1*, Zeying Xie2, Weiwei Zhao2",2026,"Mengze Hong, Di Jiang, Zeying Xie, Weiwei Zhao",,任务: 防伪/深度伪造检测
+2601.03712,"TellWhisper: Tell Whisper Who Speaks When Yifan Hu1,2, Peiji Yang2, Zhisheng Wang2, Yicheng Zhong2, Rui Liu1* 2 Tencent Technology Co.Ltd, Shenzhen, Guangdong, China",2026,"Yifan Hu, , Peiji Yang, Zhisheng Wang, Yicheng Zhong, Rui Liu",,General
+2601.06896,TagSpeech: End-to-End Multi-Speaker ASR and Diarization with Fine-Grained Temporal Grounding,2026,,,任务: 说话人分割
+2601.19194,Diarization paper moved from ASR,2026,,,任务: 说话人分割
+2603.14033,What Counts as Real? Speech Restoration and Voice Quality Conversion Pose New Challenges to Deepfake Detection,2026,,,任务: 防伪/深度伪造检测
+2603.16966,"CineSRD: Leveraging Visual, Acoustic, and Linguistic Cues for Open-World Visual Media Speaker Diarization",2026,,,任务: 说话人分割; 场景: 多模态
+2603.20165,Audio Avatar Fingerprinting: An Approach for Authorized Use of Voice Cloning in the Era of Synthetic Audio Candice R. Gerstner,2026,"Research Directorate, AI Security Center",,General
+2603.21664,"HumanOmni-Speaker: Identifying Who said What Detao Bai1, Shimin Yao1, Weixuan Chen1, Zhiheng Ma2, Xihan Wei1, Jingren Zhou1 While Omni-modal Large Language Models have made strides in joint sensory",2026,"Detao Bai, Shimin Yao, Weixuan Chen, Zhiheng Ma, Xihan Wei, Jingren Zhou",,General
+2603.21875,Disentangling Speaker Traits for Deepfake Source Verification via Chebyshev Polynomial and Riemannian Metric Learning,2026,,,任务: 防伪/深度伪造检测
+2604.26136,"One Voice, Many Tongues: Cross-Lingual Voice Cloning for Scientific Speech",2026,,,场景: 跨语言
+2604.22467,DM-ASR: Diarization-aware Multi-speaker ASR with Large ming.cheng@whu.edu.cn wesleyzhu@tencent.com,2026,"Tencent Ethereal Audio Lab, Tencent",,任务: 说话人分割
+2605.27062,FalAR: A Large-scale Speaker-Annotated European Portuguese Speech Corpus of Parliamentary Sessions,2026,"Francisco Teixeira, Carlos Carvalho, Mariana Julião",,General
+2606.01909,Echo: A Joint-Embedding Predictive Architecture for Speaker Diarization and Speech Recognition in a Shared Latent Space,2026,Louis Mouchon,,任务: 说话人分割
+2606.02185,Breaking the Pair: Evaluating Dyadic Interaction via Speaker Switching,2026,"Nishchay Nilabh, Neeraj Kumar Sharma",,General
+2606.02400,SoulX-Transcriber: A Robust End-to-End Framework for Multi-Speaker Speech Transcription,2026,"Yuhang Dai, Haopeng Lin, Zhennan Lin",,General
+2606.03283,SpeakerCard-1M: An Evidence-Grounded Speaker Card Corpus for In-the-Wild Speaker Verification,2026,"Junyi Peng, Oldřich Plchot, Xiao Song",,任务: 说话人验证
+2606.05739,Do speech foundation models perceive speaker similarity as humans do?,2026,"Minoru Kishi, Hayato Yagi, Shinnosuke Takamichi",,General
+2606.06211,FiLM-Based Speaker Conditioning of a SpeechLLM for Pathological Speech Recognition,2026,"Fernando López, Santosh Kesiraju, Jordi Luque",,General
+2606.06740,Multilingual Multi-Speaker Unit Vocoders: A Systematic Analysis of Discrete Speech Representations,2026,"Naman Kothari, Arjun Gangwar, Adarsh Arigala",,场景: 跨语言
+2606.06795,BiEAR: A Human Auditory-Inspired Adaptive Binaural Front-end for Multi-Speaker Localisation and Distance Estimation,2026,"Hanyu Meng, Eliathamby Ambikairajah, Vidhyasaharan Sethu",,General
+2606.07210,A Large-Scale Per-Speaker Analysis of Re-identification Risk in Speech Anonymization,2026,"Orane Dufour, Paul Magron, Mickael Rouvier",,General
+2606.08078,On Low-Bit Quantization Errors in Speaker Verification: Diagnostic and Mitigation,2026,"Hugo Leguillier, Driss Matrouf, Guillaume Lechien",,任务: 说话人验证
+2606.08087,Assessing the Energy and Carbon Emissions of Neural Speaker Verification Model in Training and Inference,2026,"Hugo Leguillier, Driss Matrouf, Guillaume Lechien",,任务: 说话人验证
+2606.08505,Fast and Robust On-Device Speaker Diarization: Relative Minimum Cluster Size for Stride-Accelerated Pipelines,2026,Fumiaki Yamaguchi,,任务: 说话人分割
+2606.08678,Speaker-Invariant Representation Learning for Spoofing Detection via Gradient Reversal and A Variational Information Bottleneck,2026,"Anh-Tuan Dao, Driss Matrouf, Mickael Rouvier",,任务: 防伪/深度伪造检测
+2606.09553,"OpenBibleTTS: Large-Scale Speech Resources and TTS Models for Low-Resource Languages David Guzmán1,2 Luel Hagos Beyene3,4* Jesujoba Oluwadara Alabi5",2026,"David Guzmán, Luel Hagos Beyene, Jesujoba Oluwadara Alabi",,General
+2606.10213,Automated Pronunciation Evaluation for Korean Toddler Speech using Speech Diarization and Self-Supervised Learning,2026,"Diane Myung-kyung Woodbridge, Jee Hyun Suh",,任务: 说话人分割; 方法: Self-supervised
+2606.10654,Speaker Group Encoding in Self-supervised Speech Recognition Models,2026,"Felix Herron, Solange Rossato Alexandre Allauzen, Benoit Favre",,方法: Self-supervised
+2606.11795,Tight Boundary Prediction in Speaker Diarization Using Causal-Anticausal Consistency,2026,"Shota Horiguchi, Marc Delcroix, Naohiro Tawara",,任务: 说话人分割
+2606.12495,Missing-Token Prompted Reliability-Aware Fusion for Robust Polyglot Speaker Identification,2026,"Peng Jia, Li Dai, Jia Li",,任务: 说话人辨识
+2606.13095,Balancing ASR and diarization in end-to-end LLMs for multi-talker speech recognition,2026,"Naijun Zheng, Yuke Lin, Sanli Tian",,任务: 说话人分割
+2606.13712,Multimodal Speaker Identification in Classroom Environments,2026,"Michael L. Chrzan, Meghavarshini Krishnaswamy, Robert Gibboni",,任务: 说话人辨识
+2606.14030,Efficiency-Performance Trade-offs in Neural Speaker Diarization via Structured Pruning and Low-Bit Quantization,2026,"Rishit Chatterjee, Tahiya Chowdhury",,任务: 说话人分割
+2606.14091,Who Spoke When in Multi-Conversation: Target Speaker Tagging Task and Benchmark,2026,"Minjae Lee, Hee-Soo Heo, Youngki Kwon",,General
+2606.14321,MaskedFOP: Polyglot Speaker Identification under Missing Visual Modality via Cascaded Graph Label Propagation,2026,"Ayoub Elkhouzari, Youssef Iraqi, Loubna Mekouar",,任务: 说话人辨识; 场景: 多模态
+2606.15267,Dynamic Prosody Prediction in LLM-based TTS for Improving Speaker Similarity,2026,"Zhenwei Mou, Liping Chen, Yajun Hu",,General
+2606.15313,DDPO-VC: Speaker De-Identification via Diffusion Denoising Policy Optimization,2026,"Liming Wang, Cody Karjadi, Rhoda Au",,General
+2606.16115,Stabilizing Short Duration Speaker Verification through Neural Re-scoring with Hybrid Enrollment,2026,"Zhiqi Ai, Han Cheng, Shiyi Mu",,任务: 说话人验证
+2606.16539,Decoding while Adapting: Zero-Shot Online Speaker Adaptation via Audio-Textual Prompts for Elderly Speech Recognition,2026,"Chengxi Deng, Xurong Xie, Shujie Hu",,General
+2606.16546,Confidence Score Guided Incremental and Speaker Adaptive Pseudo-Labeling for Semi-Supervised Elderly Speech Recognition,2026,"Chengxi Deng, Xurong Xie, Shujie Hu",,General
+2606.17258,Single frequency filtering based multi-speaker direction of arrival estimation from stereo recordings,2026,"Sushmita Thakallapalli, Sudarsana Reddy Kadiri, Nilesh Madhu",,General
+2606.17416,L-Proto: Language-Aware Episodic Prototypical Training for Multilingual Speaker Verification,2026,"Hyung-Seok Oh, Deok-Hyeon Cho, Seung-Bin Kim",,任务: 说话人验证; 场景: 跨语言
+2606.17542,"Evaluating Large Language Models Abilities for Addressee, Turn-change, and Next Speaker Prediction in Meetings",2026,"Ryo Fukuda, Takatomo Kano, Siddhant Arora",,General
+2606.18134,Grounding Spoken LLMs in Multi-Speaker Audio via Diarization Conditioning,2026,"Alexander Polok, Samuele Cornell, Sathvik Udupa",,任务: 说话人分割
+2606.19325,Reference-Driven Multi-Speaker Audio Scene Generation from In-the-Wild Priors,2026,"Michael Finkelson, Daniel Segal, Eitan Richardson",,General
+2606.19974,Interpreting Content and Speaker Characteristics in Factorised Self-Supervised Subspaces,2026,"Kyle Janse van Rensburg, Herman Kamper",,方法: Self-supervised
+2606.20106,Personalized Keyword Spotting for User-Defined Keywords Leveraging Text-Independent Speaker Verification,2026,"Ming-Hsiang Hu, Kuan-Tang Huang, Chien-Chun Wang",,任务: 说话人验证
+2606.20218,Zero-VC: Zero-Lookahead Streaming Voice Conversion via Speaker Anonymization,2026,"Yudong Li, Zihao Fang, Junwen Qiu",,General
+2606.20478,Beyond Speaker Independence: Evaluating Cross-Lingual Acoustic-to-Articulatory Inversion Across Finnish and Russian,2026,"Ruchi Pandey, Tomi Kinnunen",,场景: 跨语言
+2606.21157,SDP-Codec: A Speaker-Decoupled Speech Codec with Pitch Injection for Low-Bitrate Coding and Zero-Shot Voice Conversion,2026,"Hounsu Kim, Juhan Nam",,General
+2606.21215,Speaker Identity in Non-Verbal Vocalizations: Conditional Distillation and Mixture of Experts Approach,2026,"Tzu-Chieh Wei, Yi-Cheng Lin, Huang-Cheng Chou",,General
+2606.21305,LISE : Listenable Interpretable Speaker Embeddings,2026,"Xiaoliang Wu, Chongxin Gan, Ke Liu",,General
+2606.21979,Toward Open-Set Speaker Attribute Prediction with Keyword-Appended LLM Embeddings,2026,"Byoungjun So, Jaejun Lee, Kyogu Lee",,场景: 开放集
+2606.22369,Kiwano: A Cutting-Edge Open-Source Toolkit for Speaker Verification,2026,"Mickael Rouvier, Pierre Michel Bousquet",,任务: 说话人验证
+2606.22868,MSU-Bench: Towards Speaker-Centric Understanding in Conversational Multi-Speaker Scenarios,2026,"Zhaokai Sun, Shuai Wang, Zhennan Lin",,General
+2606.22901,Explainable AI in Speaker Recognition -- Attention Map Visualisation and Evaluation,2026,"Yanze Xu, Mark D. Plumbley, Wenwu Wang",,任务: 说话人验证; 场景: 多模态
+2606.24066,VieSpeaker: A Large-Scale Vietnamese Speaker Recognition Dataset Beyond Visual Dependency,2026,"Viet Hoang Pham, Tran Trung Nguyen, Bao Thu Ho",,任务: 说话人验证; 场景: 多模态
+2606.24528,SphereVBx: Spherical Variational Bayes Clustering for Simplified EEND-VC Diarization,2026,"Petr Pálka, Jiangyu Han, Prachi Singh",,任务: 说话人分割

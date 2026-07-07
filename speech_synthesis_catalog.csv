@@ -1,0 +1,103 @@
+﻿arxiv_id,title,year,authors,venue,key_tech
+2010.05646,HiFi-GAN: Generative Adversarial Networks for Efficient and High Fidelity Speech Synthesis,2020,,,模型架构: GAN/Flow; 方法: GAN-based; 优化: 轻量/实时
+2206.04658,BigVGAN: A Universal Neural Vocoder with Large-Scale Training,2022,,,"模型架构: GAN/Flow, Neural Vocoder; 方法: GAN-based; 任务/特征: 歌声合成"
+2301.02111,Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers Chengyi Wang∗ Sanyuan Chen∗ Yu Wu∗ Ziqiang Zhang Long Zhou Shujie Liu,2023,,,任务/特征: Zero-shot
+2303.03926,Speak Foreign Languages with Y our Own V oice: Cross-Lingual Neural Codec Language Modeling Ziqiang Zhang∗ Long Zhou∗ Chengyi Wang Sanyuan Chen Yu Wu Shujie Liu,2023,,,General
+2306.07691,StyleTTS 2: Towards Human-Level Text-to-Speech through Style Diffusion and Adversarial Training with Large Speech Language Models,2023,,,模型架构: Diffusion; 任务/特征: 情感/表现力
+2306.15687,Voicebox: Text-Guided Multilingual Universal Speech Generation at Scale Matthew Le∗ Apoorv Vyas∗ Bowen Shi∗ Brian Karrer∗ Leda Sari Rashel Moritz,2023,Mary Williamson Vimal Manohar Yossi Adi  Jay Mahadeokar Wei-Ning Hsu ∗,,模型架构: Voicebox
+2312.01479,"OpenVoice: Versatile Instant Voice Cloning MIT & MyShell.ai We introduce OpenV oice, a versatile instant voice cloning approach that requires",2023,,,任务/特征: Voice Cloning
+2401.00758,Magnon Damping Minimum and Logarithmic Scaling in a Kondo-Heisenberg Model,2024,"Magnon Damping Minimum, Logarithmic Scaling in a Kondo-Heisenberg Model",,General
+2402.08093,BASE TTS: Lessons from building a billion-parameter Text-to-Speech model on 100K hours of data Mateusz Łajszczak ∗ Guillermo Cámbara∗ Yang Li∗ Fatih Beyhan∗,2024,,,General
+2402.12786,"Advancing Large Language Models to Capture Varied Speaking Styles and Respond Properly in Spoken Conversations Guan-Ting Lin, Cheng-Han Chiang, Hung-yi Lee",2024,National Taiwan University,,任务/特征: 情感/表现力
+2403.16973,VoiceCraft: Zero-Shot Speech Editing and Text-to-Speech in the Wild,2024,,,任务/特征: Zero-shot
+2406.04904,XTTS: a Massively Multilingual Zero-Shot Text-to-Speech Model,2024,,,任务/特征: Zero-shot
+2406.05551,Autoregressive Diffusion Transformer for Text-to-Speech Synthesis,2024,,,"模型架构: Diffusion, Transformer; 方法: Autoregressive"
+2406.07855,VALL-E R: Robust and Efficient Zero-Shot Text-to-Speech Synthesis via Monotonic Alignment,2024,,,模型架构: VALL-E; 任务/特征: Zero-shot; 优化: 轻量/实时
+2406.02430,"Seed-TTS: A Family of High-Quality Versatile Speech Generation Models Seed Team, ByteDance∗",2024,"Seed Team, ByteDance∗",,General
+2406.05370,VALL-E 2: Neural Codec Language Models are Human Parity Zero-Shot Text to Speech Synthesizers Sanyuan Chen† Shujie Liu‡ Long Zhou Yanqing Liu Xu Tan,2024,Sanyuan Chen Shujie Liu Long Zhou Yanqing Liu Xu Tan,,模型架构: VALL-E; 任务/特征: Zero-shot
+2406.18088,LLM-Driven Multimodal Opinion Expression Identification,2024,"Bonian Jia, ∗, Huiyao Chen, ∗, Yueheng Sun, , Meishan Zhang, Min Zhang",,General
+2407.08551,Autoregressive Speech Synthesis without Vector Quantization,2024,,,方法: Autoregressive
+2407.05407,"CosyVoice: A Scalable Multilingual Zero-shot Text-to-speech Synthesizer based on Supervised Semantic Tokens Zhihao Du, Qian Chen, Shiliang Zhang, Kai Hu, Heng Lu, Yexin Yang",2024,"Zhihao Du, Qian Chen, Shiliang Zhang, Kai Hu, Heng Lu, Yexin Yang",,任务/特征: Zero-shot
+2409.15977,TCSinger: Zero-Shot Singing Voice Synthesis with Style Transfer and Multi-Level Style Control,2024,,,"任务/特征: 情感/表现力, 歌声合成, Zero-shot"
+2409.00750,"MaskGCT: Zero-Shot Text-to-Speech with Masked Generative Codec Transformer Yuancheng Wang1, Haoyue Zhan2, Liwei Liu1, Ruihong Zeng2, Haotian Guo1",2024,"Yuancheng Wang, Haoyue Zhan, Liwei Liu, Ruihong Zeng, Haotian Guo",,模型架构: Transformer; 任务/特征: Zero-shot
+2409.03283,"FireRedTTS: A Foundation Text-To-Speech Framework for Industry-Level Generative Speech This work proposes FireRedTTS, a foundation text-to-speech framework, to meet",2024,,,General
+2410.00037,Moshi: a speech-text foundation model for real-time dialogue Moshi: a speech-text foundation model for real-time dialogue Alexandre D´ efossez∗ alex@kyutai.org,2024,,,优化: 轻量/实时
+2410.21641,RDSinger: Reference-based Diffusion Network for Singing Voice Synthesis,2024,,,模型架构: Diffusion; 任务/特征: 歌声合成
+2410.21951,Fast and High-Quality Auto-Regressive Speech Synthesis via Speculative Decoding,2024,,,优化: 轻量/实时
+2410.06885,"F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching Yushen Chen1, Zhikang Niu1, Ziyang Ma1, Keqi Deng2",2024,"Yushen Chen, Zhikang Niu, Ziyang Ma, Keqi Deng",,方法: Flow-based
+2412.08237,TouchTTS: An Embarrassingly Simple TTS Framework that Everyone Can Touch,2024,,,General
+2412.16102,Interleaved Speech-Text Language Models for Simple Streaming Text-to-Speech Synthesis,2024,,,General
+2412.16846,KALL-E:Autoregressive Speech Synthesis with Next-Distribution Prediction,2024,,,方法: Autoregressive
+2412.10117,"CosyVoice 2: Scalable Streaming Speech Synthesis with Large Language Models Zhihao Du, Yuxuan Wang, Qian Chen, Xian Shi, Xiang Lv, Tianyu Zhao, Zhifu Gao",2024,"Zhihao Du, Yuxuan Wang, Qian Chen, Xian Shi, Xiang Lv, Tianyu Zhao, Zhifu Gao",,General
+2502.03945,TTS paper moved from ASR,2025,,,General
+2502.04519,"GenVC: Self-Supervised Zero-Shot V oice Conversion Zexin Cai, Henry Li Xinyuan, Ashi Garg, Leibny Paola Garc ´ıa-Perera, Kevin Duh,",2025,"Zexin Cai, Henry Li Xinyuan, Ashi Garg, Leibny Paola Garc ´ıa-Perera, Kevin Duh",,任务/特征: Zero-shot
+2502.05512,IndexTTS: An Industrial-Level Controllable and Efficient Zero-Shot Text-To-Speech System,2025,,,任务/特征: Zero-shot; 优化: 轻量/实时
+2502.07562,LoRP-TTS: Low-Rank Personalized Text-To-Speech,2025,,,General
+2502.11094,SyncSpeech: Efficient and Low-Latency Text-to-Speech based on Temporal Masked Transformer,2025,,,模型架构: Transformer; 优化: 轻量/实时
+2502.11128,FELLE: Autoregressive Speech Synthesis with Token-Wise Coarse-to-Fine Flow Matching,2025,,,"方法: Autoregressive, Flow-based"
+2502.04128,Llasa: Scaling Train-Time and Inference-Time Compute for Llama-based Speech Synthesis Recent advances in text-based large language,2025,Zhen Ye Xinfa Zhu  Chi-Min Chan  Xinsheng Wang  Xu Tan Jiahe Lei  Yi Peng  Haohe Liu,,General
+2502.18924,"MegaTTS 3: Sparse Alignment Enhanced Latent Diffusion Transformer for Zero-Shot Speech Synthesis Ziyue Jiang1,2*, Yi Ren2, Ruiqi Li1,2, Shengpeng Ji1, Boyang Zhang1, Zhenhui Ye1, Chen Zhang2,",2025,"Ziyue Jiang, , Yi Ren, Ruiqi Li, , Shengpeng Ji, Boyang Zhang, Zhenhui Ye, Chen Zhang",,"模型架构: Diffusion, Transformer; 任务/特征: Zero-shot"
+2502.20583,"LITE ASR: Efficient Automatic Speech Recognition with Low-Rank Approximation Keisuke Kamahori1,2 Jungo Kasai2 Noriyuki Kojima2 Baris Kasikci1",2025,"Keisuke Kamahori, Jungo Kasai Noriyuki Kojima Baris Kasikci",,优化: 轻量/实时
+2503.01710,"Spark-TTS: An Efficient LLM-Based Text-to-Speech Model with Single-Stream Decoupled Speech Tokens Xinsheng Wang1,2,* Mingqi Jiang2,3, Ziyang Ma 4,5, Ziyu Zhang6, Songxiang Liu7, Linqin Li3, Zheng Liang4,",2025,"Xinsheng Wang, , Mingqi Jiang, , Ziyang Ma, , Ziyu Zhang, Songxiang Liu, Linqin Li, Zheng Liang",,优化: 轻量/实时
+2503.16689,WaveFM: A High-Fidelity and Efficient Vocoder Based on Flow Matching,2025,,,模型架构: Neural Vocoder; 方法: Flow-based; 任务/特征: 歌声合成; 优化: 轻量/实时
+2504.10352,Pseudo-Autoregressive Neural Codec Language Models for Efficient Zero-Shot Text-to-Speech Synthesis,2025,,,方法: Autoregressive; 任务/特征: Zero-shot; 优化: 轻量/实时
+2504.20629,AlignDiT: Multimodal Aligned Diffusion Transformer for Synchronized Speech Generation,2025,,,"模型架构: Diffusion, Transformer"
+2505.01263,FlowDubber: Movie Dubbing with LLM-based Semantic-aware Learning and Flow Matching based Voice Enhancing Chinese Academy of Sciences &,2025,Jiadong Pan,,方法: Flow-based
+2505.07916,MiniMax-Speech: Intrinsic Zero-Shot Text-to-Speech with a Learnable Speaker Encoder,2025,,,任务/特征: Zero-shot
+2505.14910,TCSinger 2: Customizable Multilingual Zero-shot Singing Voice Synthesis,2025,,,"任务/特征: 歌声合成, Zero-shot"
+2505.17589,CosyVoice 3: Towards In-the-wild Speech Generation via Scaling-up and Post-training,2025,,,General
+2506.01020,DS-TTS: Zero-Shot Speaker Style Adaptation from Voice Clips via Dynamic Dual-Style Feature Modulation,2025,,,"任务/特征: 情感/表现力, Zero-shot"
+2507.03887,Traceable TTS: Toward Watermark-Free TTS with Strong Traceability,2025,,,General
+2507.20140,Do Not Mimic My Voice: Speaker Identity Unlearning for Zero-Shot Text-to-Speech,2025,,,任务/特征: Zero-shot
+2507.22746,Next Tokens Denoising for Speech Synthesis,2025,,,General
+2508.04721,TTS paper moved from ASR,2025,,,General
+2508.15882,"Beyond Transcription: Mechanistic Interpretability in ASR Neta Glazer, Yael Segal-Feldman, Hilit Segev, Aviv Shamsian, Asaf Buchnick, Gill Hetz, Ethan Fetaya, Joseph Keshet, Aviv Navon",2025,"Neta Glazer, Yael Segal-Feldman, Hilit Segev, Aviv Shamsian, Asaf Buchnick, Gill",,General
+2508.16843,"IEEE INTERNET OF THINGS JOURNAL, VOL. XX, NO. XX, MONTH YEAR 1 A Survey of Threats Against V oice Authentication and Anti-Spoofing Systems",2025,"Kamel Kamel, Keshav Sood, Hridoy Sankar Dutta, Sunil Aryal",,General
+2508.19098,CLEAR: Continuous Latent Autoregressive Modeling for High-quality and Low-latency Speech Synthesis,2025,,,方法: Autoregressive
+2509.02020,"FireRedTTS-2: Towards Long Conversational Speech Generation for Podcast and Chatbot Kun Xie∗, Feiyu Shen ∗, Junjie Li, Fenglong Xie †, Xu Tang, Yao Hu",2025,"Kun Xie∗, Feiyu Shen ∗, Junjie Li, Fenglong Xie, Xu Tang, Yao Hu",,General
+2509.04345,"AUDETER: A Large-scale Dataset for Deepfake Audio Detection in mike.wang@unimelb.edu.au Parkville, Australia",2025,,,General
+2509.06926,CONTINUOUSAUDIOLANGUAGEMODELS IRCAM-CNRS Sorbonne Univ. simon@kyutai.org,2025,,,General
+2509.09631,DiFlow-TTS: Compact and Low-Latency Zero-Shot Text-to-Speech with Discrete Flow Matching,2025,,,方法: Flow-based; 任务/特征: Zero-shot
+2509.15969,VoXtream: Full-Stream Text-to-Speech with Extremely Low Latency,2025,,,General
+2509.16010,"FED-PISA: FEDERATED VOICE CLONING VIA PERSONALIZED IDENTITY-STYLE Qi Wang1,2,4, Shituo Ma3,4, Guoxin Yu1, Hanyang Peng1, Yue Yu1 V oice cloning for Text-to-Speech (TTS) aims to generate ex-",2025,"Qi Wang, , , Shituo Ma, , Guoxin Yu, Hanyang Peng, Yue Yu",,"任务/特征: Voice Cloning, 情感/表现力"
+2509.19883,CoMelSinger: Discrete Token-Based Zero-Shot Singing Synthesis With Structured Melody Control and Guidance,2025,,,"任务/特征: 歌声合成, Zero-shot"
+2509.22062,Comprehend and Talk: Text to Speech Synthesis via Dual Language Modeling,2025,,,General
+2509.24391,UniFlow-Audio: Unified Flow Matching for Audio Generation from Omni-Modalities,2025,,,方法: Flow-based
+2509.26514,BatonVoice: An Operationalist Framework for Enhancing Controllable Speech Synthesis with Linguistic Intelligence from LLMs,2025,,,General
+2510.04593,UniVoice: Unifying Autoregressive ASR and Flow-Matching based TTS with Large Language Models,2025,,,"方法: Autoregressive, Flow-based"
+2510.06927,Position: Towards Responsible Evaluation for Text-to-Speech,2025,,,General
+2510.12210,DiSTAR: Diffusion over a Scalable Token Autoregressive Representation for Speech Generation,2025,,,模型架构: Diffusion; 方法: Autoregressive
+2510.19414,"ECHOFAKE: A REPLA Y-A W ARE DA TASET FOR PRACTICAL SPEECH DEEPFAKE Tong Zhang1, Yihuan Huang1, Yanzhen Ren1,2,* 2Key Laboratory of Aerospace Information Security and Trusted Computing, Ministry of Education",2025,"Tong Zhang, Yihuan Huang, Yanzhen Ren, , ",,General
+2511.07099,E2E-VGuard: Adversarial Prevention for Production LLM-based End-To-End Speech Synthesis,2025,,,General
+2512.13251,DisCo-Speech: Controllable Zero-Shot Speech Generation with A Disentangled Speech Codec,2025,,,任务/特征: Zero-shot
+2512.14291,GLM-TTS Technical Report ⋆Equal contribution †Project leader /githubCode:github.com/zai-org/GLM-TTS,2025,Jiayan Cui⋆ Zhihan Yang⋆ Naihan Li Jiankun Tian Xingyu Ma,,General
+2512.20211,"Aliasing-Free Neural Audio Synthesis Yicheng Gu,Student Member, IEEE, Junan Zhang, Chaoren Wang, Jerry Li, Zhizheng Wu,Senior Member, IEEE, Lauri Juvela,Member, IEEE",2025,"Yicheng Gu, Student Member, IEEE, Junan Zhang, Chaoren Wang, Jerry Li",,General
+2601.01459,"OV-INSTRUCTTTS: TOW ARDS OPEN-VOCABULARY INSTRUCT TEXT-TO-SPEECH Yong Ren12 Jiangyan Yi3†, Jianhua Tao34†, Haiyang Sun 1, Zhengqi Wen4†, Hao Gu 12, Le Xu 1, Ye Bai1 1The State Key Laboratory of Multimodal Artificial Intelligence Systems,",2026,"Yong Ren Jiangyan Yi, Jianhua Tao, Haiyang Sun, Zhengqi Wen, Hao Gu, Le Xu, Ye Bai",,General
+2601.11141,"FlashLabs Chroma 1.0: A Real-Time End-to-End Spoken Dialogue Model with Personalized Voice Cloning Tanyu Chen*, Tairan Chen*, Kai Shen*, Zhenghua Bao*,†,",2026,"Tanyu Chen, Tairan Chen, Kai Shen, Zhenghua Bao, ",,任务/特征: Voice Cloning; 优化: 轻量/实时
+2601.13910,"Synthetic Singers A Review of Deep-Learning-based Singing V oice Synthesis Approaches Changhao Pan1*, Dongyu Yao1*, Yu Zhang1,",2026,"Changhao Pan, Dongyu Yao, Yu Zhang",,任务/特征: 歌声合成
+2601.22556,VocBulwark: Towards Practical Generative Speech Watermarking via Additional-Parameter Injection Generated speech achieves human-level natural-,2026,Weizhi Liu  Yue Li Zhaoxia Yin,,General
+2601.15621,Qwen3-TTS Technical Report https://huggingface.co/collections/Qwen/qwen3-tts https://modelscope.cn/collections/Qwen/Qwen3-TTS,2026,,,General
+2602.00443,RVCBench: Benchmarking Robustness of Voice Cloning Across Modern Audio Generation Models * Xinting Liao and Ruinan Jin contributed equally to this work.,2026,"Ruinan Jin, , Xinting Liao, , Hanlin Yu Deval Pandya",,任务/特征: Voice Cloning
+2602.08233,Tutti: Expressive Multi-Singer Synthesis via Structure-Level Timbre Control and Vocal Texture Modeling While existing Singing V oice Synthesis systems,2026,Jiatao Chen   Xing Tang Xiaoyue Duan  Yutang Feng Jinchao Zhang  Jie Zhou,,"任务/特征: 情感/表现力, 歌声合成"
+2602.19976,"SONGECHO: TOWARDSCOVERSONGGENERATION VIAINSTANCE-ADAPTIVEELEMENT-WISELINEAR Sifei Li1,2, Yang Li1,2, Zizhou Wang2, Yuxin Zhang1,2, Fuzhang Wu3, Oliver Deussen 4,",2026,"Sifei Li, , Yang Li, , Zizhou Wang, Yuxin Zhang, , Fuzhang Wu, Oliver Deussen",,General
+2603.08574,"Scalable Neural V ocoder from Range-Null Space Andong Li,Member, IEEE, Tong Lei, Zhihang Sun, Rilin Chen, Xiaodong Li, Dong Yu,Fellow, IEEE, Chengshi Zheng,Senior Member, IEEE,",2026,"Andong Li, Member, IEEE, Tong Lei, Zhihang Sun, Rilin Chen, Xiaodong Li, Dong Yu, Fellow, IEEE",,General
+2603.26364,LLaDA-TTS: Unifying Speech Synthesis and Zero-Shot Editing via Masked Diffusion Modeling,2026,"Xiaoyu Fan, Huizhi Xie, Wei Zou",,模型架构: Diffusion; 任务/特征: Zero-shot
+2604.00688,"OmniVoice: Towards Omnilingual Zero-Shot Text-to-Speech with Diffusion Language Models Han Zhu, Lingxuan Ye, Wei Kang, Zengwei Yao, Liyong Guo, Fangjun Kuang",2026,"Han Zhu, Lingxuan Ye, Wei Kang, Zengwei Yao, Liyong Guo, Fangjun Kuang",,模型架构: Diffusion; 任务/特征: Zero-shot
+2604.01760,T5Gemma-TTS Technical Report,2026,"Chihiro Arata, Kiyoshi Kurihara",,General
+2604.09188,LatentFlowSR: High-Fidelity Audio Super-Resolution via Noise-Robust Latent Flow Matching fliu215@mail.ustc.edu.cn,2026,,,方法: Flow-based
+2604.11552,"MimicLM: Zero-Shot Voice Imitation through Autoregressive Modeling of Pseudo-Parallel Speech Corpora Tao Feng1, Yuxiang Wang2, Yuancheng Wang2, Xueyao Zhang2, Dekun Chen2,",2026,"Tao Feng, Yuxiang Wang, Yuancheng Wang, Xueyao Zhang, Dekun Chen",,"方法: Autoregressive; 任务/特征: Voice Cloning, Zero-shot"
+2604.18105,"NIM4-ASR: Towards Efficient, Robust, and Customizable Real-Time LLM-Based ASR Yuan Xie∗, Jiaqi Song ∗, Guang Qiu, Xianliang Wang, Kai Qiao, Junfeng Yuan",2026,"Yuan Xie∗, Jiaqi Song ∗, Guang Qiu, Xianliang Wang, Kai Qiao, Junfeng Yuan",,优化: 轻量/实时
+2604.21164,MAGIC-TTS: Fine-Grained Controllable Speech Synthesis with Explicit Local Duration and Pause Control,2026,"Jialong Mai, Xiaofen Xing, Xiangmin Xu",,General
+2604.22209,"UniSonate: A Unified Model for Speech, Music, and Sound Effect Generation with Text Instructions",2026,"Chunyu Qiang, Xiaopeng Wang, Kang Yin",,General
+2605.25930,"CosyEdit2: Speech-Editing-Oriented Reinforcement Learning Unlocks Better Zero-Shot TTS Junyang Chen1*, Yuhang Jia1*, Hui Wang1, Jiaming Zhou1,",2026,"Junyang Chen, Yuhang Jia, Hui Wang, Jiaming Zhou",,任务/特征: Zero-shot
+2605.26136,Eroding Trust in Real Speech: A Large-Scale Study of Human Audio Deepfake Perception Nicolas M. Müller,2026,,,General
+2605.31530,"UNISON: A Unified Sound Generation and Editing Framework via Deep Zhaoqing Li1, Haoning Xu1, Jingran Su2, Yaofang Liu3, Zhefan Rao4, Huimeng Wang1, Jiajun Deng1, Tianzi Wang1, Zengrui Jin5, Rui Liu6†, Haoxuan Che4†*, Xunying Liu1†",2026,"Zhaoqing Li, Haoning Xu, Jingran Su, Yaofang Liu, Zhefan Rao, Huimeng Wang",,General
+2606.01479,Sparse Autoencoders for Interpretable Emotion Control in Text-to-Speech,2026,"Hongfei Du, Jiacheng Shi, Sidi Lu",,General
+2606.01677,"UniVocal: Unified Speech-Singing Code-Switching Synthesis 1Tongyi Fun Team, Alibaba Group 2Independent Researcher",2026,Yufei Shi Qian Chen Wen Wang Xiangang Li Zhen-Hua Ling Yang Ai,,任务/特征: 歌声合成
+2606.03455,WavTTS: Towards High-Quality Zero-Shot TTS via Direct Raw Waveform Modeling,2026,"Wenxi Chen, Dongya Jia, Yushen Chen",,任务/特征: Zero-shot
+2606.09098,Speech-to-Singing Conversion,2026,,,General
+2606.09553,"OpenBibleTTS: Large-Scale Speech Resources and TTS Models for Low-Resource Languages David Guzmán1,2 Luel Hagos Beyene3,4* Jesujoba Oluwadara Alabi5",2026,"David Guzmán, Luel Hagos Beyene, Jesujoba Oluwadara Alabi",,任务/特征: 低资源
+2606.09962,Optimality of FSQ Tokens for Continuous Diffusion for Categorical Data with Application to Text-to-Speech,2026,"Vadim Popov, Wenju Gu, Tasnima Sadekova",,模型架构: Diffusion
+2606.15968,"Bridging the SEA Gap: An Initial Benchmark for Neural Audio Codec-Synthesized Speech Deepfakes in South-East Asian Languages 1IIIT-Delhi, India",2026,"Orchid Chetia Phukan∗, Girish ., , Mohd Mujtaba Akhtar, , Arun Balaji Buduru",,General
+2606.23335,"The Watermark Shortcut: How Provenance Marking Sabotages Audio Deepfake Detection Nicolas M. Müller ∗†, Pascal Debus ∗",2026,,,General
+2606.26618,Closing the Quality Gap in Low-Resource Text-to-Speech: LoRA Fine-Tuning of V oxCPM2 for Khmer and Korean,2026,"Phannet Pov, , Sovandara Chhoun, Hyun Woo Park, Wan-Sup Cho, Saksonita Khoeurn, ∗",,任务/特征: 低资源
