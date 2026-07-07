@@ -1,0 +1,1898 @@
+[
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.24644",
+    "pdf_url": "https://arxiv.org/pdf/2606.24644.pdf",
+    "title": "Measuring User's Mental Models of Speech Translation in Human-AI Collaboration"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.24147",
+    "pdf_url": "https://arxiv.org/pdf/2606.24147.pdf",
+    "title": "Progressive Alignment Objectives for Aligner-Encoder based ASR"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.23948",
+    "pdf_url": "https://arxiv.org/pdf/2606.23948.pdf",
+    "title": "Layer-wise Probing of wav2vec 2.0 and Whisper for Consonant Cluster Reduction in African American English"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.23285",
+    "pdf_url": "https://arxiv.org/pdf/2606.23285.pdf",
+    "title": "On the Effect of Segmentation Width and Cluster Size on Speech Resynthesis and Continuation in Generative Spoken Language Models"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.22473",
+    "pdf_url": "https://arxiv.org/pdf/2606.22473.pdf",
+    "title": "Interleaved Speech Language Models Latently Work In Text"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.22274",
+    "pdf_url": "https://arxiv.org/pdf/2606.22274.pdf",
+    "title": "From Speech to Text Corpora: Evaluating ASR-Based Data Acquisition for Low-Resource Fongbe and Hausa"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.21990",
+    "pdf_url": "https://arxiv.org/pdf/2606.21990.pdf",
+    "title": "Adding Robust Code-Switching Capabilities to High Performance Multilingual ASR"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.24169",
+    "pdf_url": "https://arxiv.org/pdf/2606.24169.pdf",
+    "title": "Data Scale, Not Latency, Shapes Cross-Lingual Encoder Transfer in Streaming ASR"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.24088",
+    "pdf_url": "https://arxiv.org/pdf/2606.24088.pdf",
+    "title": "Autoencoder based optimized SSL representations: Complexity Minimization and improved Dysarthric ASR"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.24080",
+    "pdf_url": "https://arxiv.org/pdf/2606.24080.pdf",
+    "title": "Audio--Image Alignment as a Continued-Pretraining Stage Improves Low-Resource ASR"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.23060",
+    "pdf_url": "https://arxiv.org/pdf/2606.23060.pdf",
+    "title": "From Text Metrics to Model Internals: A Study of Whisper ASR Hallucination Detection"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.23048",
+    "pdf_url": "https://arxiv.org/pdf/2606.23048.pdf",
+    "title": "HALAS: A Human-Annotated Dataset of Hallucinations of Modern ASR Systems"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.21457",
+    "pdf_url": "https://arxiv.org/pdf/2606.21457.pdf",
+    "title": "DisSpeech: Low-Resource Controllable Mandarin Stuttered Speech Synthesis for ASR Augmentation"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.21237",
+    "pdf_url": "https://arxiv.org/pdf/2606.21237.pdf",
+    "title": "OpenWER: Improving Cross-Lingual ASR Evaluation and Enabling Token-Based Accuracy Metrics"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.19823",
+    "pdf_url": "https://arxiv.org/pdf/2606.19823.pdf",
+    "title": "Low-Burden Data Augmentation for Dysarthric ASR via Zero-Shot Voice Cloning"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.19791",
+    "pdf_url": "https://arxiv.org/pdf/2606.19791.pdf",
+    "title": "Cross-Dataset, Age, and Gender Generalization: A Comprehensive Analysis of Fine-Tuning Strategies for Low-Resource Children's ASR"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.19747",
+    "pdf_url": "https://arxiv.org/pdf/2606.19747.pdf",
+    "title": "A Comparative Study of Pretrained Transformer Models for Quranic ASR: Speech Representations, Label Formats, and Dataset Composition"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.18659",
+    "pdf_url": "https://arxiv.org/pdf/2606.18659.pdf",
+    "title": "Responsible ASR: Overcoming Challenges of Foundational Models in Narrow-Band and Low-Resource Settings"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.18323",
+    "pdf_url": "https://arxiv.org/pdf/2606.18323.pdf",
+    "title": "Reliable Neural-Codec Text-to-Speech by ASR Self-Verification and Distillation: Near-Zero Catastrophic Failures Across Models and Codecs"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.17826",
+    "pdf_url": "https://arxiv.org/pdf/2606.17826.pdf",
+    "title": "When Multiple Scripts Matter: Evaluating ASR in Clinical Settings"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.17820",
+    "pdf_url": "https://arxiv.org/pdf/2606.17820.pdf",
+    "title": "Improving low-resource ASR using bilingual fine-tuning with language identification: a cross-linguistic evaluation"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.17662",
+    "pdf_url": "https://arxiv.org/pdf/2606.17662.pdf",
+    "title": "An Analysis of the Effectiveness of Synthetic Speech Data for ASR Fine-tuning in Selected Indic Languages"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.19381",
+    "pdf_url": "https://arxiv.org/pdf/2606.19381.pdf",
+    "title": "Improving Code-Switching ASR with Code-Mixing Guided Synthetic Speech"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.14391",
+    "pdf_url": "https://arxiv.org/pdf/2606.14391.pdf",
+    "title": "Learning to Hear Hesitation: Continual Learning for Disfluency-Aware ASR"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.13464",
+    "pdf_url": "https://arxiv.org/pdf/2606.13464.pdf",
+    "title": "Ontology Memory-Augmented ASR Correction for Long Text-Speech Interleaved Conversations"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.13095",
+    "pdf_url": "https://arxiv.org/pdf/2606.13095.pdf",
+    "title": "Balancing ASR and diarization in end-to-end LLMs for multi-talker speech recognition"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.10838",
+    "pdf_url": "https://arxiv.org/pdf/2606.10838.pdf",
+    "title": "Towards Deep Contextual Reasoning from Broad Descriptions for ASR with Speech-LLM via Metadata-Driven Reasoning Chains"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.10454",
+    "pdf_url": "https://arxiv.org/pdf/2606.10454.pdf",
+    "title": "Entropy-Aware Domain-Routed Mixture-of-Experts Speech-LLM Framework: A Case Study of Multi-Domain Child-Adult ASR"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.10439",
+    "pdf_url": "https://arxiv.org/pdf/2606.10439.pdf",
+    "title": "Enhancing Multilingual LLM-based ASR with Mixture of Experts and Dynamic Downsampling"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.09345",
+    "pdf_url": "https://arxiv.org/pdf/2606.09345.pdf",
+    "title": "A study on the impact of region specific data on the performance of Indic ASR"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.09335",
+    "pdf_url": "https://arxiv.org/pdf/2606.09335.pdf",
+    "title": "Factors affecting ASR performance: A study using state of the art ASR models in Indic Languages"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.06170",
+    "pdf_url": "https://arxiv.org/pdf/2606.06170.pdf",
+    "title": "CoSTA: Cognitive-State-Conditioned TTS Data Augmentation Using ASR Transcripts for Alzheimer's Disease Detection"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.05846",
+    "pdf_url": "https://arxiv.org/pdf/2606.05846.pdf",
+    "title": "Towards Truly Multilingual ASR: Generalizing Code-Switching ASR to Unseen Language Pairs"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.04678",
+    "pdf_url": "https://arxiv.org/pdf/2606.04678.pdf",
+    "title": "Test-Time Compute Scaling for ASR with Depth-Conditioned Looped Transformers"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.03957",
+    "pdf_url": "https://arxiv.org/pdf/2606.03957.pdf",
+    "title": "Efficient ASR Training with Conversations that Never Happened"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.03504",
+    "pdf_url": "https://arxiv.org/pdf/2606.03504.pdf",
+    "title": "BaltiVoice: A Speech Corpus and Fine-tuned Whisper ASR System for the Balti Language"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.02548",
+    "pdf_url": "https://arxiv.org/pdf/2606.02548.pdf",
+    "title": "SN-WER: Script-Normalized WER for Multi-Script Indic ASR Evaluation"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.02375",
+    "pdf_url": "https://arxiv.org/pdf/2606.02375.pdf",
+    "title": "WAXAL-NET: Finetuned Edge ASR Across 19 African Languages"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.01483",
+    "pdf_url": "https://arxiv.org/pdf/2606.01483.pdf",
+    "title": "MURMUR: An Efficient Inference System for Long-Form ASR"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2605.31469",
+    "pdf_url": "https://arxiv.org/pdf/2605.31469.pdf",
+    "title": "Scaling Conversational Hungarian ASR: The BEA-Dialogue+ Corpus"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2606.07608",
+    "pdf_url": "https://arxiv.org/pdf/2606.07608.pdf",
+    "title": "Subtitle-Aligned Fine-Tuning of Whisper for Swiss German ASR: Benchmark Contamination, Convention Mismatch, and an Honest Baseline at 25.6% WER (13.8% cWER)"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2605.29613",
+    "pdf_url": "https://arxiv.org/pdf/2605.29613.pdf",
+    "title": "Decoding Strategies for Diffusion-Based ASR: A Systematic Evaluation of Confidence-Based Thresholding"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2605.28438",
+    "pdf_url": "https://arxiv.org/pdf/2605.28438.pdf",
+    "title": "Breaking the Script Barrier: Enabling Automatic Alignment for PoS-based ASR Error Analysis in Non-Latin Scripts"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2605.28211",
+    "pdf_url": "https://arxiv.org/pdf/2605.28211.pdf",
+    "title": "When Helpful Context Leaks: Privacy Risks in Domain-Adapted ASR"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2605.20712",
+    "pdf_url": "https://arxiv.org/pdf/2605.20712.pdf",
+    "title": "SCRIBE: Diagnostic Evaluation and Rich Transcription Models for Indic ASR"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2605.19833",
+    "pdf_url": "https://arxiv.org/pdf/2605.19833.pdf",
+    "title": "Mega-ASR: Towards In-the-wild^2 Speech Recognition via Scaling up Real-world Acoustic Simulation"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2605.19711",
+    "pdf_url": "https://arxiv.org/pdf/2605.19711.pdf",
+    "title": "Can Large Language Models Reliably Correct Errors in Low-Resource ASR? A Contamination-Aware Case Study on West Frisian"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2605.19069",
+    "pdf_url": "https://arxiv.org/pdf/2605.19069.pdf",
+    "title": "Benchmarking Commercial ASR Systems on Code-Switching Speech: Arabic, Persian, and German"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2605.18222",
+    "pdf_url": "https://arxiv.org/pdf/2605.18222.pdf",
+    "title": "Contextual Biasing for Streaming ASR via CTC-based Word Spotting"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2605.17710",
+    "pdf_url": "https://arxiv.org/pdf/2605.17710.pdf",
+    "title": "Sometin Beta Pass Notin (SBPN): Improving Multilingual ASR for Nigerian Languages via Knowledge Distillation"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2605.17443",
+    "pdf_url": "https://arxiv.org/pdf/2605.17443.pdf",
+    "title": "Analyzing Error Propagation in Korean Spoken QA with ASR-LLM Cascades"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2605.16896",
+    "pdf_url": "https://arxiv.org/pdf/2605.16896.pdf",
+    "title": "JSPG: Dynamic Dictionary Filtering via Joint Semantic-Pinyin-Glyph Retrieval for Chinese Contextual ASR"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2605.15442",
+    "pdf_url": "https://arxiv.org/pdf/2605.15442.pdf",
+    "title": "Mind the Gap: Impact of Synthetic Conversational Data on Multi-Talker ASR and Speaker Diarization"
+  },
+  {
+    "field": "speech_recognition",
+    "arxiv_id": "2605.14427",
+    "pdf_url": "https://arxiv.org/pdf/2605.14427.pdf",
+    "title": "A Calculus-Based Framework for Determining Vocabulary Size in End-to-End ASR"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.21340",
+    "pdf_url": "https://arxiv.org/pdf/2606.21340.pdf",
+    "title": "Synthetic Audio Generation Framework for Air Traffic Control Speech Recognition"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.18856",
+    "pdf_url": "https://arxiv.org/pdf/2606.18856.pdf",
+    "title": "Approximate Structured Diffusion for Sequence Labelling"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.23190",
+    "pdf_url": "https://arxiv.org/pdf/2606.23190.pdf",
+    "title": "FlowTTS-GRPO: Online Reinforcement Learning with Multi-Objective Reward Optimization for Flow-Matching Based Text-to-Speech"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.22473",
+    "pdf_url": "https://arxiv.org/pdf/2606.22473.pdf",
+    "title": "Interleaved Speech Language Models Latently Work In Text"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.22274",
+    "pdf_url": "https://arxiv.org/pdf/2606.22274.pdf",
+    "title": "From Speech to Text Corpora: Evaluating ASR-Based Data Acquisition for Low-Resource Fongbe and Hausa"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.21933",
+    "pdf_url": "https://arxiv.org/pdf/2606.21933.pdf",
+    "title": "ISCSLP 2026 CoT-TTS Challenge: Chain-of-Thought Reasoning for Context-Aware Text-to-Speech"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.21882",
+    "pdf_url": "https://arxiv.org/pdf/2606.21882.pdf",
+    "title": "Streaming T5-based Text-to-Speech Synthesis with Limited Lookahead"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.21343",
+    "pdf_url": "https://arxiv.org/pdf/2606.21343.pdf",
+    "title": "An Evaluation Framework for Text-to-Speech Voice Reconstruction"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.20532",
+    "pdf_url": "https://arxiv.org/pdf/2606.20532.pdf",
+    "title": "How Do Instructions Shape Speech? Cross-Attention Attribution for Style-Captioned Text-to-Speech"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.20266",
+    "pdf_url": "https://arxiv.org/pdf/2606.20266.pdf",
+    "title": "Transcript-Free Flow-Matching Text-to-Speech via Speech Feature Conditioning"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.19209",
+    "pdf_url": "https://arxiv.org/pdf/2606.19209.pdf",
+    "title": "FineCombo-TTS: Collaborative and Precise Controllable Speech Synthesis Using Text Descriptions and Reference Speech"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.18466",
+    "pdf_url": "https://arxiv.org/pdf/2606.18466.pdf",
+    "title": "Montreal Forced Aligner and the state of speech-to-text alignment in 2026"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.18323",
+    "pdf_url": "https://arxiv.org/pdf/2606.18323.pdf",
+    "title": "Reliable Neural-Codec Text-to-Speech by ASR Self-Verification and Distillation: Near-Zero Catastrophic Failures Across Models and Codecs"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.16668",
+    "pdf_url": "https://arxiv.org/pdf/2606.16668.pdf",
+    "title": "CraBERT: Efficient Phoneme Encoder Pre-Training via Cascade Fusion of Subword Representations for Text-to-Speech"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.13989",
+    "pdf_url": "https://arxiv.org/pdf/2606.13989.pdf",
+    "title": "Mask, Sample, Revise: A Revisable CTMC Inference Stack for Guided Discrete Flow Matching Text-to-Speech"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.13464",
+    "pdf_url": "https://arxiv.org/pdf/2606.13464.pdf",
+    "title": "Ontology Memory-Augmented ASR Correction for Long Text-Speech Interleaved Conversations"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.13006",
+    "pdf_url": "https://arxiv.org/pdf/2606.13006.pdf",
+    "title": "Emo-LiPO: Listwise Preference Optimization for Fine-Grained Emotion Intensity Control in LLM-based Text-to-Speech"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.12199",
+    "pdf_url": "https://arxiv.org/pdf/2606.12199.pdf",
+    "title": "Which Speech Representation Better Matches Text-Native Reasoning? A Study of Speech-Text Alignment on Frame Rate and Representation"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.11681",
+    "pdf_url": "https://arxiv.org/pdf/2606.11681.pdf",
+    "title": "UR-BERT: Scaling Text Encoders for Massively Multilingual TTS Through Universal Romanization and Speech Token Prediction"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.10029",
+    "pdf_url": "https://arxiv.org/pdf/2606.10029.pdf",
+    "title": "Interpreting and Steering a Text-to-Speech Language Model with Sparse Autoencoders"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.09962",
+    "pdf_url": "https://arxiv.org/pdf/2606.09962.pdf",
+    "title": "Optimality of FSQ Tokens for Continuous Diffusion for Categorical Data with Application to Text-to-Speech"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.09366",
+    "pdf_url": "https://arxiv.org/pdf/2606.09366.pdf",
+    "title": "Is Text All You Need? Text as a Universal Information Bottleneck for Speech LLMs"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.09295",
+    "pdf_url": "https://arxiv.org/pdf/2606.09295.pdf",
+    "title": "NüshuVoice: Reviving the Voice of Endangered Nüshu with Pitch-Aware Text-to-Speech"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.09048",
+    "pdf_url": "https://arxiv.org/pdf/2606.09048.pdf",
+    "title": "BareWave: Waveform-Native Flow-Matching Text-to-Speech"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.09019",
+    "pdf_url": "https://arxiv.org/pdf/2606.09019.pdf",
+    "title": "TLDR: Compressing Audio Tokens for Efficient Autoregressive Text-to-Speech"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.14750",
+    "pdf_url": "https://arxiv.org/pdf/2606.14750.pdf",
+    "title": "Pixel-TTS: Image based Text Rendering for Robust Text-to-Speech"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.05889",
+    "pdf_url": "https://arxiv.org/pdf/2606.05889.pdf",
+    "title": "GLASS: GRPO-Trained LoRA for Acoustic Style Steering in Zero-Shot Text-to-Speech"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.05367",
+    "pdf_url": "https://arxiv.org/pdf/2606.05367.pdf",
+    "title": "Task-Vector Arithmetic for Emotional Expressivity Control in Language-Model-Based Text-to-Speech"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.01905",
+    "pdf_url": "https://arxiv.org/pdf/2606.01905.pdf",
+    "title": "Advancing Electrolaryngeal Speech Enhancement Through Speech-Text Representation Learning"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.01479",
+    "pdf_url": "https://arxiv.org/pdf/2606.01479.pdf",
+    "title": "Sparse Autoencoders for Interpretable Emotion Control in Text-to-Speech"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2605.30965",
+    "pdf_url": "https://arxiv.org/pdf/2605.30965.pdf",
+    "title": "ImmersiveTTS: Environment-Aware Text-to-Speech with Multimodal Diffusion Transformer and Domain-Specific Representation Alignment"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2605.28063",
+    "pdf_url": "https://arxiv.org/pdf/2605.28063.pdf",
+    "title": "Unified Synthesis of Compositional Speech and Sound from Free-Form Text Prompts"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2605.26978",
+    "pdf_url": "https://arxiv.org/pdf/2605.26978.pdf",
+    "title": "PashtoTTS-Bench: automated screening for low-resource non-Latin-script text-to-speech"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2605.25504",
+    "pdf_url": "https://arxiv.org/pdf/2605.25504.pdf",
+    "title": "Toward Natural Emotional Text-To-Speech System with Fine-Grained Non-Verbal Expression Control"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2605.24618",
+    "pdf_url": "https://arxiv.org/pdf/2605.24618.pdf",
+    "title": "FC-TTS: Style and Timbre Control in Zero-Shot Text-to-Speech with Disentangled Speech Representations"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2605.22170",
+    "pdf_url": "https://arxiv.org/pdf/2605.22170.pdf",
+    "title": "Do Factual Recall Mechanisms Carry over from Text to Speech in Multimodal Language Models?"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2605.22083",
+    "pdf_url": "https://arxiv.org/pdf/2605.22083.pdf",
+    "title": "RobustSpeechFlow: Learning Robust Text-to-Speech Trajectories via Augmentation-based Contrastive Flow Matching"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.00066",
+    "pdf_url": "https://arxiv.org/pdf/2606.00066.pdf",
+    "title": "DUET: Unified Dual-Space Emotion Control for Diffusion and Flow-Matching Driven Text-to-Speech"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2605.20830",
+    "pdf_url": "https://arxiv.org/pdf/2605.20830.pdf",
+    "title": "Raon-OpenTTS: Open Models and Data for Robust Text-to-Speech"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2605.16545",
+    "pdf_url": "https://arxiv.org/pdf/2605.16545.pdf",
+    "title": "Symphony for Speech-to-Text: Supporting Real-Time Medical Voice Interfaces"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2605.14766",
+    "pdf_url": "https://arxiv.org/pdf/2605.14766.pdf",
+    "title": "Streaming Speech-to-Text Translation with a SpeechLLM"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2605.14340",
+    "pdf_url": "https://arxiv.org/pdf/2605.14340.pdf",
+    "title": "Refining Pseudo-Audio Prompts with Speech-Text Alignment for Text-Only Domain Adaptation in LLM-Based ASR"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2605.09386",
+    "pdf_url": "https://arxiv.org/pdf/2605.09386.pdf",
+    "title": "Kinetic-Optimal Scheduling with Moment Correction for Metric-Induced Discrete Flow Matching in Zero-Shot Text-to-Speech"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2605.05927",
+    "pdf_url": "https://arxiv.org/pdf/2605.05927.pdf",
+    "title": "Minimizing Modality Gap from the Input Side: Your Speech LLM Can Be a Prosody-Aware Text LLM"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2604.26514",
+    "pdf_url": "https://arxiv.org/pdf/2604.26514.pdf",
+    "title": "Text-Utilization for Encoder-dominated Speech Recognition Models"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2604.25476",
+    "pdf_url": "https://arxiv.org/pdf/2604.25476.pdf",
+    "title": "PSP: An Interpretable Per-Dimension Accent Benchmark for Indic Text-to-Speech"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2604.22209",
+    "pdf_url": "https://arxiv.org/pdf/2604.22209.pdf",
+    "title": "UniSonate: A Unified Model for Speech, Music, and Sound Effect Generation with Text Instructions"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2604.19330",
+    "pdf_url": "https://arxiv.org/pdf/2604.19330.pdf",
+    "title": "Text-To-Speech with Chain-of-Details: modeling temporal dynamics in speech generation"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2605.00861",
+    "pdf_url": "https://arxiv.org/pdf/2605.00861.pdf",
+    "title": "Voice Mapping of Text-to-Speech Systems: A Metric-Based Approach for Voice Quality Assessment"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2604.17958",
+    "pdf_url": "https://arxiv.org/pdf/2604.17958.pdf",
+    "title": "MINT-Bench: A Comprehensive Multilingual Benchmark for Instruction-Following Text-to-Speech"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.24714",
+    "pdf_url": "https://arxiv.org/pdf/2606.24714.pdf",
+    "title": "CN-NewsTTS Bench: a target-level automatic benchmark for raw-input Chinese news TTS pronunciation"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.23176",
+    "pdf_url": "https://arxiv.org/pdf/2606.23176.pdf",
+    "title": "Synthesizing the Lombard Effect: Multi-Level Control of Speech Clarity and Vocal Effort in TTS"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.22811",
+    "pdf_url": "https://arxiv.org/pdf/2606.22811.pdf",
+    "title": "Bagpiper-TTS: Natural Language Guided Universal Speech Synthesis"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.21052",
+    "pdf_url": "https://arxiv.org/pdf/2606.21052.pdf",
+    "title": "Backdoor Attacks on Speech Emotion Recognition via TTS-Generated Poisoning"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.20518",
+    "pdf_url": "https://arxiv.org/pdf/2606.20518.pdf",
+    "title": "FlowEdit: Associative Memory for Lifelong Pronunciation Adaptation in Flow-Matching TTS"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.16417",
+    "pdf_url": "https://arxiv.org/pdf/2606.16417.pdf",
+    "title": "Joycent: Diffusion-based Accent TTS without Accented Phone Prediction"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.15267",
+    "pdf_url": "https://arxiv.org/pdf/2606.15267.pdf",
+    "title": "Dynamic Prosody Prediction in LLM-based TTS for Improving Speaker Similarity"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.15264",
+    "pdf_url": "https://arxiv.org/pdf/2606.15264.pdf",
+    "title": "DuraMark: Duration-Embedded Watermarking in LLM-based TTS"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.09553",
+    "pdf_url": "https://arxiv.org/pdf/2606.09553.pdf",
+    "title": "OpenBibleTTS: Large-Scale Speech Resources and TTS Models for Low-Resource Languages"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.09234",
+    "pdf_url": "https://arxiv.org/pdf/2606.09234.pdf",
+    "title": "End-to-End Training for Discrete Token LLM based TTS System"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.09141",
+    "pdf_url": "https://arxiv.org/pdf/2606.09141.pdf",
+    "title": "FlashTTS: Fast Streaming TTS with MTP Acceleration and X-pred Mean Flow Distillation"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.20650",
+    "pdf_url": "https://arxiv.org/pdf/2606.20650.pdf",
+    "title": "EmoInstruct-TTS: Dual-Path Instruction-Guided Emotional Speech Synthesis"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.08379",
+    "pdf_url": "https://arxiv.org/pdf/2606.08379.pdf",
+    "title": "TT-DAC-PS: Twin-Target Deterministic Actor-Critic with Policy Smoothing for Optimal Trade Execution"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.06170",
+    "pdf_url": "https://arxiv.org/pdf/2606.06170.pdf",
+    "title": "CoSTA: Cognitive-State-Conditioned TTS Data Augmentation Using ASR Transcripts for Alzheimer's Disease Detection"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2606.03455",
+    "pdf_url": "https://arxiv.org/pdf/2606.03455.pdf",
+    "title": "WavTTS: Towards High-Quality Zero-Shot TTS via Direct Raw Waveform Modeling"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2605.30748",
+    "pdf_url": "https://arxiv.org/pdf/2605.30748.pdf",
+    "title": "Chatterbox-Flash: Prior-Calibrated Block Diffusion for Streaming Zero-Shot TTS"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2605.25930",
+    "pdf_url": "https://arxiv.org/pdf/2605.25930.pdf",
+    "title": "CosyEdit2: Speech-Editing-Oriented Reinforcement Learning Unlocks Better Zero-Shot TTS"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2605.23859",
+    "pdf_url": "https://arxiv.org/pdf/2605.23859.pdf",
+    "title": "Natural Yet Challenging to Detect: Robust In-the-Wild TTS through EMA and Dual-Scoring Prompt Selection -- Submission for WildSpoof 2026 TTS Track"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2605.05561",
+    "pdf_url": "https://arxiv.org/pdf/2605.05561.pdf",
+    "title": "BitCal-TTS: Bit-Calibrated Test-Time Scaling for Quantized Reasoning Models"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2605.03073",
+    "pdf_url": "https://arxiv.org/pdf/2605.03073.pdf",
+    "title": "The TTS-STT Flywheel: Synthetic Entity-Dense Audio Closes the Indic ASR Gap Where Commercial and Open-Source Systems Fail"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2604.25441",
+    "pdf_url": "https://arxiv.org/pdf/2604.25441.pdf",
+    "title": "Praxy Voice: Voice-Prompt Recovery + BUPS for Commercial-Class Indic TTS from a Frozen Non-Indic Base at Zero Commercial-Training-Data Cost"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2604.22225",
+    "pdf_url": "https://arxiv.org/pdf/2604.22225.pdf",
+    "title": "TTS-PRISM: A Perceptual Reasoning and Interpretable Speech Model for Fine-Grained Diagnosis"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2604.21481",
+    "pdf_url": "https://arxiv.org/pdf/2604.21481.pdf",
+    "title": "Preferences of a Voice-First Nation: Large-Scale Pairwise Evaluation and Preference Analysis for TTS in Indian Languages"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2604.21164",
+    "pdf_url": "https://arxiv.org/pdf/2604.21164.pdf",
+    "title": "MAGIC-TTS: Fine-Grained Controllable Speech Synthesis with Explicit Local Duration and Pause Control"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2604.09111",
+    "pdf_url": "https://arxiv.org/pdf/2604.09111.pdf",
+    "title": "PS-TTS: Phonetic Synchronization in Text-to-Speech for Achieving Natural Automated Dubbing"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2604.08709",
+    "pdf_url": "https://arxiv.org/pdf/2604.08709.pdf",
+    "title": "Enhancing Conversational TTS with Cascaded Prompting and ICL-Based Online Reinforcement Learning"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2604.01760",
+    "pdf_url": "https://arxiv.org/pdf/2604.01760.pdf",
+    "title": "T5Gemma-TTS Technical Report"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2604.01247",
+    "pdf_url": "https://arxiv.org/pdf/2604.01247.pdf",
+    "title": "Combining Masked Language Modeling and Cross-Modal Contrastive Learning for Prosody-Aware TTS"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2603.26364",
+    "pdf_url": "https://arxiv.org/pdf/2603.26364.pdf",
+    "title": "LLaDA-TTS: Unifying Speech Synthesis and Zero-Shot Editing via Masked Diffusion Modeling"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2603.25551",
+    "pdf_url": "https://arxiv.org/pdf/2603.25551.pdf",
+    "title": "Voxtral TTS"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2603.24430",
+    "pdf_url": "https://arxiv.org/pdf/2603.24430.pdf",
+    "title": "Iterate to Differentiate: Enhancing Discriminability and Reliability in Zero-Shot TTS Evaluation"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2603.24116",
+    "pdf_url": "https://arxiv.org/pdf/2603.24116.pdf",
+    "title": "How Open is Open TTS? A Practical Evaluation of Open Source TTS Tools"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2604.03279",
+    "pdf_url": "https://arxiv.org/pdf/2604.03279.pdf",
+    "title": "Rewriting TTS Inference Economics: Lightning V2 on Tenstorrent Achieves 4x Lower Cost Than NVIDIA L40S"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2603.21078",
+    "pdf_url": "https://arxiv.org/pdf/2603.21078.pdf",
+    "title": "Assessing the Ability of Neural TTS Systems to Model Consonant-Induced F0 Perturbation"
+  },
+  {
+    "field": "speech_synthesis",
+    "arxiv_id": "2603.20743",
+    "pdf_url": "https://arxiv.org/pdf/2603.20743.pdf",
+    "title": "The Binding Effect: Analyzing How Multi-Dimensional Cues Form Gender Bias in Instruction TTS"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.24066",
+    "pdf_url": "https://arxiv.org/pdf/2606.24066.pdf",
+    "title": "VieSpeaker: A Large-Scale Vietnamese Speaker Recognition Dataset Beyond Visual Dependency"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.21305",
+    "pdf_url": "https://arxiv.org/pdf/2606.21305.pdf",
+    "title": "LISE : Listenable Interpretable Speaker Embeddings"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.24781",
+    "pdf_url": "https://arxiv.org/pdf/2606.24781.pdf",
+    "title": "Assessing Distribution Shift in Human Activity Recognition for Domain Generalization"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.24655",
+    "pdf_url": "https://arxiv.org/pdf/2606.24655.pdf",
+    "title": "AI-PAVE-Br: Leveraging Large Language Models for Enhanced Product Attribute Value Extraction through a Golden Set Approach"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.24619",
+    "pdf_url": "https://arxiv.org/pdf/2606.24619.pdf",
+    "title": "When CQs Go Wrong: Challenges in CQ Verification with OE-Assist"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.24453",
+    "pdf_url": "https://arxiv.org/pdf/2606.24453.pdf",
+    "title": "Bayesian control for coding agents"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.24420",
+    "pdf_url": "https://arxiv.org/pdf/2606.24420.pdf",
+    "title": "Beyond Logprobs: A Multi-Signal Confidence Engine for LLM-Based Document Field Extraction"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.24416",
+    "pdf_url": "https://arxiv.org/pdf/2606.24416.pdf",
+    "title": "Agentic AI for Bilevel Long-Term Optimization of Policy-Driven Physical Layer Systems"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.24414",
+    "pdf_url": "https://arxiv.org/pdf/2606.24414.pdf",
+    "title": "Cycle-Consistent Neural Explanation of Formal Verification Certificates"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.24311",
+    "pdf_url": "https://arxiv.org/pdf/2606.24311.pdf",
+    "title": "LemonHarness Technical Report"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.24124",
+    "pdf_url": "https://arxiv.org/pdf/2606.24124.pdf",
+    "title": "VeryTrace: Verifying Reasoning Traces through Compilable Formalism and Structured Verification"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.24112",
+    "pdf_url": "https://arxiv.org/pdf/2606.24112.pdf",
+    "title": "ReMMD: Realistic Multilingual Multi-Image Agentic Verification for Multimodal Misinformation Detection"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.23989",
+    "pdf_url": "https://arxiv.org/pdf/2606.23989.pdf",
+    "title": "Faithful by Construction: Claim-Anchored Attribution for Multi-Document Summarization"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.23913",
+    "pdf_url": "https://arxiv.org/pdf/2606.23913.pdf",
+    "title": "Closing the Loop: Formally Verified Law as a Reward Signal for Self-Improving Legal AI"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.23404",
+    "pdf_url": "https://arxiv.org/pdf/2606.23404.pdf",
+    "title": "ReasoningLens: Hierarchical Visualization and Diagnostic Auditing for Large Reasoning Models"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.23175",
+    "pdf_url": "https://arxiv.org/pdf/2606.23175.pdf",
+    "title": "Position: Correct Answer, Wrong Mechanism -- When AI Scientists Defend General Claims Their Own Data Contradicts"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.22992",
+    "pdf_url": "https://arxiv.org/pdf/2606.22992.pdf",
+    "title": "Predicate Importance Estimation and Decoupled Rationale-Score Distillation for Entity Alignment"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.22901",
+    "pdf_url": "https://arxiv.org/pdf/2606.22901.pdf",
+    "title": "Explainable AI in Speaker Recognition -- Attention Map Visualisation and Evaluation"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.22883",
+    "pdf_url": "https://arxiv.org/pdf/2606.22883.pdf",
+    "title": "CLI-Universe: Towards Verifiable Task Synthesis Engine for Terminal Agents"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.24528",
+    "pdf_url": "https://arxiv.org/pdf/2606.24528.pdf",
+    "title": "SphereVBx: Spherical Variational Bayes Clustering for Simplified EEND-VC Diarization"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.22868",
+    "pdf_url": "https://arxiv.org/pdf/2606.22868.pdf",
+    "title": "MSU-Bench: Towards Speaker-Centric Understanding in Conversational Multi-Speaker Scenarios"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.22369",
+    "pdf_url": "https://arxiv.org/pdf/2606.22369.pdf",
+    "title": "Kiwano: A Cutting-Edge Open-Source Toolkit for Speaker Verification"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.21979",
+    "pdf_url": "https://arxiv.org/pdf/2606.21979.pdf",
+    "title": "Toward Open-Set Speaker Attribute Prediction with Keyword-Appended LLM Embeddings"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.21215",
+    "pdf_url": "https://arxiv.org/pdf/2606.21215.pdf",
+    "title": "Speaker Identity in Non-Verbal Vocalizations: Conditional Distillation and Mixture of Experts Approach"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.21157",
+    "pdf_url": "https://arxiv.org/pdf/2606.21157.pdf",
+    "title": "SDP-Codec: A Speaker-Decoupled Speech Codec with Pitch Injection for Low-Bitrate Coding and Zero-Shot Voice Conversion"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.20478",
+    "pdf_url": "https://arxiv.org/pdf/2606.20478.pdf",
+    "title": "Beyond Speaker Independence: Evaluating Cross-Lingual Acoustic-to-Articulatory Inversion Across Finnish and Russian"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.20218",
+    "pdf_url": "https://arxiv.org/pdf/2606.20218.pdf",
+    "title": "Zero-VC: Zero-Lookahead Streaming Voice Conversion via Speaker Anonymization"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.20106",
+    "pdf_url": "https://arxiv.org/pdf/2606.20106.pdf",
+    "title": "Personalized Keyword Spotting for User-Defined Keywords Leveraging Text-Independent Speaker Verification"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.19974",
+    "pdf_url": "https://arxiv.org/pdf/2606.19974.pdf",
+    "title": "Interpreting Content and Speaker Characteristics in Factorised Self-Supervised Subspaces"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.19325",
+    "pdf_url": "https://arxiv.org/pdf/2606.19325.pdf",
+    "title": "Reference-Driven Multi-Speaker Audio Scene Generation from In-the-Wild Priors"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.18134",
+    "pdf_url": "https://arxiv.org/pdf/2606.18134.pdf",
+    "title": "Grounding Spoken LLMs in Multi-Speaker Audio via Diarization Conditioning"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.17542",
+    "pdf_url": "https://arxiv.org/pdf/2606.17542.pdf",
+    "title": "Evaluating Large Language Models Abilities for Addressee, Turn-change, and Next Speaker Prediction in Meetings"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.17416",
+    "pdf_url": "https://arxiv.org/pdf/2606.17416.pdf",
+    "title": "L-Proto: Language-Aware Episodic Prototypical Training for Multilingual Speaker Verification"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.17258",
+    "pdf_url": "https://arxiv.org/pdf/2606.17258.pdf",
+    "title": "Single frequency filtering based multi-speaker direction of arrival estimation from stereo recordings"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.16546",
+    "pdf_url": "https://arxiv.org/pdf/2606.16546.pdf",
+    "title": "Confidence Score Guided Incremental and Speaker Adaptive Pseudo-Labeling for Semi-Supervised Elderly Speech Recognition"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.16539",
+    "pdf_url": "https://arxiv.org/pdf/2606.16539.pdf",
+    "title": "Decoding while Adapting: Zero-Shot Online Speaker Adaptation via Audio-Textual Prompts for Elderly Speech Recognition"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.16115",
+    "pdf_url": "https://arxiv.org/pdf/2606.16115.pdf",
+    "title": "Stabilizing Short Duration Speaker Verification through Neural Re-scoring with Hybrid Enrollment"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.15313",
+    "pdf_url": "https://arxiv.org/pdf/2606.15313.pdf",
+    "title": "DDPO-VC: Speaker De-Identification via Diffusion Denoising Policy Optimization"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.15267",
+    "pdf_url": "https://arxiv.org/pdf/2606.15267.pdf",
+    "title": "Dynamic Prosody Prediction in LLM-based TTS for Improving Speaker Similarity"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.14321",
+    "pdf_url": "https://arxiv.org/pdf/2606.14321.pdf",
+    "title": "MaskedFOP: Polyglot Speaker Identification under Missing Visual Modality via Cascaded Graph Label Propagation"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.14091",
+    "pdf_url": "https://arxiv.org/pdf/2606.14091.pdf",
+    "title": "Who Spoke When in Multi-Conversation: Target Speaker Tagging Task and Benchmark"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.14030",
+    "pdf_url": "https://arxiv.org/pdf/2606.14030.pdf",
+    "title": "Efficiency-Performance Trade-offs in Neural Speaker Diarization via Structured Pruning and Low-Bit Quantization"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.13109",
+    "pdf_url": "https://arxiv.org/pdf/2606.13109.pdf",
+    "title": "Generating Training Targets for Real-World Speech Enhancement via Close-to-Distant Microphone Projection"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.13095",
+    "pdf_url": "https://arxiv.org/pdf/2606.13095.pdf",
+    "title": "Balancing ASR and diarization in end-to-end LLMs for multi-talker speech recognition"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.13712",
+    "pdf_url": "https://arxiv.org/pdf/2606.13712.pdf",
+    "title": "Multimodal Speaker Identification in Classroom Environments"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.12495",
+    "pdf_url": "https://arxiv.org/pdf/2606.12495.pdf",
+    "title": "Missing-Token Prompted Reliability-Aware Fusion for Robust Polyglot Speaker Identification"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.11795",
+    "pdf_url": "https://arxiv.org/pdf/2606.11795.pdf",
+    "title": "Tight Boundary Prediction in Speaker Diarization Using Causal-Anticausal Consistency"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.10853",
+    "pdf_url": "https://arxiv.org/pdf/2606.10853.pdf",
+    "title": "Speech Encoder Fusion for LLM-based Automatic Speech Recognition"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.10654",
+    "pdf_url": "https://arxiv.org/pdf/2606.10654.pdf",
+    "title": "Speaker Group Encoding in Self-supervised Speech Recognition Models"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.10213",
+    "pdf_url": "https://arxiv.org/pdf/2606.10213.pdf",
+    "title": "Automated Pronunciation Evaluation for Korean Toddler Speech using Speech Diarization and Self-Supervised Learning"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.08678",
+    "pdf_url": "https://arxiv.org/pdf/2606.08678.pdf",
+    "title": "Speaker-Invariant Representation Learning for Spoofing Detection via Gradient Reversal and A Variational Information Bottleneck"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.08505",
+    "pdf_url": "https://arxiv.org/pdf/2606.08505.pdf",
+    "title": "Fast and Robust On-Device Speaker Diarization: Relative Minimum Cluster Size for Stride-Accelerated Pipelines"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.08087",
+    "pdf_url": "https://arxiv.org/pdf/2606.08087.pdf",
+    "title": "Assessing the Energy and Carbon Emissions of Neural Speaker Verification Model in Training and Inference"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.08078",
+    "pdf_url": "https://arxiv.org/pdf/2606.08078.pdf",
+    "title": "On Low-Bit Quantization Errors in Speaker Verification: Diagnostic and Mitigation"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.07210",
+    "pdf_url": "https://arxiv.org/pdf/2606.07210.pdf",
+    "title": "A Large-Scale Per-Speaker Analysis of Re-identification Risk in Speech Anonymization"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.06795",
+    "pdf_url": "https://arxiv.org/pdf/2606.06795.pdf",
+    "title": "BiEAR: A Human Auditory-Inspired Adaptive Binaural Front-end for Multi-Speaker Localisation and Distance Estimation"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.06740",
+    "pdf_url": "https://arxiv.org/pdf/2606.06740.pdf",
+    "title": "Multilingual Multi-Speaker Unit Vocoders: A Systematic Analysis of Discrete Speech Representations"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.06211",
+    "pdf_url": "https://arxiv.org/pdf/2606.06211.pdf",
+    "title": "FiLM-Based Speaker Conditioning of a SpeechLLM for Pathological Speech Recognition"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.05739",
+    "pdf_url": "https://arxiv.org/pdf/2606.05739.pdf",
+    "title": "Do speech foundation models perceive speaker similarity as humans do?"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.03283",
+    "pdf_url": "https://arxiv.org/pdf/2606.03283.pdf",
+    "title": "SpeakerCard-1M: An Evidence-Grounded Speaker Card Corpus for In-the-Wild Speaker Verification"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.02400",
+    "pdf_url": "https://arxiv.org/pdf/2606.02400.pdf",
+    "title": "SoulX-Transcriber: A Robust End-to-End Framework for Multi-Speaker Speech Transcription"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.02185",
+    "pdf_url": "https://arxiv.org/pdf/2606.02185.pdf",
+    "title": "Breaking the Pair: Evaluating Dyadic Interaction via Speaker Switching"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2606.01909",
+    "pdf_url": "https://arxiv.org/pdf/2606.01909.pdf",
+    "title": "Echo: A Joint-Embedding Predictive Architecture for Speaker Diarization and Speech Recognition in a Shared Latent Space"
+  },
+  {
+    "field": "speaker_recognition",
+    "arxiv_id": "2605.27062",
+    "pdf_url": "https://arxiv.org/pdf/2605.27062.pdf",
+    "title": "FalAR: A Large-scale Speaker-Annotated European Portuguese Speech Corpus of Parliamentary Sessions"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.24667",
+    "pdf_url": "https://arxiv.org/pdf/2606.24667.pdf",
+    "title": "DREAM: Dense Retrieval Embeddings via Autoregressive Modeling"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.24604",
+    "pdf_url": "https://arxiv.org/pdf/2606.24604.pdf",
+    "title": "Uncertainty-Aware Longitudinal Forecasting of Alzheimer's Disease Progression Using Deep Learning"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.24512",
+    "pdf_url": "https://arxiv.org/pdf/2606.24512.pdf",
+    "title": "A Multi-Stage Separation-and-Classification Framework Guided by Complementary Acoustic-to-Semantic Clues"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.24501",
+    "pdf_url": "https://arxiv.org/pdf/2606.24501.pdf",
+    "title": "UOL@IDEM at BEA 2026 Shared Task 1: Neural Fusion and Feature-Rich Modeling for L1-Aware Vocabulary Difficulty Prediction"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.24420",
+    "pdf_url": "https://arxiv.org/pdf/2606.24420.pdf",
+    "title": "Beyond Logprobs: A Multi-Signal Confidence Engine for LLM-Based Document Field Extraction"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.24370",
+    "pdf_url": "https://arxiv.org/pdf/2606.24370.pdf",
+    "title": "When Helpfulness Overrides Causal Caution: Context-Dependent Suppression and Recovery in LLMs"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.24347",
+    "pdf_url": "https://arxiv.org/pdf/2606.24347.pdf",
+    "title": "MVG-KAN: Multi-View Geo-Wind Guided KAN for PM$_{2.5}$ Forecasting"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.24331",
+    "pdf_url": "https://arxiv.org/pdf/2606.24331.pdf",
+    "title": "Transformer-Based Language Models Across Domain Verticals: Architectures, Applications and Critical Assessment"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.24237",
+    "pdf_url": "https://arxiv.org/pdf/2606.24237.pdf",
+    "title": "Towards Federated Long-Tailed Graph Learning: An Energy-Guided Dual Decoupling Approach"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.24184",
+    "pdf_url": "https://arxiv.org/pdf/2606.24184.pdf",
+    "title": "Project Ariadne: Prompt-Conditioned Route Generation for Synthesis Planning"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.24648",
+    "pdf_url": "https://arxiv.org/pdf/2606.24648.pdf",
+    "title": "ParaPairAudioBench: Paralinguistic Pairwise Audio Benchmark for LALM-as-a-Judge"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.24523",
+    "pdf_url": "https://arxiv.org/pdf/2606.24523.pdf",
+    "title": "Poster: Exploring the Limits of Audio-Based Detection of Turkish Phone Call Scams"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.24286",
+    "pdf_url": "https://arxiv.org/pdf/2606.24286.pdf",
+    "title": "AVOC: Enhancing Hour-Level Audio-Video Understanding in Omni-Modal LLMs via Retrieval-Inspired Token Compression"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.24173",
+    "pdf_url": "https://arxiv.org/pdf/2606.24173.pdf",
+    "title": "Lightweight Transformer Models for On-Device Fault Detection: A Benchmark Study on Resource-Constrained Deployment"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.24825",
+    "pdf_url": "https://arxiv.org/pdf/2606.24825.pdf",
+    "title": "L3Cube-MahaPOS: A Marathi Part-of-Speech Tagging Dataset and BERT Models"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.24745",
+    "pdf_url": "https://arxiv.org/pdf/2606.24745.pdf",
+    "title": "Beyond U-Net: A Latent-Representation-Aligned Skip-Free Backbone for Flow-Matching Speech Enhancement"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.24644",
+    "pdf_url": "https://arxiv.org/pdf/2606.24644.pdf",
+    "title": "Measuring User's Mental Models of Speech Translation in Human-AI Collaboration"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.24359",
+    "pdf_url": "https://arxiv.org/pdf/2606.24359.pdf",
+    "title": "Automatic Part-of-Speech Tagging of Arabic-English Dictionary Senses through WordNet"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.11616",
+    "pdf_url": "https://arxiv.org/pdf/2606.11616.pdf",
+    "title": "DeMix: Debugging Training Data with Mixed Data Error Types by Investigating Influence Vectors"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2602.13481",
+    "pdf_url": "https://arxiv.org/pdf/2602.13481.pdf",
+    "title": "Blind Deconvolution Demixing using Modulated Inputs"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2401.08678",
+    "pdf_url": "https://arxiv.org/pdf/2401.08678.pdf",
+    "title": "Sub-band and Full-band Interactive U-Net with DPRNN for Demixing Cross-talk Stereo Music"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2310.03480",
+    "pdf_url": "https://arxiv.org/pdf/2310.03480.pdf",
+    "title": "The ICASSP SP Cadenza Challenge: Music Demixing/Remixing for Hearing Aids"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2308.06981",
+    "pdf_url": "https://arxiv.org/pdf/2308.06981.pdf",
+    "title": "The Sound Demixing Challenge 2023 $\\unicode{x2013}$ Cinematic Demixing Track"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2308.06979",
+    "pdf_url": "https://arxiv.org/pdf/2308.06979.pdf",
+    "title": "The Sound Demixing Challenge 2023 $\\unicode{x2013}$ Music Demixing Track"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2307.16425",
+    "pdf_url": "https://arxiv.org/pdf/2307.16425.pdf",
+    "title": "All-In-One Metrical And Functional Structure Analysis With Neighborhood Attentions on Demixed Audio"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2306.09382",
+    "pdf_url": "https://arxiv.org/pdf/2306.09382.pdf",
+    "title": "Sound Demixing Challenge 2023 Music Demixing Track Technical Report: TFC-TDF-UNet v3"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2305.07489",
+    "pdf_url": "https://arxiv.org/pdf/2305.07489.pdf",
+    "title": "Benchmarks and leaderboards for sound demixing tasks"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.24137",
+    "pdf_url": "https://arxiv.org/pdf/2606.24137.pdf",
+    "title": "Joint Learning of Covariance Estimation and White Noise Gain for Robust MVDR Beamforming"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.22522",
+    "pdf_url": "https://arxiv.org/pdf/2606.22522.pdf",
+    "title": "Generative Site-Specific Beamforming for UPAs via Decoupled Channel Sensing"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.19666",
+    "pdf_url": "https://arxiv.org/pdf/2606.19666.pdf",
+    "title": "Degrees of Freedom and Beamforming for Large Intelligent Surfaces"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.20741",
+    "pdf_url": "https://arxiv.org/pdf/2606.20741.pdf",
+    "title": "Beamforming and RIS-Aided Ambient Backscatter Communications with Residual-Feature SVM Detection"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.17484",
+    "pdf_url": "https://arxiv.org/pdf/2606.17484.pdf",
+    "title": "Exploiting RIS Optimization Limits for Multi-User Beamforming and Signal Suppression"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.17306",
+    "pdf_url": "https://arxiv.org/pdf/2606.17306.pdf",
+    "title": "Robust Beamforming Design for Secure Uplink NOMA-ISAC"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.16717",
+    "pdf_url": "https://arxiv.org/pdf/2606.16717.pdf",
+    "title": "Sensing-Assisted Predictive Beamforming for UAV-Enabled Ocean Monitoring Networks"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.15477",
+    "pdf_url": "https://arxiv.org/pdf/2606.15477.pdf",
+    "title": "Universal adaptive beamforming: A Bayesian approach"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.14499",
+    "pdf_url": "https://arxiv.org/pdf/2606.14499.pdf",
+    "title": "Beamforming Design for Stem-Connected Microwave Linear Analog Computer (MiLAC)-Aided Multiuser MISO Downlinks"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.12321",
+    "pdf_url": "https://arxiv.org/pdf/2606.12321.pdf",
+    "title": "Bending the Rules of Propagation: Caustic Beamforming for Next-Generation Wireless Systems"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.11829",
+    "pdf_url": "https://arxiv.org/pdf/2606.11829.pdf",
+    "title": "Parametric Channel Estimation with Hardware Impaired Hybrid Beamformers: Sensing, Communications, and Power Efficiency Tradeoffs"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.11342",
+    "pdf_url": "https://arxiv.org/pdf/2606.11342.pdf",
+    "title": "Beamforming Gain with Single-RF Movable Arrays"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.09652",
+    "pdf_url": "https://arxiv.org/pdf/2606.09652.pdf",
+    "title": "Throughput Analysis for Near-Field Mobile Communications: Beamfocusing or Caustic Beamforming?"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.08385",
+    "pdf_url": "https://arxiv.org/pdf/2606.08385.pdf",
+    "title": "A Switching Beamformer for Highly Non-Stationary Environments"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.07104",
+    "pdf_url": "https://arxiv.org/pdf/2606.07104.pdf",
+    "title": "Robust Secure Beamforming for Movable Antenna Enhanced Integrated Sensing and Communications"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.06732",
+    "pdf_url": "https://arxiv.org/pdf/2606.06732.pdf",
+    "title": "Angular Sector-Based Sparse Array Design for Adaptive Beamforming Using Deep Learning"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.06723",
+    "pdf_url": "https://arxiv.org/pdf/2606.06723.pdf",
+    "title": "Deep Learning Based Sparse Array Design with Pre-Steering for Adaptive Beamforming"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.06110",
+    "pdf_url": "https://arxiv.org/pdf/2606.06110.pdf",
+    "title": "Subarray based Wideband Beamforming and Variational Sparse CSI Estimation for Low-Resolution MU THz MIMO Systems"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.04584",
+    "pdf_url": "https://arxiv.org/pdf/2606.04584.pdf",
+    "title": "SHB-AE: Spherical harmonic beamforming based Ambisonics encoding and upscaling method for smartphone microphone array"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2606.01564",
+    "pdf_url": "https://arxiv.org/pdf/2606.01564.pdf",
+    "title": "Deconstructing the Composite Channel for Beyond Diagonal RIS: Channel Estimation and Beamforming Design"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2605.29481",
+    "pdf_url": "https://arxiv.org/pdf/2605.29481.pdf",
+    "title": "Hybrid Digital and Analog Airy Beamforming for Near-Field Multi-User Communications"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2605.24825",
+    "pdf_url": "https://arxiv.org/pdf/2605.24825.pdf",
+    "title": "Time Segmented Beamforming via Dynamic Programming: Theory and Implementation"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2605.23427",
+    "pdf_url": "https://arxiv.org/pdf/2605.23427.pdf",
+    "title": "Movable-Antenna-Enhanced ISAC: Optimal Antenna Trajectory and Beamforming Design"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2605.22360",
+    "pdf_url": "https://arxiv.org/pdf/2605.22360.pdf",
+    "title": "Low-Complexity Tensor Beamforming for RIS-Aided Multiuser Multistream MIMO Systems"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2605.21831",
+    "pdf_url": "https://arxiv.org/pdf/2605.21831.pdf",
+    "title": "Site-Specific Beamforming for Full-Duplex Massive MIMO Systems via Implicit Channel Estimation"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2605.21141",
+    "pdf_url": "https://arxiv.org/pdf/2605.21141.pdf",
+    "title": "Linearly Constrained Deep Beamformer for Multi-Speaker Scenarios"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2605.21020",
+    "pdf_url": "https://arxiv.org/pdf/2605.21020.pdf",
+    "title": "Microwave Linear Analog Computer (MiLAC)-Aided MIMO Radar Sensing: Transmit Beamforming Design and DoA Estimation"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2605.19489",
+    "pdf_url": "https://arxiv.org/pdf/2605.19489.pdf",
+    "title": "DJSCC-Enabled Multi-User Semantic CSI Feedback for Hybrid Beamforming in Dual-Polarized cmWave Massive MIMO"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2605.16057",
+    "pdf_url": "https://arxiv.org/pdf/2605.16057.pdf",
+    "title": "Holographic Airy Beamforming: Curved Trajectory Optimization for Blockage-Resilient Terahertz Communications"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2605.16006",
+    "pdf_url": "https://arxiv.org/pdf/2605.16006.pdf",
+    "title": "Reciprocal Beyond Diagonal Reconfigurable Intelligent Surface: Distributed Scattering Matrix Design and MIMO Beamforming via Fractional Programming and Manifold Optimization"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2605.15954",
+    "pdf_url": "https://arxiv.org/pdf/2605.15954.pdf",
+    "title": "Robust Beamforming for Near-Field STAR-RIS-Enabled ISCPT"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2605.15808",
+    "pdf_url": "https://arxiv.org/pdf/2605.15808.pdf",
+    "title": "Joint Mobile User Positioning and Passive Target Sensing using Optimized Sequential Beamforming"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2605.14919",
+    "pdf_url": "https://arxiv.org/pdf/2605.14919.pdf",
+    "title": "Transmit Beamforming for High-Rate Underwater Acoustic Communications"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2605.11286",
+    "pdf_url": "https://arxiv.org/pdf/2605.11286.pdf",
+    "title": "Adaptive Diagonal Loading using Krylov Subspaces for Robust Beamforming"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2605.08554",
+    "pdf_url": "https://arxiv.org/pdf/2605.08554.pdf",
+    "title": "Online Segmented Beamforming via Dynamic Programming"
+  },
+  {
+    "field": "sound_separation",
+    "arxiv_id": "2605.08039",
+    "pdf_url": "https://arxiv.org/pdf/2605.08039.pdf",
+    "title": "Joint Beamforming and Antenna Placement Optimization in Pinching Antenna Systems with User Mobility: A Deep Reinforcement Learning Approach"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.24885",
+    "pdf_url": "https://arxiv.org/pdf/2606.24885.pdf",
+    "title": "Sonus Health: Calibrated Heart-Murmur Detection from Smartphone-Based Veterinary Auscultation"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.24813",
+    "pdf_url": "https://arxiv.org/pdf/2606.24813.pdf",
+    "title": "A Methodology for Characterizing Underwater Radiated Noise from Submerged Electric Vehicles in a Coastal Environment: An AUV Test Case"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.24790",
+    "pdf_url": "https://arxiv.org/pdf/2606.24790.pdf",
+    "title": "Grad Detect: Gradient-Based Hallucination Detection in LLMs"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.24648",
+    "pdf_url": "https://arxiv.org/pdf/2606.24648.pdf",
+    "title": "ParaPairAudioBench: Paralinguistic Pairwise Audio Benchmark for LALM-as-a-Judge"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.24619",
+    "pdf_url": "https://arxiv.org/pdf/2606.24619.pdf",
+    "title": "When CQs Go Wrong: Challenges in CQ Verification with OE-Assist"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.24523",
+    "pdf_url": "https://arxiv.org/pdf/2606.24523.pdf",
+    "title": "Poster: Exploring the Limits of Audio-Based Detection of Turkish Phone Call Scams"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.24509",
+    "pdf_url": "https://arxiv.org/pdf/2606.24509.pdf",
+    "title": "A Fair Evaluation of Graph Foundation Models for Node Property Prediction"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.24476",
+    "pdf_url": "https://arxiv.org/pdf/2606.24476.pdf",
+    "title": "WiWorld-RealData: A Real-World Multi-Modal Dataset for 6G Wireless World Models"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.24337",
+    "pdf_url": "https://arxiv.org/pdf/2606.24337.pdf",
+    "title": "Meet UD_Czech-PDTC: A Large and Genre-Rich Treebank in Universal Dependencies"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.24324",
+    "pdf_url": "https://arxiv.org/pdf/2606.24324.pdf",
+    "title": "Prague Dependency Treebank -- Consolidated 2.0: Enriching a Complex Annotation Scheme"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.24307",
+    "pdf_url": "https://arxiv.org/pdf/2606.24307.pdf",
+    "title": "Real-Time Interactive Music Generation via Data-Free Streaming Consistency Distillation"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.24127",
+    "pdf_url": "https://arxiv.org/pdf/2606.24127.pdf",
+    "title": "DTT-BSR+: A Generative-Regression Cascade for Music Source Restoration"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.22726",
+    "pdf_url": "https://arxiv.org/pdf/2606.22726.pdf",
+    "title": "Text Dictates, Music Decorates: Energy-based Attention for Editable Dance Motion Generation"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.22708",
+    "pdf_url": "https://arxiv.org/pdf/2606.22708.pdf",
+    "title": "Libretto: Giving LLM Agents a Sense of Musical Structure"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.22460",
+    "pdf_url": "https://arxiv.org/pdf/2606.22460.pdf",
+    "title": "Music Playlist Captioning at Scale with Large Language Models"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.22272",
+    "pdf_url": "https://arxiv.org/pdf/2606.22272.pdf",
+    "title": "MixedPEFT: Combining Multiple PEFT Methods with Mixed Objectives for Unsupervised Domain Adaptation"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.21670",
+    "pdf_url": "https://arxiv.org/pdf/2606.21670.pdf",
+    "title": "Improving Text-to-Music Generation with Human Preference Rewards"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.21018",
+    "pdf_url": "https://arxiv.org/pdf/2606.21018.pdf",
+    "title": "LK Jam: System Architecture and Implementation of a Real-Time Human-AI Interactive Music Generation System using Role-Aware GRU"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.20210",
+    "pdf_url": "https://arxiv.org/pdf/2606.20210.pdf",
+    "title": "Augmenting Game AI with Deep Reinforcement Learning"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.19638",
+    "pdf_url": "https://arxiv.org/pdf/2606.19638.pdf",
+    "title": "MiqraBERT: Regression-Based Sentence-BERT Finetuning for Biblical Hebrew Parallel Detection"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.18985",
+    "pdf_url": "https://arxiv.org/pdf/2606.18985.pdf",
+    "title": "SingFox: A Multi-Lingual Singfake Detection Corpus"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.18790",
+    "pdf_url": "https://arxiv.org/pdf/2606.18790.pdf",
+    "title": "Closing the Loop: PID Feedback Control for Interpretable Activation Steering in Symbolic Music Generation"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.18222",
+    "pdf_url": "https://arxiv.org/pdf/2606.18222.pdf",
+    "title": "Darshana Graph: A Parallel Commentary Corpus for Comparative Indian Philosophy, with Stylometric and Exploratory Graph Analyses"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.17301",
+    "pdf_url": "https://arxiv.org/pdf/2606.17301.pdf",
+    "title": "Turning music identification into a neural forward pass"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.17006",
+    "pdf_url": "https://arxiv.org/pdf/2606.17006.pdf",
+    "title": "TuneJury: An Open Metric for Improving Music Generation Preference Alignment"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.16641",
+    "pdf_url": "https://arxiv.org/pdf/2606.16641.pdf",
+    "title": "PIANO: Personalized Reranking via Information Aggregation Node for Music Search Optimization"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.16612",
+    "pdf_url": "https://arxiv.org/pdf/2606.16612.pdf",
+    "title": "Beyond Artifacts: Towards Generalizable Synthetic Song Detection via Music-Intrinsic Features"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.16551",
+    "pdf_url": "https://arxiv.org/pdf/2606.16551.pdf",
+    "title": "Learning Input-Channel Permutation Equivariance for Multi-Channel Source Separation: Reducing Bleeding in Small Music Ensembles"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.15088",
+    "pdf_url": "https://arxiv.org/pdf/2606.15088.pdf",
+    "title": "When the Same Musical Knowledge Forgets Differently: A Clean Probe of Pathway-Dependent Forgetting"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.13858",
+    "pdf_url": "https://arxiv.org/pdf/2606.13858.pdf",
+    "title": "Mood-Aware Music Recommendation: Integrating User Affective Signals into Ranking Systems"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.13626",
+    "pdf_url": "https://arxiv.org/pdf/2606.13626.pdf",
+    "title": "Generative Modeling of Bach-Style Symbolic Music: A Comparative Study of Autoregressive, Latent-Variable, and Adversarial Approaches"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.13020",
+    "pdf_url": "https://arxiv.org/pdf/2606.13020.pdf",
+    "title": "SciR: A Controllable Benchmark for Scientific Reasoning in LLMs"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.11903",
+    "pdf_url": "https://arxiv.org/pdf/2606.11903.pdf",
+    "title": "Snapping Matters: Context-Aware Onset Refinement for Automatic Music Transcription"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.11886",
+    "pdf_url": "https://arxiv.org/pdf/2606.11886.pdf",
+    "title": "Real-Time Language Model Jamming: A Case Study for Live Music Accompaniment Generation"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.10010",
+    "pdf_url": "https://arxiv.org/pdf/2606.10010.pdf",
+    "title": "DeRA-MOS: Optimizing Text-to-Music Evaluation via Decoupled Listwise Ranking and Modality Alignment"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.08722",
+    "pdf_url": "https://arxiv.org/pdf/2606.08722.pdf",
+    "title": "Can LLMs understand LilyPond? A benchmark for symbolic music generation and understanding"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.08663",
+    "pdf_url": "https://arxiv.org/pdf/2606.08663.pdf",
+    "title": "Probing Token Spaces under Generator Shift in AI-Generated Music Detection"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.08025",
+    "pdf_url": "https://arxiv.org/pdf/2606.08025.pdf",
+    "title": "Arabic Sentence Segmentation Across Genres and Punctuation Conditions"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.07387",
+    "pdf_url": "https://arxiv.org/pdf/2606.07387.pdf",
+    "title": "Making the Most of Limited Data: Score-Aware Training for Text-to-Music Generation"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.07334",
+    "pdf_url": "https://arxiv.org/pdf/2606.07334.pdf",
+    "title": "How Far Can Chord-Symbol Time-Series Adaptation Carry Genre Identity? Capabilities and Boundaries in Multi-Genre Chord-Symbol Modeling"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.07207",
+    "pdf_url": "https://arxiv.org/pdf/2606.07207.pdf",
+    "title": "Entropy as a Structural Prior: How a Log-Barrier on DiT Belief Space Drives Musical Diversity and Development"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.06615",
+    "pdf_url": "https://arxiv.org/pdf/2606.06615.pdf",
+    "title": "FIGMA: Towards FIne-Grained Music retrievAl"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.05522",
+    "pdf_url": "https://arxiv.org/pdf/2606.05522.pdf",
+    "title": "Exploring LLMs for South Asian Music Understanding and Generation"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.04106",
+    "pdf_url": "https://arxiv.org/pdf/2606.04106.pdf",
+    "title": "Building The Ph(ysical)AI Layer Of Machine Intelligence"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.04040",
+    "pdf_url": "https://arxiv.org/pdf/2606.04040.pdf",
+    "title": "Channel-Oriented Design for EEG-to-Music Reconstruction"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.01686",
+    "pdf_url": "https://arxiv.org/pdf/2606.01686.pdf",
+    "title": "HAIM: Human-AI Music Datasets for AI Music Production Tracking Benchmark"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.01473",
+    "pdf_url": "https://arxiv.org/pdf/2606.01473.pdf",
+    "title": "A Minimalist Brain-Computer Musical Interface for Real-Time Emotion-Driven Sonification: System Design and Preliminary Evaluation"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2606.01393",
+    "pdf_url": "https://arxiv.org/pdf/2606.01393.pdf",
+    "title": "Dr. DocBench: A Comprehensive Benchmark for Expert-Level and Difficult Document Parsing"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2605.31295",
+    "pdf_url": "https://arxiv.org/pdf/2605.31295.pdf",
+    "title": "Latent Space Disentanglement via Activation Steering for Interpretable Attribute Control in Symbolic Music Generation"
+  },
+  {
+    "field": "sound_classification",
+    "arxiv_id": "2605.31053",
+    "pdf_url": "https://arxiv.org/pdf/2605.31053.pdf",
+    "title": "AnchorSteer: Self-Discovered Concept Injection for Structure-Preserving Music Editing"
+  }
+]

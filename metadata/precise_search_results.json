@@ -1,0 +1,4267 @@
+{
+  "speech_recognition": [
+    {
+      "title": "Data Scale, Not Latency, Shapes Cross-Lingual Encoder Transfer in Streaming ASR",
+      "arxiv_id": "2606.24169",
+      "url": "https://arxiv.org/abs/2606.24169",
+      "pdf_url": "https://arxiv.org/pdf/2606.24169.pdf",
+      "year": 2026,
+      "authors": [
+        "Nenad Banfic"
+      ],
+      "category": "cs.AI",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Progressive Alignment Objectives for Aligner-Encoder based ASR",
+      "arxiv_id": "2606.24147",
+      "url": "https://arxiv.org/abs/2606.24147",
+      "pdf_url": "https://arxiv.org/pdf/2606.24147.pdf",
+      "year": 2026,
+      "authors": [
+        "Jaeyong Lee",
+        "Masato Mimura",
+        "Takafumi Moriya"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Autoencoder based optimized SSL representations: Complexity Minimization and improved Dysarthric ASR",
+      "arxiv_id": "2606.24088",
+      "url": "https://arxiv.org/abs/2606.24088",
+      "pdf_url": "https://arxiv.org/pdf/2606.24088.pdf",
+      "year": 2026,
+      "authors": [
+        "Paban Sapkota",
+        "Hemant Kumar Kathania",
+        "Mikko Kurimo"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Audio--Image Alignment as a Continued-Pretraining Stage Improves Low-Resource ASR",
+      "arxiv_id": "2606.24080",
+      "url": "https://arxiv.org/abs/2606.24080",
+      "pdf_url": "https://arxiv.org/pdf/2606.24080.pdf",
+      "year": 2026,
+      "authors": [
+        "Sujith Pulikodan",
+        "Nihar Desai",
+        "Prasanta Kumar Ghosh"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "From Text Metrics to Model Internals: A Study of Whisper ASR Hallucination Detection",
+      "arxiv_id": "2606.23060",
+      "url": "https://arxiv.org/abs/2606.23060",
+      "pdf_url": "https://arxiv.org/pdf/2606.23060.pdf",
+      "year": 2026,
+      "authors": [
+        "Jan Jasiński",
+        "Mateusz Barański",
+        "Julitta Bartolewska"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "HALAS: A Human-Annotated Dataset of Hallucinations of Modern ASR Systems",
+      "arxiv_id": "2606.23048",
+      "url": "https://arxiv.org/abs/2606.23048",
+      "pdf_url": "https://arxiv.org/pdf/2606.23048.pdf",
+      "year": 2026,
+      "authors": [
+        "Mateusz Barański",
+        "Jan Jasiński",
+        "Julitta Bartolewska"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "From Speech to Text Corpora: Evaluating ASR-Based Data Acquisition for Low-Resource Fongbe and Hausa",
+      "arxiv_id": "2606.22274",
+      "url": "https://arxiv.org/abs/2606.22274",
+      "pdf_url": "https://arxiv.org/pdf/2606.22274.pdf",
+      "year": 2026,
+      "authors": [
+        "Mahounan Pericles Adjovi",
+        "Victor Olufemi",
+        "Roald Eiselen"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Adding Robust Code-Switching Capabilities to High Performance Multilingual ASR",
+      "arxiv_id": "2606.21990",
+      "url": "https://arxiv.org/abs/2606.21990",
+      "pdf_url": "https://arxiv.org/pdf/2606.21990.pdf",
+      "year": 2026,
+      "authors": [
+        "Enes Yavuz Ugan",
+        "Alexander Waibel"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "DisSpeech: Low-Resource Controllable Mandarin Stuttered Speech Synthesis for ASR Augmentation",
+      "arxiv_id": "2606.21457",
+      "url": "https://arxiv.org/abs/2606.21457",
+      "pdf_url": "https://arxiv.org/pdf/2606.21457.pdf",
+      "year": 2026,
+      "authors": [
+        "Yao Lu"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "OpenWER: Improving Cross-Lingual ASR Evaluation and Enabling Token-Based Accuracy Metrics",
+      "arxiv_id": "2606.21237",
+      "url": "https://arxiv.org/abs/2606.21237",
+      "pdf_url": "https://arxiv.org/pdf/2606.21237.pdf",
+      "year": 2026,
+      "authors": [
+        "Korbinian Kuhn",
+        "Gottfried Zimmermann"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Low-Burden Data Augmentation for Dysarthric ASR via Zero-Shot Voice Cloning",
+      "arxiv_id": "2606.19823",
+      "url": "https://arxiv.org/abs/2606.19823",
+      "pdf_url": "https://arxiv.org/pdf/2606.19823.pdf",
+      "year": 2026,
+      "authors": [
+        "Satwinder Singh",
+        "Qianli Wang",
+        "Zihan Zhong"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Cross-Dataset, Age, and Gender Generalization: A Comprehensive Analysis of Fine-Tuning Strategies for Low-Resource Children's ASR",
+      "arxiv_id": "2606.19791",
+      "url": "https://arxiv.org/abs/2606.19791",
+      "pdf_url": "https://arxiv.org/pdf/2606.19791.pdf",
+      "year": 2026,
+      "authors": [
+        "Abhijit Sinha",
+        "Hemant Kumar Kathania",
+        "Sudarsana Reddy Kadiri"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "A Comparative Study of Pretrained Transformer Models for Quranic ASR: Speech Representations, Label Formats, and Dataset Composition",
+      "arxiv_id": "2606.19747",
+      "url": "https://arxiv.org/abs/2606.19747",
+      "pdf_url": "https://arxiv.org/pdf/2606.19747.pdf",
+      "year": 2026,
+      "authors": [
+        "Nabil Mosharraf Hossain",
+        "Riasat Islam",
+        "Unaizah Obaidellah"
+      ],
+      "category": "cs.AI",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Responsible ASR: Overcoming Challenges of Foundational Models in Narrow-Band and Low-Resource Settings",
+      "arxiv_id": "2606.18659",
+      "url": "https://arxiv.org/abs/2606.18659",
+      "pdf_url": "https://arxiv.org/pdf/2606.18659.pdf",
+      "year": 2026,
+      "authors": [
+        "Tejas Godambe",
+        "Nutan Choudhary",
+        "Sanket Shah"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Reliable Neural-Codec Text-to-Speech by ASR Self-Verification and Distillation: Near-Zero Catastrophic Failures Across Models and Codecs",
+      "arxiv_id": "2606.18323",
+      "url": "https://arxiv.org/abs/2606.18323",
+      "pdf_url": "https://arxiv.org/pdf/2606.18323.pdf",
+      "year": 2026,
+      "authors": [
+        "Ali Asaria",
+        "Tony Salomone",
+        "Deep Gandhi"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "When Multiple Scripts Matter: Evaluating ASR in Clinical Settings",
+      "arxiv_id": "2606.17826",
+      "url": "https://arxiv.org/abs/2606.17826",
+      "pdf_url": "https://arxiv.org/pdf/2606.17826.pdf",
+      "year": 2026,
+      "authors": [
+        "Jean Seo",
+        "Minkyu Kim",
+        "Jeonguk Lee"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Improving low-resource ASR using bilingual fine-tuning with language identification: a cross-linguistic evaluation",
+      "arxiv_id": "2606.17820",
+      "url": "https://arxiv.org/abs/2606.17820",
+      "pdf_url": "https://arxiv.org/pdf/2606.17820.pdf",
+      "year": 2026,
+      "authors": [
+        "Reihaneh Amooie",
+        "Yun Hao",
+        "Wietse de Vries"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "An Analysis of the Effectiveness of Synthetic Speech Data for ASR Fine-tuning in Selected Indic Languages",
+      "arxiv_id": "2606.17662",
+      "url": "https://arxiv.org/abs/2606.17662",
+      "pdf_url": "https://arxiv.org/pdf/2606.17662.pdf",
+      "year": 2026,
+      "authors": [
+        "Sujith Pulikodan",
+        "Agneedh Basu",
+        "Pavan Kumar"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Improving Code-Switching ASR with Code-Mixing Guided Synthetic Speech",
+      "arxiv_id": "2606.19381",
+      "url": "https://arxiv.org/abs/2606.19381",
+      "pdf_url": "https://arxiv.org/pdf/2606.19381.pdf",
+      "year": 2026,
+      "authors": [
+        "Yue Heng Yeo",
+        "Haoyang Li",
+        "Yizhou Peng"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Learning to Hear Hesitation: Continual Learning for Disfluency-Aware ASR",
+      "arxiv_id": "2606.14391",
+      "url": "https://arxiv.org/abs/2606.14391",
+      "pdf_url": "https://arxiv.org/pdf/2606.14391.pdf",
+      "year": 2026,
+      "authors": [
+        "Henri-Leon Kordt",
+        "Theresa Pekarek Rosin",
+        "Jae Hee Lee"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Ontology Memory-Augmented ASR Correction for Long Text-Speech Interleaved Conversations",
+      "arxiv_id": "2606.13464",
+      "url": "https://arxiv.org/abs/2606.13464",
+      "pdf_url": "https://arxiv.org/pdf/2606.13464.pdf",
+      "year": 2026,
+      "authors": [
+        "Xinxin Li",
+        "Huiyao Chen",
+        "Meishan Zhang"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Balancing ASR and diarization in end-to-end LLMs for multi-talker speech recognition",
+      "arxiv_id": "2606.13095",
+      "url": "https://arxiv.org/abs/2606.13095",
+      "pdf_url": "https://arxiv.org/pdf/2606.13095.pdf",
+      "year": 2026,
+      "authors": [
+        "Naijun Zheng",
+        "Yuke Lin",
+        "Sanli Tian"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Towards Deep Contextual Reasoning from Broad Descriptions for ASR with Speech-LLM via Metadata-Driven Reasoning Chains",
+      "arxiv_id": "2606.10838",
+      "url": "https://arxiv.org/abs/2606.10838",
+      "pdf_url": "https://arxiv.org/pdf/2606.10838.pdf",
+      "year": 2026,
+      "authors": [
+        "Jakob Poncelet",
+        "Hugo Van hamme"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Entropy-Aware Domain-Routed Mixture-of-Experts Speech-LLM Framework: A Case Study of Multi-Domain Child-Adult ASR",
+      "arxiv_id": "2606.10454",
+      "url": "https://arxiv.org/abs/2606.10454",
+      "pdf_url": "https://arxiv.org/pdf/2606.10454.pdf",
+      "year": 2026,
+      "authors": [
+        "Mohan Shi",
+        "Kaiyuan Zhang",
+        "Zilai Wang"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Enhancing Multilingual LLM-based ASR with Mixture of Experts and Dynamic Downsampling",
+      "arxiv_id": "2606.10439",
+      "url": "https://arxiv.org/abs/2606.10439",
+      "pdf_url": "https://arxiv.org/pdf/2606.10439.pdf",
+      "year": 2026,
+      "authors": [
+        "Guodong Lin",
+        "Ziqi Chen",
+        "Yuxiang Fu"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "A study on the impact of region specific data on the performance of Indic ASR",
+      "arxiv_id": "2606.09345",
+      "url": "https://arxiv.org/abs/2606.09345",
+      "pdf_url": "https://arxiv.org/pdf/2606.09345.pdf",
+      "year": 2026,
+      "authors": [
+        "Agneedh Basu",
+        "Pavan Kumar J",
+        "Pranav Bhat"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Factors affecting ASR performance: A study using state of the art ASR models in Indic Languages",
+      "arxiv_id": "2606.09335",
+      "url": "https://arxiv.org/abs/2606.09335",
+      "pdf_url": "https://arxiv.org/pdf/2606.09335.pdf",
+      "year": 2026,
+      "authors": [
+        "Agneedh Basu",
+        "Pavan Kumar J",
+        "Pranav Bhat"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "CoSTA: Cognitive-State-Conditioned TTS Data Augmentation Using ASR Transcripts for Alzheimer's Disease Detection",
+      "arxiv_id": "2606.06170",
+      "url": "https://arxiv.org/abs/2606.06170",
+      "pdf_url": "https://arxiv.org/pdf/2606.06170.pdf",
+      "year": 2026,
+      "authors": [
+        "Yin-Long Liu",
+        "Yuanchao Li",
+        "Yiming Wang"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Towards Truly Multilingual ASR: Generalizing Code-Switching ASR to Unseen Language Pairs",
+      "arxiv_id": "2606.05846",
+      "url": "https://arxiv.org/abs/2606.05846",
+      "pdf_url": "https://arxiv.org/pdf/2606.05846.pdf",
+      "year": 2026,
+      "authors": [
+        "Gio Paik",
+        "Hyunseo Shin",
+        "Soungmin Lee"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Test-Time Compute Scaling for ASR with Depth-Conditioned Looped Transformers",
+      "arxiv_id": "2606.04678",
+      "url": "https://arxiv.org/abs/2606.04678",
+      "pdf_url": "https://arxiv.org/pdf/2606.04678.pdf",
+      "year": 2026,
+      "authors": [
+        "Yacouba Kaloga",
+        "Shashi Kumar",
+        "Shakeel A. Sheikh"
+      ],
+      "category": "cs.LG",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Efficient ASR Training with Conversations that Never Happened",
+      "arxiv_id": "2606.03957",
+      "url": "https://arxiv.org/abs/2606.03957",
+      "pdf_url": "https://arxiv.org/pdf/2606.03957.pdf",
+      "year": 2026,
+      "authors": [
+        "Máté Gedeon",
+        "Péter Mihajlik"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "BaltiVoice: A Speech Corpus and Fine-tuned Whisper ASR System for the Balti Language",
+      "arxiv_id": "2606.03504",
+      "url": "https://arxiv.org/abs/2606.03504",
+      "pdf_url": "https://arxiv.org/pdf/2606.03504.pdf",
+      "year": 2026,
+      "authors": [
+        "Muhammad Ali"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "SN-WER: Script-Normalized WER for Multi-Script Indic ASR Evaluation",
+      "arxiv_id": "2606.02548",
+      "url": "https://arxiv.org/abs/2606.02548",
+      "pdf_url": "https://arxiv.org/pdf/2606.02548.pdf",
+      "year": 2026,
+      "authors": [
+        "Priyaranjan Pattnayak"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "WAXAL-NET: Finetuned Edge ASR Across 19 African Languages",
+      "arxiv_id": "2606.02375",
+      "url": "https://arxiv.org/abs/2606.02375",
+      "pdf_url": "https://arxiv.org/pdf/2606.02375.pdf",
+      "year": 2026,
+      "authors": [
+        "Victor Tolulope Olufemi",
+        "Oreoluwa Babatunde",
+        "Ramsey Njema"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "MURMUR: An Efficient Inference System for Long-Form ASR",
+      "arxiv_id": "2606.01483",
+      "url": "https://arxiv.org/abs/2606.01483",
+      "pdf_url": "https://arxiv.org/pdf/2606.01483.pdf",
+      "year": 2026,
+      "authors": [
+        "Wei-Tzu Lee",
+        "Keisuke Kamahori",
+        "Baris Kasikci"
+      ],
+      "category": "cs.LG",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Scaling Conversational Hungarian ASR: The BEA-Dialogue+ Corpus",
+      "arxiv_id": "2605.31469",
+      "url": "https://arxiv.org/abs/2605.31469",
+      "pdf_url": "https://arxiv.org/pdf/2605.31469.pdf",
+      "year": 2026,
+      "authors": [
+        "Máté Gedeon",
+        "Piroska Zsófia Barta",
+        "Péter Mihajlik"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Subtitle-Aligned Fine-Tuning of Whisper for Swiss German ASR: Benchmark Contamination, Convention Mismatch, and an Honest Baseline at 25.6% WER (13.8% cWER)",
+      "arxiv_id": "2606.07608",
+      "url": "https://arxiv.org/abs/2606.07608",
+      "pdf_url": "https://arxiv.org/pdf/2606.07608.pdf",
+      "year": 2026,
+      "authors": [
+        "Felix Akeret"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Decoding Strategies for Diffusion-Based ASR: A Systematic Evaluation of Confidence-Based Thresholding",
+      "arxiv_id": "2605.29613",
+      "url": "https://arxiv.org/abs/2605.29613",
+      "pdf_url": "https://arxiv.org/pdf/2605.29613.pdf",
+      "year": 2026,
+      "authors": [
+        "Jeong Hun Yeo",
+        "Minsu Kim",
+        "Hyeongseop Rha"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Breaking the Script Barrier: Enabling Automatic Alignment for PoS-based ASR Error Analysis in Non-Latin Scripts",
+      "arxiv_id": "2605.28438",
+      "url": "https://arxiv.org/abs/2605.28438",
+      "pdf_url": "https://arxiv.org/pdf/2605.28438.pdf",
+      "year": 2026,
+      "authors": [
+        "Prasenjit K Mudi",
+        "Dahlia Devapriya",
+        "Sheetal Kalyani"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "When Helpful Context Leaks: Privacy Risks in Domain-Adapted ASR",
+      "arxiv_id": "2605.28211",
+      "url": "https://arxiv.org/abs/2605.28211",
+      "pdf_url": "https://arxiv.org/pdf/2605.28211.pdf",
+      "year": 2026,
+      "authors": [
+        "Maike Züfle",
+        "Jan Niehues"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "SCRIBE: Diagnostic Evaluation and Rich Transcription Models for Indic ASR",
+      "arxiv_id": "2605.20712",
+      "url": "https://arxiv.org/abs/2605.20712",
+      "pdf_url": "https://arxiv.org/pdf/2605.20712.pdf",
+      "year": 2026,
+      "authors": [
+        "Kavya Manohar",
+        "Arghya Bhattacharya",
+        "Kush Juvekar"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Mega-ASR: Towards In-the-wild^2 Speech Recognition via Scaling up Real-world Acoustic Simulation",
+      "arxiv_id": "2605.19833",
+      "url": "https://arxiv.org/abs/2605.19833",
+      "pdf_url": "https://arxiv.org/pdf/2605.19833.pdf",
+      "year": 2026,
+      "authors": [
+        "Zhifei Xie",
+        "Kaiyu Pang",
+        "Haobin Zhang"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Can Large Language Models Reliably Correct Errors in Low-Resource ASR? A Contamination-Aware Case Study on West Frisian",
+      "arxiv_id": "2605.19711",
+      "url": "https://arxiv.org/abs/2605.19711",
+      "pdf_url": "https://arxiv.org/pdf/2605.19711.pdf",
+      "year": 2026,
+      "authors": [
+        "Yun Hao",
+        "Reihaneh Amooie",
+        "Wietse de Vries"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Benchmarking Commercial ASR Systems on Code-Switching Speech: Arabic, Persian, and German",
+      "arxiv_id": "2605.19069",
+      "url": "https://arxiv.org/abs/2605.19069",
+      "pdf_url": "https://arxiv.org/pdf/2605.19069.pdf",
+      "year": 2026,
+      "authors": [
+        "Sajjad Abdoli",
+        "Ghassan Al-Sumaidaee",
+        "Clayton W. Taylor"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Contextual Biasing for Streaming ASR via CTC-based Word Spotting",
+      "arxiv_id": "2605.18222",
+      "url": "https://arxiv.org/abs/2605.18222",
+      "pdf_url": "https://arxiv.org/pdf/2605.18222.pdf",
+      "year": 2026,
+      "authors": [
+        "Kai-Chen Tsai",
+        "Tien-Hong Lo",
+        "Yun-Ting Sun"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Sometin Beta Pass Notin (SBPN): Improving Multilingual ASR for Nigerian Languages via Knowledge Distillation",
+      "arxiv_id": "2605.17710",
+      "url": "https://arxiv.org/abs/2605.17710",
+      "pdf_url": "https://arxiv.org/pdf/2605.17710.pdf",
+      "year": 2026,
+      "authors": [
+        "Sewade Ogun"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Analyzing Error Propagation in Korean Spoken QA with ASR-LLM Cascades",
+      "arxiv_id": "2605.17443",
+      "url": "https://arxiv.org/abs/2605.17443",
+      "pdf_url": "https://arxiv.org/pdf/2605.17443.pdf",
+      "year": 2026,
+      "authors": [
+        "Donghyuk Jung",
+        "Youngwon Choi"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "JSPG: Dynamic Dictionary Filtering via Joint Semantic-Pinyin-Glyph Retrieval for Chinese Contextual ASR",
+      "arxiv_id": "2605.16896",
+      "url": "https://arxiv.org/abs/2605.16896",
+      "pdf_url": "https://arxiv.org/pdf/2605.16896.pdf",
+      "year": 2026,
+      "authors": [
+        "Shilin Zhou",
+        "Zhenghua Li"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Mind the Gap: Impact of Synthetic Conversational Data on Multi-Talker ASR and Speaker Diarization",
+      "arxiv_id": "2605.15442",
+      "url": "https://arxiv.org/abs/2605.15442",
+      "pdf_url": "https://arxiv.org/pdf/2605.15442.pdf",
+      "year": 2026,
+      "authors": [
+        "Alexander Polok",
+        "Ivan Medennikov",
+        "Jan Černocký"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "A Calculus-Based Framework for Determining Vocabulary Size in End-to-End ASR",
+      "arxiv_id": "2605.14427",
+      "url": "https://arxiv.org/abs/2605.14427",
+      "pdf_url": "https://arxiv.org/pdf/2605.14427.pdf",
+      "year": 2026,
+      "authors": [
+        "Sunil Kumar Kopparapu"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    }
+  ],
+  "speech_synthesis": [
+    {
+      "title": "FlowTTS-GRPO: Online Reinforcement Learning with Multi-Objective Reward Optimization for Flow-Matching Based Text-to-Speech",
+      "arxiv_id": "2606.23190",
+      "url": "https://arxiv.org/abs/2606.23190",
+      "pdf_url": "https://arxiv.org/pdf/2606.23190.pdf",
+      "year": 2026,
+      "authors": [
+        "Haoxu Wang",
+        "Biao Tian",
+        "Weiqing Li"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Interleaved Speech Language Models Latently Work In Text",
+      "arxiv_id": "2606.22473",
+      "url": "https://arxiv.org/abs/2606.22473",
+      "pdf_url": "https://arxiv.org/pdf/2606.22473.pdf",
+      "year": 2026,
+      "authors": [
+        "Talia Sternberg",
+        "Gallil Maimon",
+        "Yossi Adi"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "From Speech to Text Corpora: Evaluating ASR-Based Data Acquisition for Low-Resource Fongbe and Hausa",
+      "arxiv_id": "2606.22274",
+      "url": "https://arxiv.org/abs/2606.22274",
+      "pdf_url": "https://arxiv.org/pdf/2606.22274.pdf",
+      "year": 2026,
+      "authors": [
+        "Mahounan Pericles Adjovi",
+        "Victor Olufemi",
+        "Roald Eiselen"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "ISCSLP 2026 CoT-TTS Challenge: Chain-of-Thought Reasoning for Context-Aware Text-to-Speech",
+      "arxiv_id": "2606.21933",
+      "url": "https://arxiv.org/abs/2606.21933",
+      "pdf_url": "https://arxiv.org/pdf/2606.21933.pdf",
+      "year": 2026,
+      "authors": [
+        "Wei Xue",
+        "Junlan Feng",
+        "Shilei Zhang"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Streaming T5-based Text-to-Speech Synthesis with Limited Lookahead",
+      "arxiv_id": "2606.21882",
+      "url": "https://arxiv.org/abs/2606.21882",
+      "pdf_url": "https://arxiv.org/pdf/2606.21882.pdf",
+      "year": 2026,
+      "authors": [
+        "Muyang Du",
+        "Jason Roche",
+        "Junjie Lai"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "An Evaluation Framework for Text-to-Speech Voice Reconstruction",
+      "arxiv_id": "2606.21343",
+      "url": "https://arxiv.org/abs/2606.21343",
+      "pdf_url": "https://arxiv.org/pdf/2606.21343.pdf",
+      "year": 2026,
+      "authors": [
+        "Ariadna Sanchez",
+        "Christoph Minixhofer",
+        "Korin Richmond"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "How Do Instructions Shape Speech? Cross-Attention Attribution for Style-Captioned Text-to-Speech",
+      "arxiv_id": "2606.20532",
+      "url": "https://arxiv.org/abs/2606.20532",
+      "pdf_url": "https://arxiv.org/pdf/2606.20532.pdf",
+      "year": 2026,
+      "authors": [
+        "Nityanand Mathur",
+        "Hamees Sayed",
+        "Wasim Madha"
+      ],
+      "category": "cs.AI",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Transcript-Free Flow-Matching Text-to-Speech via Speech Feature Conditioning",
+      "arxiv_id": "2606.20266",
+      "url": "https://arxiv.org/abs/2606.20266",
+      "pdf_url": "https://arxiv.org/pdf/2606.20266.pdf",
+      "year": 2026,
+      "authors": [
+        "SooHwan Eom",
+        "Hee Suk Yoon",
+        "Eunseop Yoon"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "FineCombo-TTS: Collaborative and Precise Controllable Speech Synthesis Using Text Descriptions and Reference Speech",
+      "arxiv_id": "2606.19209",
+      "url": "https://arxiv.org/abs/2606.19209",
+      "pdf_url": "https://arxiv.org/pdf/2606.19209.pdf",
+      "year": 2026,
+      "authors": [
+        "Shuoyi Zhou",
+        "Yixuan Zhou",
+        "Peiji Yang"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Montreal Forced Aligner and the state of speech-to-text alignment in 2026",
+      "arxiv_id": "2606.18466",
+      "url": "https://arxiv.org/abs/2606.18466",
+      "pdf_url": "https://arxiv.org/pdf/2606.18466.pdf",
+      "year": 2026,
+      "authors": [
+        "Michael McAuliffe",
+        "Kaylynn Gunter",
+        "Michael Wagner"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Reliable Neural-Codec Text-to-Speech by ASR Self-Verification and Distillation: Near-Zero Catastrophic Failures Across Models and Codecs",
+      "arxiv_id": "2606.18323",
+      "url": "https://arxiv.org/abs/2606.18323",
+      "pdf_url": "https://arxiv.org/pdf/2606.18323.pdf",
+      "year": 2026,
+      "authors": [
+        "Ali Asaria",
+        "Tony Salomone",
+        "Deep Gandhi"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "CraBERT: Efficient Phoneme Encoder Pre-Training via Cascade Fusion of Subword Representations for Text-to-Speech",
+      "arxiv_id": "2606.16668",
+      "url": "https://arxiv.org/abs/2606.16668",
+      "pdf_url": "https://arxiv.org/pdf/2606.16668.pdf",
+      "year": 2026,
+      "authors": [
+        "Dong Yang",
+        "Yuki Saito",
+        "Wataru Nakata"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Mask, Sample, Revise: A Revisable CTMC Inference Stack for Guided Discrete Flow Matching Text-to-Speech",
+      "arxiv_id": "2606.13989",
+      "url": "https://arxiv.org/abs/2606.13989",
+      "pdf_url": "https://arxiv.org/pdf/2606.13989.pdf",
+      "year": 2026,
+      "authors": [
+        "Alef Iury Siqueira Ferreira",
+        "Lucas Rafael Stefanel Gris",
+        "Luiz Fernando de Araújo Vidal"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Ontology Memory-Augmented ASR Correction for Long Text-Speech Interleaved Conversations",
+      "arxiv_id": "2606.13464",
+      "url": "https://arxiv.org/abs/2606.13464",
+      "pdf_url": "https://arxiv.org/pdf/2606.13464.pdf",
+      "year": 2026,
+      "authors": [
+        "Xinxin Li",
+        "Huiyao Chen",
+        "Meishan Zhang"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Emo-LiPO: Listwise Preference Optimization for Fine-Grained Emotion Intensity Control in LLM-based Text-to-Speech",
+      "arxiv_id": "2606.13006",
+      "url": "https://arxiv.org/abs/2606.13006",
+      "pdf_url": "https://arxiv.org/pdf/2606.13006.pdf",
+      "year": 2026,
+      "authors": [
+        "Yihang Lin",
+        "Li Zhou",
+        "Congwei Cao"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Which Speech Representation Better Matches Text-Native Reasoning? A Study of Speech-Text Alignment on Frame Rate and Representation",
+      "arxiv_id": "2606.12199",
+      "url": "https://arxiv.org/abs/2606.12199",
+      "pdf_url": "https://arxiv.org/pdf/2606.12199.pdf",
+      "year": 2026,
+      "authors": [
+        "Zhen Ye",
+        "Xu Tan",
+        "Yiming Li"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "UR-BERT: Scaling Text Encoders for Massively Multilingual TTS Through Universal Romanization and Speech Token Prediction",
+      "arxiv_id": "2606.11681",
+      "url": "https://arxiv.org/abs/2606.11681",
+      "pdf_url": "https://arxiv.org/pdf/2606.11681.pdf",
+      "year": 2026,
+      "authors": [
+        "Sangmin Lee",
+        "Eekgyun Ahn",
+        "Woongjib Choi"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Interpreting and Steering a Text-to-Speech Language Model with Sparse Autoencoders",
+      "arxiv_id": "2606.10029",
+      "url": "https://arxiv.org/abs/2606.10029",
+      "pdf_url": "https://arxiv.org/pdf/2606.10029.pdf",
+      "year": 2026,
+      "authors": [
+        "Nikita Koriagin",
+        "Georgii Aparin",
+        "Nikita Balagansky"
+      ],
+      "category": "cs.LG",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Optimality of FSQ Tokens for Continuous Diffusion for Categorical Data with Application to Text-to-Speech",
+      "arxiv_id": "2606.09962",
+      "url": "https://arxiv.org/abs/2606.09962",
+      "pdf_url": "https://arxiv.org/pdf/2606.09962.pdf",
+      "year": 2026,
+      "authors": [
+        "Vadim Popov",
+        "Wenju Gu",
+        "Tasnima Sadekova"
+      ],
+      "category": "cs.LG",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Is Text All You Need? Text as a Universal Information Bottleneck for Speech LLMs",
+      "arxiv_id": "2606.09366",
+      "url": "https://arxiv.org/abs/2606.09366",
+      "pdf_url": "https://arxiv.org/pdf/2606.09366.pdf",
+      "year": 2026,
+      "authors": [
+        "Ming-Hao Hsu",
+        "Yuxuan Hu",
+        "Shujie Liu"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "NüshuVoice: Reviving the Voice of Endangered Nüshu with Pitch-Aware Text-to-Speech",
+      "arxiv_id": "2606.09295",
+      "url": "https://arxiv.org/abs/2606.09295",
+      "pdf_url": "https://arxiv.org/pdf/2606.09295.pdf",
+      "year": 2026,
+      "authors": [
+        "Hongkun Yang",
+        "Xinhui Yi",
+        "Xiyan Zhao"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "BareWave: Waveform-Native Flow-Matching Text-to-Speech",
+      "arxiv_id": "2606.09048",
+      "url": "https://arxiv.org/abs/2606.09048",
+      "pdf_url": "https://arxiv.org/pdf/2606.09048.pdf",
+      "year": 2026,
+      "authors": [
+        "Wei Fan",
+        "Chao-Hong Tan",
+        "Qian Chen"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "TLDR: Compressing Audio Tokens for Efficient Autoregressive Text-to-Speech",
+      "arxiv_id": "2606.09019",
+      "url": "https://arxiv.org/abs/2606.09019",
+      "pdf_url": "https://arxiv.org/pdf/2606.09019.pdf",
+      "year": 2026,
+      "authors": [
+        "Yejin Lee",
+        "Junwon Moon",
+        "Hyoeun Kim"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Pixel-TTS: Image based Text Rendering for Robust Text-to-Speech",
+      "arxiv_id": "2606.14750",
+      "url": "https://arxiv.org/abs/2606.14750",
+      "pdf_url": "https://arxiv.org/pdf/2606.14750.pdf",
+      "year": 2026,
+      "authors": [
+        "Adarsh Arigala",
+        "Arjun Gangwar",
+        "S Umesh"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "GLASS: GRPO-Trained LoRA for Acoustic Style Steering in Zero-Shot Text-to-Speech",
+      "arxiv_id": "2606.05889",
+      "url": "https://arxiv.org/abs/2606.05889",
+      "pdf_url": "https://arxiv.org/pdf/2606.05889.pdf",
+      "year": 2026,
+      "authors": [
+        "Jaehoon Kang",
+        "Yejin Lee",
+        "Kyuhong Shim"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Task-Vector Arithmetic for Emotional Expressivity Control in Language-Model-Based Text-to-Speech",
+      "arxiv_id": "2606.05367",
+      "url": "https://arxiv.org/abs/2606.05367",
+      "pdf_url": "https://arxiv.org/pdf/2606.05367.pdf",
+      "year": 2026,
+      "authors": [
+        "Daniel Oliveira de Brito",
+        "Arnaldo Candido Junior"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Advancing Electrolaryngeal Speech Enhancement Through Speech-Text Representation Learning",
+      "arxiv_id": "2606.01905",
+      "url": "https://arxiv.org/abs/2606.01905",
+      "pdf_url": "https://arxiv.org/pdf/2606.01905.pdf",
+      "year": 2026,
+      "authors": [
+        "Ding Ma",
+        "Jinyi Mi",
+        "Fengji Li"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Sparse Autoencoders for Interpretable Emotion Control in Text-to-Speech",
+      "arxiv_id": "2606.01479",
+      "url": "https://arxiv.org/abs/2606.01479",
+      "pdf_url": "https://arxiv.org/pdf/2606.01479.pdf",
+      "year": 2026,
+      "authors": [
+        "Hongfei Du",
+        "Jiacheng Shi",
+        "Sidi Lu"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "ImmersiveTTS: Environment-Aware Text-to-Speech with Multimodal Diffusion Transformer and Domain-Specific Representation Alignment",
+      "arxiv_id": "2605.30965",
+      "url": "https://arxiv.org/abs/2605.30965",
+      "pdf_url": "https://arxiv.org/pdf/2605.30965.pdf",
+      "year": 2026,
+      "authors": [
+        "Jun-Hak Yun",
+        "Seung-Bin Kim",
+        "Seong-Whan Lee"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Unified Synthesis of Compositional Speech and Sound from Free-Form Text Prompts",
+      "arxiv_id": "2605.28063",
+      "url": "https://arxiv.org/abs/2605.28063",
+      "pdf_url": "https://arxiv.org/pdf/2605.28063.pdf",
+      "year": 2026,
+      "authors": [
+        "Yuyue Wang",
+        "Xihua Wang",
+        "Xin Cheng"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "PashtoTTS-Bench: automated screening for low-resource non-Latin-script text-to-speech",
+      "arxiv_id": "2605.26978",
+      "url": "https://arxiv.org/abs/2605.26978",
+      "pdf_url": "https://arxiv.org/pdf/2605.26978.pdf",
+      "year": 2026,
+      "authors": [
+        "Hanif Rahman"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Toward Natural Emotional Text-To-Speech System with Fine-Grained Non-Verbal Expression Control",
+      "arxiv_id": "2605.25504",
+      "url": "https://arxiv.org/abs/2605.25504",
+      "pdf_url": "https://arxiv.org/pdf/2605.25504.pdf",
+      "year": 2026,
+      "authors": [
+        "Wangzixi Zhou",
+        "Bagus Tris Atmaja",
+        "Sakriani Sakti"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "FC-TTS: Style and Timbre Control in Zero-Shot Text-to-Speech with Disentangled Speech Representations",
+      "arxiv_id": "2605.24618",
+      "url": "https://arxiv.org/abs/2605.24618",
+      "pdf_url": "https://arxiv.org/pdf/2605.24618.pdf",
+      "year": 2026,
+      "authors": [
+        "Yoonhyung Lee",
+        "Hyunsin Park",
+        "Jinhwan Park"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Do Factual Recall Mechanisms Carry over from Text to Speech in Multimodal Language Models?",
+      "arxiv_id": "2605.22170",
+      "url": "https://arxiv.org/abs/2605.22170",
+      "pdf_url": "https://arxiv.org/pdf/2605.22170.pdf",
+      "year": 2026,
+      "authors": [
+        "Luca Modica",
+        "Filip Landin",
+        "Mehrdad Farahani"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "RobustSpeechFlow: Learning Robust Text-to-Speech Trajectories via Augmentation-based Contrastive Flow Matching",
+      "arxiv_id": "2605.22083",
+      "url": "https://arxiv.org/abs/2605.22083",
+      "pdf_url": "https://arxiv.org/pdf/2605.22083.pdf",
+      "year": 2026,
+      "authors": [
+        "Jinhyeok Yang",
+        "Hyeongju Kim",
+        "Yechan Yu"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "DUET: Unified Dual-Space Emotion Control for Diffusion and Flow-Matching Driven Text-to-Speech",
+      "arxiv_id": "2606.00066",
+      "url": "https://arxiv.org/abs/2606.00066",
+      "pdf_url": "https://arxiv.org/pdf/2606.00066.pdf",
+      "year": 2026,
+      "authors": [
+        "Xu Zhang",
+        "Longbing Cao",
+        "Zhangkai Wu"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Raon-OpenTTS: Open Models and Data for Robust Text-to-Speech",
+      "arxiv_id": "2605.20830",
+      "url": "https://arxiv.org/abs/2605.20830",
+      "pdf_url": "https://arxiv.org/pdf/2605.20830.pdf",
+      "year": 2026,
+      "authors": [
+        "Semin Kim",
+        "Seungjun Chung",
+        "Taehong Moon"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Symphony for Speech-to-Text: Supporting Real-Time Medical Voice Interfaces",
+      "arxiv_id": "2605.16545",
+      "url": "https://arxiv.org/abs/2605.16545",
+      "pdf_url": "https://arxiv.org/pdf/2605.16545.pdf",
+      "year": 2026,
+      "authors": [
+        "Arne Nix",
+        "Robert James",
+        "Lasse Borgholt"
+      ],
+      "category": "cs.LG",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Streaming Speech-to-Text Translation with a SpeechLLM",
+      "arxiv_id": "2605.14766",
+      "url": "https://arxiv.org/abs/2605.14766",
+      "pdf_url": "https://arxiv.org/pdf/2605.14766.pdf",
+      "year": 2026,
+      "authors": [
+        "Titouan Parcollet",
+        "Shucong Zhang",
+        "Xianrui Zheng"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Refining Pseudo-Audio Prompts with Speech-Text Alignment for Text-Only Domain Adaptation in LLM-Based ASR",
+      "arxiv_id": "2605.14340",
+      "url": "https://arxiv.org/abs/2605.14340",
+      "pdf_url": "https://arxiv.org/pdf/2605.14340.pdf",
+      "year": 2026,
+      "authors": [
+        "Ryo Magoshi",
+        "Takashi Maekaku",
+        "Yusuke Shinohara"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Kinetic-Optimal Scheduling with Moment Correction for Metric-Induced Discrete Flow Matching in Zero-Shot Text-to-Speech",
+      "arxiv_id": "2605.09386",
+      "url": "https://arxiv.org/abs/2605.09386",
+      "pdf_url": "https://arxiv.org/pdf/2605.09386.pdf",
+      "year": 2026,
+      "authors": [
+        "Dong Yang",
+        "Yiyi Cai",
+        "Haoyu Zhang"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Minimizing Modality Gap from the Input Side: Your Speech LLM Can Be a Prosody-Aware Text LLM",
+      "arxiv_id": "2605.05927",
+      "url": "https://arxiv.org/abs/2605.05927",
+      "pdf_url": "https://arxiv.org/pdf/2605.05927.pdf",
+      "year": 2026,
+      "authors": [
+        "Wenqian Cui",
+        "Xiao-Hui Li",
+        "Daxin Tan"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Text-Utilization for Encoder-dominated Speech Recognition Models",
+      "arxiv_id": "2604.26514",
+      "url": "https://arxiv.org/abs/2604.26514",
+      "pdf_url": "https://arxiv.org/pdf/2604.26514.pdf",
+      "year": 2026,
+      "authors": [
+        "Albert Zeyer",
+        "Tim Posielek",
+        "Ralf Schlüter"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "PSP: An Interpretable Per-Dimension Accent Benchmark for Indic Text-to-Speech",
+      "arxiv_id": "2604.25476",
+      "url": "https://arxiv.org/abs/2604.25476",
+      "pdf_url": "https://arxiv.org/pdf/2604.25476.pdf",
+      "year": 2026,
+      "authors": [
+        "Venkata Pushpak Teja Menta"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "UniSonate: A Unified Model for Speech, Music, and Sound Effect Generation with Text Instructions",
+      "arxiv_id": "2604.22209",
+      "url": "https://arxiv.org/abs/2604.22209",
+      "pdf_url": "https://arxiv.org/pdf/2604.22209.pdf",
+      "year": 2026,
+      "authors": [
+        "Chunyu Qiang",
+        "Xiaopeng Wang",
+        "Kang Yin"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Text-To-Speech with Chain-of-Details: modeling temporal dynamics in speech generation",
+      "arxiv_id": "2604.19330",
+      "url": "https://arxiv.org/abs/2604.19330",
+      "pdf_url": "https://arxiv.org/pdf/2604.19330.pdf",
+      "year": 2026,
+      "authors": [
+        "Jianbo Ma",
+        "Richard Cartwright"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Voice Mapping of Text-to-Speech Systems: A Metric-Based Approach for Voice Quality Assessment",
+      "arxiv_id": "2605.00861",
+      "url": "https://arxiv.org/abs/2605.00861",
+      "pdf_url": "https://arxiv.org/pdf/2605.00861.pdf",
+      "year": 2026,
+      "authors": [
+        "Huanchen Cai",
+        "Sten Ternström"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "MINT-Bench: A Comprehensive Multilingual Benchmark for Instruction-Following Text-to-Speech",
+      "arxiv_id": "2604.17958",
+      "url": "https://arxiv.org/abs/2604.17958",
+      "pdf_url": "https://arxiv.org/pdf/2604.17958.pdf",
+      "year": 2026,
+      "authors": [
+        "Huakang Chen",
+        "Jingbin Hu",
+        "Liumeng Xue"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "CN-NewsTTS Bench: a target-level automatic benchmark for raw-input Chinese news TTS pronunciation",
+      "arxiv_id": "2606.24714",
+      "url": "https://arxiv.org/abs/2606.24714",
+      "pdf_url": "https://arxiv.org/pdf/2606.24714.pdf",
+      "year": 2026,
+      "authors": [
+        "Shijun Luo"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Synthesizing the Lombard Effect: Multi-Level Control of Speech Clarity and Vocal Effort in TTS",
+      "arxiv_id": "2606.23176",
+      "url": "https://arxiv.org/abs/2606.23176",
+      "pdf_url": "https://arxiv.org/pdf/2606.23176.pdf",
+      "year": 2026,
+      "authors": [
+        "Seymanur Akti",
+        "Alexander Waibel"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Bagpiper-TTS: Natural Language Guided Universal Speech Synthesis",
+      "arxiv_id": "2606.22811",
+      "url": "https://arxiv.org/abs/2606.22811",
+      "pdf_url": "https://arxiv.org/pdf/2606.22811.pdf",
+      "year": 2026,
+      "authors": [
+        "Jinchuan Tian",
+        "Haoran Wang",
+        "Siddhant Arora"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Backdoor Attacks on Speech Emotion Recognition via TTS-Generated Poisoning",
+      "arxiv_id": "2606.21052",
+      "url": "https://arxiv.org/abs/2606.21052",
+      "pdf_url": "https://arxiv.org/pdf/2606.21052.pdf",
+      "year": 2026,
+      "authors": [
+        "Yongbin Huang",
+        "Xihao Xie",
+        "Jia Zhang"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "FlowEdit: Associative Memory for Lifelong Pronunciation Adaptation in Flow-Matching TTS",
+      "arxiv_id": "2606.20518",
+      "url": "https://arxiv.org/abs/2606.20518",
+      "pdf_url": "https://arxiv.org/pdf/2606.20518.pdf",
+      "year": 2026,
+      "authors": [
+        "Harshit Singh",
+        "Ayush Pratap Singh",
+        "Nityanand Mathur"
+      ],
+      "category": "cs.AI",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Joycent: Diffusion-based Accent TTS without Accented Phone Prediction",
+      "arxiv_id": "2606.16417",
+      "url": "https://arxiv.org/abs/2606.16417",
+      "pdf_url": "https://arxiv.org/pdf/2606.16417.pdf",
+      "year": 2026,
+      "authors": [
+        "Xintong Wang",
+        "Ye Wang"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Dynamic Prosody Prediction in LLM-based TTS for Improving Speaker Similarity",
+      "arxiv_id": "2606.15267",
+      "url": "https://arxiv.org/abs/2606.15267",
+      "pdf_url": "https://arxiv.org/pdf/2606.15267.pdf",
+      "year": 2026,
+      "authors": [
+        "Zhenwei Mou",
+        "Liping Chen",
+        "Yajun Hu"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "DuraMark: Duration-Embedded Watermarking in LLM-based TTS",
+      "arxiv_id": "2606.15264",
+      "url": "https://arxiv.org/abs/2606.15264",
+      "pdf_url": "https://arxiv.org/pdf/2606.15264.pdf",
+      "year": 2026,
+      "authors": [
+        "Zhenwei Mou",
+        "Weili Jiang",
+        "Liping Chen"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "OpenBibleTTS: Large-Scale Speech Resources and TTS Models for Low-Resource Languages",
+      "arxiv_id": "2606.09553",
+      "url": "https://arxiv.org/abs/2606.09553",
+      "pdf_url": "https://arxiv.org/pdf/2606.09553.pdf",
+      "year": 2026,
+      "authors": [
+        "David Guzmán",
+        "Luel Hagos Beyene",
+        "Jesujoba Oluwadara Alabi"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "End-to-End Training for Discrete Token LLM based TTS System",
+      "arxiv_id": "2606.09234",
+      "url": "https://arxiv.org/abs/2606.09234",
+      "pdf_url": "https://arxiv.org/pdf/2606.09234.pdf",
+      "year": 2026,
+      "authors": [
+        "Changfeng Gao",
+        "Yong Ren",
+        "Jun Yuan"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "FlashTTS: Fast Streaming TTS with MTP Acceleration and X-pred Mean Flow Distillation",
+      "arxiv_id": "2606.09141",
+      "url": "https://arxiv.org/abs/2606.09141",
+      "pdf_url": "https://arxiv.org/pdf/2606.09141.pdf",
+      "year": 2026,
+      "authors": [
+        "Hanke Xie",
+        "Xiaming Ren",
+        "Dake Guo"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "EmoInstruct-TTS: Dual-Path Instruction-Guided Emotional Speech Synthesis",
+      "arxiv_id": "2606.20650",
+      "url": "https://arxiv.org/abs/2606.20650",
+      "pdf_url": "https://arxiv.org/pdf/2606.20650.pdf",
+      "year": 2026,
+      "authors": [
+        "Minghui Wu",
+        "Ganjun Liu",
+        "Zikun Fang"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "TT-DAC-PS: Twin-Target Deterministic Actor-Critic with Policy Smoothing for Optimal Trade Execution",
+      "arxiv_id": "2606.08379",
+      "url": "https://arxiv.org/abs/2606.08379",
+      "pdf_url": "https://arxiv.org/pdf/2606.08379.pdf",
+      "year": 2026,
+      "authors": [
+        "Ilia Zaznov",
+        "Atta Badii",
+        "Julian Kunkel"
+      ],
+      "category": "cs.AI",
+      "venue": "arXiv"
+    },
+    {
+      "title": "CoSTA: Cognitive-State-Conditioned TTS Data Augmentation Using ASR Transcripts for Alzheimer's Disease Detection",
+      "arxiv_id": "2606.06170",
+      "url": "https://arxiv.org/abs/2606.06170",
+      "pdf_url": "https://arxiv.org/pdf/2606.06170.pdf",
+      "year": 2026,
+      "authors": [
+        "Yin-Long Liu",
+        "Yuanchao Li",
+        "Yiming Wang"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "WavTTS: Towards High-Quality Zero-Shot TTS via Direct Raw Waveform Modeling",
+      "arxiv_id": "2606.03455",
+      "url": "https://arxiv.org/abs/2606.03455",
+      "pdf_url": "https://arxiv.org/pdf/2606.03455.pdf",
+      "year": 2026,
+      "authors": [
+        "Wenxi Chen",
+        "Dongya Jia",
+        "Yushen Chen"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Chatterbox-Flash: Prior-Calibrated Block Diffusion for Streaming Zero-Shot TTS",
+      "arxiv_id": "2605.30748",
+      "url": "https://arxiv.org/abs/2605.30748",
+      "pdf_url": "https://arxiv.org/pdf/2605.30748.pdf",
+      "year": 2026,
+      "authors": [
+        "Deokjin Seo",
+        "Gangin Park",
+        "Kihyun Nam"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "CosyEdit2: Speech-Editing-Oriented Reinforcement Learning Unlocks Better Zero-Shot TTS",
+      "arxiv_id": "2605.25930",
+      "url": "https://arxiv.org/abs/2605.25930",
+      "pdf_url": "https://arxiv.org/pdf/2605.25930.pdf",
+      "year": 2026,
+      "authors": [
+        "Junyang Chen",
+        "Yuhang Jia",
+        "Hui Wang"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Natural Yet Challenging to Detect: Robust In-the-Wild TTS through EMA and Dual-Scoring Prompt Selection -- Submission for WildSpoof 2026 TTS Track",
+      "arxiv_id": "2605.23859",
+      "url": "https://arxiv.org/abs/2605.23859",
+      "pdf_url": "https://arxiv.org/pdf/2605.23859.pdf",
+      "year": 2026,
+      "authors": [
+        "Renhe Sun",
+        "Jiayi Zhou",
+        "Haolin He"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "BitCal-TTS: Bit-Calibrated Test-Time Scaling for Quantized Reasoning Models",
+      "arxiv_id": "2605.05561",
+      "url": "https://arxiv.org/abs/2605.05561",
+      "pdf_url": "https://arxiv.org/pdf/2605.05561.pdf",
+      "year": 2026,
+      "authors": [
+        "Sai Babu Patarlapalli",
+        "Surya Teja Avvaru"
+      ],
+      "category": "cs.AI",
+      "venue": "arXiv"
+    },
+    {
+      "title": "The TTS-STT Flywheel: Synthetic Entity-Dense Audio Closes the Indic ASR Gap Where Commercial and Open-Source Systems Fail",
+      "arxiv_id": "2605.03073",
+      "url": "https://arxiv.org/abs/2605.03073",
+      "pdf_url": "https://arxiv.org/pdf/2605.03073.pdf",
+      "year": 2026,
+      "authors": [
+        "Venkata Pushpak Teja Menta"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Praxy Voice: Voice-Prompt Recovery + BUPS for Commercial-Class Indic TTS from a Frozen Non-Indic Base at Zero Commercial-Training-Data Cost",
+      "arxiv_id": "2604.25441",
+      "url": "https://arxiv.org/abs/2604.25441",
+      "pdf_url": "https://arxiv.org/pdf/2604.25441.pdf",
+      "year": 2026,
+      "authors": [
+        "Venkata Pushpak Teja Menta"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "TTS-PRISM: A Perceptual Reasoning and Interpretable Speech Model for Fine-Grained Diagnosis",
+      "arxiv_id": "2604.22225",
+      "url": "https://arxiv.org/abs/2604.22225",
+      "pdf_url": "https://arxiv.org/pdf/2604.22225.pdf",
+      "year": 2026,
+      "authors": [
+        "Xi Wang",
+        "Jie Wang",
+        "Xingchen Song"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Preferences of a Voice-First Nation: Large-Scale Pairwise Evaluation and Preference Analysis for TTS in Indian Languages",
+      "arxiv_id": "2604.21481",
+      "url": "https://arxiv.org/abs/2604.21481",
+      "pdf_url": "https://arxiv.org/pdf/2604.21481.pdf",
+      "year": 2026,
+      "authors": [
+        "Srija Anand",
+        "Ashwin Sankar",
+        "Ishvinder Sethi"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "MAGIC-TTS: Fine-Grained Controllable Speech Synthesis with Explicit Local Duration and Pause Control",
+      "arxiv_id": "2604.21164",
+      "url": "https://arxiv.org/abs/2604.21164",
+      "pdf_url": "https://arxiv.org/pdf/2604.21164.pdf",
+      "year": 2026,
+      "authors": [
+        "Jialong Mai",
+        "Xiaofen Xing",
+        "Xiangmin Xu"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "PS-TTS: Phonetic Synchronization in Text-to-Speech for Achieving Natural Automated Dubbing",
+      "arxiv_id": "2604.09111",
+      "url": "https://arxiv.org/abs/2604.09111",
+      "pdf_url": "https://arxiv.org/pdf/2604.09111.pdf",
+      "year": 2026,
+      "authors": [
+        "Changi Hong",
+        "Yoonah Song",
+        "Hwayoung Park"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Enhancing Conversational TTS with Cascaded Prompting and ICL-Based Online Reinforcement Learning",
+      "arxiv_id": "2604.08709",
+      "url": "https://arxiv.org/abs/2604.08709",
+      "pdf_url": "https://arxiv.org/pdf/2604.08709.pdf",
+      "year": 2026,
+      "authors": [
+        "Zhicheng Ouyang",
+        "Seong-Gyun Leem",
+        "Bach Viet Do"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "T5Gemma-TTS Technical Report",
+      "arxiv_id": "2604.01760",
+      "url": "https://arxiv.org/abs/2604.01760",
+      "pdf_url": "https://arxiv.org/pdf/2604.01760.pdf",
+      "year": 2026,
+      "authors": [
+        "Chihiro Arata",
+        "Kiyoshi Kurihara"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Combining Masked Language Modeling and Cross-Modal Contrastive Learning for Prosody-Aware TTS",
+      "arxiv_id": "2604.01247",
+      "url": "https://arxiv.org/abs/2604.01247",
+      "pdf_url": "https://arxiv.org/pdf/2604.01247.pdf",
+      "year": 2026,
+      "authors": [
+        "Kirill Borodin",
+        "Vasiliy Kudryavtsev",
+        "Maxim Maslov"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "LLaDA-TTS: Unifying Speech Synthesis and Zero-Shot Editing via Masked Diffusion Modeling",
+      "arxiv_id": "2603.26364",
+      "url": "https://arxiv.org/abs/2603.26364",
+      "pdf_url": "https://arxiv.org/pdf/2603.26364.pdf",
+      "year": 2026,
+      "authors": [
+        "Xiaoyu Fan",
+        "Huizhi Xie",
+        "Wei Zou"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Voxtral TTS",
+      "arxiv_id": "2603.25551",
+      "url": "https://arxiv.org/abs/2603.25551",
+      "pdf_url": "https://arxiv.org/pdf/2603.25551.pdf",
+      "year": 2026,
+      "authors": [
+        " Mistral-AI",
+        " :",
+        "Alexander H. Liu"
+      ],
+      "category": "cs.AI",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Iterate to Differentiate: Enhancing Discriminability and Reliability in Zero-Shot TTS Evaluation",
+      "arxiv_id": "2603.24430",
+      "url": "https://arxiv.org/abs/2603.24430",
+      "pdf_url": "https://arxiv.org/pdf/2603.24430.pdf",
+      "year": 2026,
+      "authors": [
+        "Shengfan Shen",
+        "Di Wu",
+        "Xingchen Song"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "How Open is Open TTS? A Practical Evaluation of Open Source TTS Tools",
+      "arxiv_id": "2603.24116",
+      "url": "https://arxiv.org/abs/2603.24116",
+      "pdf_url": "https://arxiv.org/pdf/2603.24116.pdf",
+      "year": 2026,
+      "authors": [
+        "Teodora Răgman",
+        "Adrian Bogdan Stânea",
+        "Horia Cucu"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Rewriting TTS Inference Economics: Lightning V2 on Tenstorrent Achieves 4x Lower Cost Than NVIDIA L40S",
+      "arxiv_id": "2604.03279",
+      "url": "https://arxiv.org/abs/2604.03279",
+      "pdf_url": "https://arxiv.org/pdf/2604.03279.pdf",
+      "year": 2026,
+      "authors": [
+        "Ranjith M. S.",
+        "Akshat Mandloi",
+        "Sudarshan Kamath"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Assessing the Ability of Neural TTS Systems to Model Consonant-Induced F0 Perturbation",
+      "arxiv_id": "2603.21078",
+      "url": "https://arxiv.org/abs/2603.21078",
+      "pdf_url": "https://arxiv.org/pdf/2603.21078.pdf",
+      "year": 2026,
+      "authors": [
+        "Tianle Yang",
+        "Chengzhe Sun",
+        "Phil Rose"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "The Binding Effect: Analyzing How Multi-Dimensional Cues Form Gender Bias in Instruction TTS",
+      "arxiv_id": "2603.20743",
+      "url": "https://arxiv.org/abs/2603.20743",
+      "pdf_url": "https://arxiv.org/pdf/2603.20743.pdf",
+      "year": 2026,
+      "authors": [
+        "Kuan-Yu Chen",
+        "Yi-Cheng Lin",
+        "Po-Chung Hsieh"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    }
+  ],
+  "speaker_recognition": [
+    {
+      "title": "Assessing Distribution Shift in Human Activity Recognition for Domain Generalization",
+      "arxiv_id": "2606.24781",
+      "url": "https://arxiv.org/abs/2606.24781",
+      "pdf_url": "https://arxiv.org/pdf/2606.24781.pdf",
+      "year": 2026,
+      "authors": [
+        "Rebecca Adaimi",
+        "Edison Thomaz"
+      ],
+      "category": "cs.AI",
+      "venue": "arXiv"
+    },
+    {
+      "title": "AI-PAVE-Br: Leveraging Large Language Models for Enhanced Product Attribute Value Extraction through a Golden Set Approach",
+      "arxiv_id": "2606.24655",
+      "url": "https://arxiv.org/abs/2606.24655",
+      "pdf_url": "https://arxiv.org/pdf/2606.24655.pdf",
+      "year": 2026,
+      "authors": [
+        "Murilo Gazzola",
+        "Hugo Gobato Souto",
+        "Samuel Silva"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "When CQs Go Wrong: Challenges in CQ Verification with OE-Assist",
+      "arxiv_id": "2606.24619",
+      "url": "https://arxiv.org/abs/2606.24619",
+      "pdf_url": "https://arxiv.org/pdf/2606.24619.pdf",
+      "year": 2026,
+      "authors": [
+        "Anna Sofia Lippolis",
+        "Mohammad Javad Saeedizade",
+        "Robin Keskisärkkä"
+      ],
+      "category": "cs.AI",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Bayesian control for coding agents",
+      "arxiv_id": "2606.24453",
+      "url": "https://arxiv.org/abs/2606.24453",
+      "pdf_url": "https://arxiv.org/pdf/2606.24453.pdf",
+      "year": 2026,
+      "authors": [
+        "Theodore Papamarkou",
+        "Vladislav Smirnov",
+        "Viktor Mazanov"
+      ],
+      "category": "cs.AI",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Beyond Logprobs: A Multi-Signal Confidence Engine for LLM-Based Document Field Extraction",
+      "arxiv_id": "2606.24420",
+      "url": "https://arxiv.org/abs/2606.24420",
+      "pdf_url": "https://arxiv.org/pdf/2606.24420.pdf",
+      "year": 2026,
+      "authors": [
+        "Nitesh Kumar"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Agentic AI for Bilevel Long-Term Optimization of Policy-Driven Physical Layer Systems",
+      "arxiv_id": "2606.24416",
+      "url": "https://arxiv.org/abs/2606.24416",
+      "pdf_url": "https://arxiv.org/pdf/2606.24416.pdf",
+      "year": 2026,
+      "authors": [
+        "Bingnan Xiao",
+        "Chenhao Yang",
+        "Wei Ni"
+      ],
+      "category": "cs.AI",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Cycle-Consistent Neural Explanation of Formal Verification Certificates",
+      "arxiv_id": "2606.24414",
+      "url": "https://arxiv.org/abs/2606.24414",
+      "pdf_url": "https://arxiv.org/pdf/2606.24414.pdf",
+      "year": 2026,
+      "authors": [
+        "Andoni Rodriguez",
+        "Alberto Pozanco",
+        "Daniel Borrajo"
+      ],
+      "category": "cs.AI",
+      "venue": "arXiv"
+    },
+    {
+      "title": "LemonHarness Technical Report",
+      "arxiv_id": "2606.24311",
+      "url": "https://arxiv.org/abs/2606.24311",
+      "pdf_url": "https://arxiv.org/pdf/2606.24311.pdf",
+      "year": 2026,
+      "authors": [
+        "Kailong Ren",
+        "Fubo Sun",
+        "Jiachen Liu"
+      ],
+      "category": "cs.AI",
+      "venue": "arXiv"
+    },
+    {
+      "title": "VeryTrace: Verifying Reasoning Traces through Compilable Formalism and Structured Verification",
+      "arxiv_id": "2606.24124",
+      "url": "https://arxiv.org/abs/2606.24124",
+      "pdf_url": "https://arxiv.org/pdf/2606.24124.pdf",
+      "year": 2026,
+      "authors": [
+        "Ninghan Zhong",
+        "Ahmet Ege Tanriverdi",
+        "Kaan Kale"
+      ],
+      "category": "cs.AI",
+      "venue": "arXiv"
+    },
+    {
+      "title": "ReMMD: Realistic Multilingual Multi-Image Agentic Verification for Multimodal Misinformation Detection",
+      "arxiv_id": "2606.24112",
+      "url": "https://arxiv.org/abs/2606.24112",
+      "pdf_url": "https://arxiv.org/pdf/2606.24112.pdf",
+      "year": 2026,
+      "authors": [
+        "Chenhao Dang",
+        "Dantong Zhu",
+        "Jun Yang"
+      ],
+      "category": "cs.AI",
+      "venue": "arXiv"
+    },
+    {
+      "title": "VieSpeaker: A Large-Scale Vietnamese Speaker Recognition Dataset Beyond Visual Dependency",
+      "arxiv_id": "2606.24066",
+      "url": "https://arxiv.org/abs/2606.24066",
+      "pdf_url": "https://arxiv.org/pdf/2606.24066.pdf",
+      "year": 2026,
+      "authors": [
+        "Viet Hoang Pham",
+        "Tran Trung Nguyen",
+        "Bao Thu Ho"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Faithful by Construction: Claim-Anchored Attribution for Multi-Document Summarization",
+      "arxiv_id": "2606.23989",
+      "url": "https://arxiv.org/abs/2606.23989",
+      "pdf_url": "https://arxiv.org/pdf/2606.23989.pdf",
+      "year": 2026,
+      "authors": [
+        "Shuo Guan"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Closing the Loop: Formally Verified Law as a Reward Signal for Self-Improving Legal AI",
+      "arxiv_id": "2606.23913",
+      "url": "https://arxiv.org/abs/2606.23913",
+      "pdf_url": "https://arxiv.org/pdf/2606.23913.pdf",
+      "year": 2026,
+      "authors": [
+        "Armin Heydari",
+        "Torben Leowald"
+      ],
+      "category": "cs.LG",
+      "venue": "arXiv"
+    },
+    {
+      "title": "ReasoningLens: Hierarchical Visualization and Diagnostic Auditing for Large Reasoning Models",
+      "arxiv_id": "2606.23404",
+      "url": "https://arxiv.org/abs/2606.23404",
+      "pdf_url": "https://arxiv.org/pdf/2606.23404.pdf",
+      "year": 2026,
+      "authors": [
+        "Jun Zhang",
+        "Jiasheng Zheng",
+        "Boxi Cao"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Position: Correct Answer, Wrong Mechanism -- When AI Scientists Defend General Claims Their Own Data Contradicts",
+      "arxiv_id": "2606.23175",
+      "url": "https://arxiv.org/abs/2606.23175",
+      "pdf_url": "https://arxiv.org/pdf/2606.23175.pdf",
+      "year": 2026,
+      "authors": [
+        "Steven Young Eulig"
+      ],
+      "category": "cs.LG",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Predicate Importance Estimation and Decoupled Rationale-Score Distillation for Entity Alignment",
+      "arxiv_id": "2606.22992",
+      "url": "https://arxiv.org/abs/2606.22992",
+      "pdf_url": "https://arxiv.org/pdf/2606.22992.pdf",
+      "year": 2026,
+      "authors": [
+        "Keunha Kim",
+        "Yoonjin Jang",
+        "Hyeon-gu Lee"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Explainable AI in Speaker Recognition -- Attention Map Visualisation and Evaluation",
+      "arxiv_id": "2606.22901",
+      "url": "https://arxiv.org/abs/2606.22901",
+      "pdf_url": "https://arxiv.org/pdf/2606.22901.pdf",
+      "year": 2026,
+      "authors": [
+        "Yanze Xu",
+        "Mark D. Plumbley",
+        "Wenwu Wang"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "CLI-Universe: Towards Verifiable Task Synthesis Engine for Terminal Agents",
+      "arxiv_id": "2606.22883",
+      "url": "https://arxiv.org/abs/2606.22883",
+      "pdf_url": "https://arxiv.org/pdf/2606.22883.pdf",
+      "year": 2026,
+      "authors": [
+        "Zhanbo Hua",
+        "Yifan Yao",
+        "Weihao Xie"
+      ],
+      "category": "cs.AI",
+      "venue": "arXiv"
+    },
+    {
+      "title": "SphereVBx: Spherical Variational Bayes Clustering for Simplified EEND-VC Diarization",
+      "arxiv_id": "2606.24528",
+      "url": "https://arxiv.org/abs/2606.24528",
+      "pdf_url": "https://arxiv.org/pdf/2606.24528.pdf",
+      "year": 2026,
+      "authors": [
+        "Petr Pálka",
+        "Jiangyu Han",
+        "Prachi Singh"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "MSU-Bench: Towards Speaker-Centric Understanding in Conversational Multi-Speaker Scenarios",
+      "arxiv_id": "2606.22868",
+      "url": "https://arxiv.org/abs/2606.22868",
+      "pdf_url": "https://arxiv.org/pdf/2606.22868.pdf",
+      "year": 2026,
+      "authors": [
+        "Zhaokai Sun",
+        "Shuai Wang",
+        "Zhennan Lin"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Kiwano: A Cutting-Edge Open-Source Toolkit for Speaker Verification",
+      "arxiv_id": "2606.22369",
+      "url": "https://arxiv.org/abs/2606.22369",
+      "pdf_url": "https://arxiv.org/pdf/2606.22369.pdf",
+      "year": 2026,
+      "authors": [
+        "Mickael Rouvier",
+        "Pierre Michel Bousquet"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Toward Open-Set Speaker Attribute Prediction with Keyword-Appended LLM Embeddings",
+      "arxiv_id": "2606.21979",
+      "url": "https://arxiv.org/abs/2606.21979",
+      "pdf_url": "https://arxiv.org/pdf/2606.21979.pdf",
+      "year": 2026,
+      "authors": [
+        "Byoungjun So",
+        "Jaejun Lee",
+        "Kyogu Lee"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "LISE : Listenable Interpretable Speaker Embeddings",
+      "arxiv_id": "2606.21305",
+      "url": "https://arxiv.org/abs/2606.21305",
+      "pdf_url": "https://arxiv.org/pdf/2606.21305.pdf",
+      "year": 2026,
+      "authors": [
+        "Xiaoliang Wu",
+        "Chongxin Gan",
+        "Ke Liu"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Speaker Identity in Non-Verbal Vocalizations: Conditional Distillation and Mixture of Experts Approach",
+      "arxiv_id": "2606.21215",
+      "url": "https://arxiv.org/abs/2606.21215",
+      "pdf_url": "https://arxiv.org/pdf/2606.21215.pdf",
+      "year": 2026,
+      "authors": [
+        "Tzu-Chieh Wei",
+        "Yi-Cheng Lin",
+        "Huang-Cheng Chou"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "SDP-Codec: A Speaker-Decoupled Speech Codec with Pitch Injection for Low-Bitrate Coding and Zero-Shot Voice Conversion",
+      "arxiv_id": "2606.21157",
+      "url": "https://arxiv.org/abs/2606.21157",
+      "pdf_url": "https://arxiv.org/pdf/2606.21157.pdf",
+      "year": 2026,
+      "authors": [
+        "Hounsu Kim",
+        "Juhan Nam"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Beyond Speaker Independence: Evaluating Cross-Lingual Acoustic-to-Articulatory Inversion Across Finnish and Russian",
+      "arxiv_id": "2606.20478",
+      "url": "https://arxiv.org/abs/2606.20478",
+      "pdf_url": "https://arxiv.org/pdf/2606.20478.pdf",
+      "year": 2026,
+      "authors": [
+        "Ruchi Pandey",
+        "Tomi Kinnunen"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Zero-VC: Zero-Lookahead Streaming Voice Conversion via Speaker Anonymization",
+      "arxiv_id": "2606.20218",
+      "url": "https://arxiv.org/abs/2606.20218",
+      "pdf_url": "https://arxiv.org/pdf/2606.20218.pdf",
+      "year": 2026,
+      "authors": [
+        "Yudong Li",
+        "Zihao Fang",
+        "Junwen Qiu"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Personalized Keyword Spotting for User-Defined Keywords Leveraging Text-Independent Speaker Verification",
+      "arxiv_id": "2606.20106",
+      "url": "https://arxiv.org/abs/2606.20106",
+      "pdf_url": "https://arxiv.org/pdf/2606.20106.pdf",
+      "year": 2026,
+      "authors": [
+        "Ming-Hsiang Hu",
+        "Kuan-Tang Huang",
+        "Chien-Chun Wang"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Interpreting Content and Speaker Characteristics in Factorised Self-Supervised Subspaces",
+      "arxiv_id": "2606.19974",
+      "url": "https://arxiv.org/abs/2606.19974",
+      "pdf_url": "https://arxiv.org/pdf/2606.19974.pdf",
+      "year": 2026,
+      "authors": [
+        "Kyle Janse van Rensburg",
+        "Herman Kamper"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Reference-Driven Multi-Speaker Audio Scene Generation from In-the-Wild Priors",
+      "arxiv_id": "2606.19325",
+      "url": "https://arxiv.org/abs/2606.19325",
+      "pdf_url": "https://arxiv.org/pdf/2606.19325.pdf",
+      "year": 2026,
+      "authors": [
+        "Michael Finkelson",
+        "Daniel Segal",
+        "Eitan Richardson"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Grounding Spoken LLMs in Multi-Speaker Audio via Diarization Conditioning",
+      "arxiv_id": "2606.18134",
+      "url": "https://arxiv.org/abs/2606.18134",
+      "pdf_url": "https://arxiv.org/pdf/2606.18134.pdf",
+      "year": 2026,
+      "authors": [
+        "Alexander Polok",
+        "Samuele Cornell",
+        "Sathvik Udupa"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Evaluating Large Language Models Abilities for Addressee, Turn-change, and Next Speaker Prediction in Meetings",
+      "arxiv_id": "2606.17542",
+      "url": "https://arxiv.org/abs/2606.17542",
+      "pdf_url": "https://arxiv.org/pdf/2606.17542.pdf",
+      "year": 2026,
+      "authors": [
+        "Ryo Fukuda",
+        "Takatomo Kano",
+        "Siddhant Arora"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "L-Proto: Language-Aware Episodic Prototypical Training for Multilingual Speaker Verification",
+      "arxiv_id": "2606.17416",
+      "url": "https://arxiv.org/abs/2606.17416",
+      "pdf_url": "https://arxiv.org/pdf/2606.17416.pdf",
+      "year": 2026,
+      "authors": [
+        "Hyung-Seok Oh",
+        "Deok-Hyeon Cho",
+        "Seung-Bin Kim"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Single frequency filtering based multi-speaker direction of arrival estimation from stereo recordings",
+      "arxiv_id": "2606.17258",
+      "url": "https://arxiv.org/abs/2606.17258",
+      "pdf_url": "https://arxiv.org/pdf/2606.17258.pdf",
+      "year": 2026,
+      "authors": [
+        "Sushmita Thakallapalli",
+        "Sudarsana Reddy Kadiri",
+        "Nilesh Madhu"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Confidence Score Guided Incremental and Speaker Adaptive Pseudo-Labeling for Semi-Supervised Elderly Speech Recognition",
+      "arxiv_id": "2606.16546",
+      "url": "https://arxiv.org/abs/2606.16546",
+      "pdf_url": "https://arxiv.org/pdf/2606.16546.pdf",
+      "year": 2026,
+      "authors": [
+        "Chengxi Deng",
+        "Xurong Xie",
+        "Shujie Hu"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Decoding while Adapting: Zero-Shot Online Speaker Adaptation via Audio-Textual Prompts for Elderly Speech Recognition",
+      "arxiv_id": "2606.16539",
+      "url": "https://arxiv.org/abs/2606.16539",
+      "pdf_url": "https://arxiv.org/pdf/2606.16539.pdf",
+      "year": 2026,
+      "authors": [
+        "Chengxi Deng",
+        "Xurong Xie",
+        "Shujie Hu"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Stabilizing Short Duration Speaker Verification through Neural Re-scoring with Hybrid Enrollment",
+      "arxiv_id": "2606.16115",
+      "url": "https://arxiv.org/abs/2606.16115",
+      "pdf_url": "https://arxiv.org/pdf/2606.16115.pdf",
+      "year": 2026,
+      "authors": [
+        "Zhiqi Ai",
+        "Han Cheng",
+        "Shiyi Mu"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "DDPO-VC: Speaker De-Identification via Diffusion Denoising Policy Optimization",
+      "arxiv_id": "2606.15313",
+      "url": "https://arxiv.org/abs/2606.15313",
+      "pdf_url": "https://arxiv.org/pdf/2606.15313.pdf",
+      "year": 2026,
+      "authors": [
+        "Liming Wang",
+        "Cody Karjadi",
+        "Rhoda Au"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Dynamic Prosody Prediction in LLM-based TTS for Improving Speaker Similarity",
+      "arxiv_id": "2606.15267",
+      "url": "https://arxiv.org/abs/2606.15267",
+      "pdf_url": "https://arxiv.org/pdf/2606.15267.pdf",
+      "year": 2026,
+      "authors": [
+        "Zhenwei Mou",
+        "Liping Chen",
+        "Yajun Hu"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "MaskedFOP: Polyglot Speaker Identification under Missing Visual Modality via Cascaded Graph Label Propagation",
+      "arxiv_id": "2606.14321",
+      "url": "https://arxiv.org/abs/2606.14321",
+      "pdf_url": "https://arxiv.org/pdf/2606.14321.pdf",
+      "year": 2026,
+      "authors": [
+        "Ayoub Elkhouzari",
+        "Youssef Iraqi",
+        "Loubna Mekouar"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Who Spoke When in Multi-Conversation: Target Speaker Tagging Task and Benchmark",
+      "arxiv_id": "2606.14091",
+      "url": "https://arxiv.org/abs/2606.14091",
+      "pdf_url": "https://arxiv.org/pdf/2606.14091.pdf",
+      "year": 2026,
+      "authors": [
+        "Minjae Lee",
+        "Hee-Soo Heo",
+        "Youngki Kwon"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Efficiency-Performance Trade-offs in Neural Speaker Diarization via Structured Pruning and Low-Bit Quantization",
+      "arxiv_id": "2606.14030",
+      "url": "https://arxiv.org/abs/2606.14030",
+      "pdf_url": "https://arxiv.org/pdf/2606.14030.pdf",
+      "year": 2026,
+      "authors": [
+        "Rishit Chatterjee",
+        "Tahiya Chowdhury"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Generating Training Targets for Real-World Speech Enhancement via Close-to-Distant Microphone Projection",
+      "arxiv_id": "2606.13109",
+      "url": "https://arxiv.org/abs/2606.13109",
+      "pdf_url": "https://arxiv.org/pdf/2606.13109.pdf",
+      "year": 2026,
+      "authors": [
+        "Tomohiro Nakatani",
+        "Rintaro Ikeshita",
+        "Naoyuki Kamo"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Balancing ASR and diarization in end-to-end LLMs for multi-talker speech recognition",
+      "arxiv_id": "2606.13095",
+      "url": "https://arxiv.org/abs/2606.13095",
+      "pdf_url": "https://arxiv.org/pdf/2606.13095.pdf",
+      "year": 2026,
+      "authors": [
+        "Naijun Zheng",
+        "Yuke Lin",
+        "Sanli Tian"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Multimodal Speaker Identification in Classroom Environments",
+      "arxiv_id": "2606.13712",
+      "url": "https://arxiv.org/abs/2606.13712",
+      "pdf_url": "https://arxiv.org/pdf/2606.13712.pdf",
+      "year": 2026,
+      "authors": [
+        "Michael L. Chrzan",
+        "Meghavarshini Krishnaswamy",
+        "Robert Gibboni"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Missing-Token Prompted Reliability-Aware Fusion for Robust Polyglot Speaker Identification",
+      "arxiv_id": "2606.12495",
+      "url": "https://arxiv.org/abs/2606.12495",
+      "pdf_url": "https://arxiv.org/pdf/2606.12495.pdf",
+      "year": 2026,
+      "authors": [
+        "Peng Jia",
+        "Li Dai",
+        "Jia Li"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Tight Boundary Prediction in Speaker Diarization Using Causal-Anticausal Consistency",
+      "arxiv_id": "2606.11795",
+      "url": "https://arxiv.org/abs/2606.11795",
+      "pdf_url": "https://arxiv.org/pdf/2606.11795.pdf",
+      "year": 2026,
+      "authors": [
+        "Shota Horiguchi",
+        "Marc Delcroix",
+        "Naohiro Tawara"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Speech Encoder Fusion for LLM-based Automatic Speech Recognition",
+      "arxiv_id": "2606.10853",
+      "url": "https://arxiv.org/abs/2606.10853",
+      "pdf_url": "https://arxiv.org/pdf/2606.10853.pdf",
+      "year": 2026,
+      "authors": [
+        "Jakob Poncelet",
+        "Hugo Van hamme"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Speaker Group Encoding in Self-supervised Speech Recognition Models",
+      "arxiv_id": "2606.10654",
+      "url": "https://arxiv.org/abs/2606.10654",
+      "pdf_url": "https://arxiv.org/pdf/2606.10654.pdf",
+      "year": 2026,
+      "authors": [
+        "Felix Herron",
+        "Solange Rossato Alexandre Allauzen",
+        "Benoit Favre"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Automated Pronunciation Evaluation for Korean Toddler Speech using Speech Diarization and Self-Supervised Learning",
+      "arxiv_id": "2606.10213",
+      "url": "https://arxiv.org/abs/2606.10213",
+      "pdf_url": "https://arxiv.org/pdf/2606.10213.pdf",
+      "year": 2026,
+      "authors": [
+        "Diane Myung-kyung Woodbridge",
+        "Jee Hyun Suh"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Speaker-Invariant Representation Learning for Spoofing Detection via Gradient Reversal and A Variational Information Bottleneck",
+      "arxiv_id": "2606.08678",
+      "url": "https://arxiv.org/abs/2606.08678",
+      "pdf_url": "https://arxiv.org/pdf/2606.08678.pdf",
+      "year": 2026,
+      "authors": [
+        "Anh-Tuan Dao",
+        "Driss Matrouf",
+        "Mickael Rouvier"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Fast and Robust On-Device Speaker Diarization: Relative Minimum Cluster Size for Stride-Accelerated Pipelines",
+      "arxiv_id": "2606.08505",
+      "url": "https://arxiv.org/abs/2606.08505",
+      "pdf_url": "https://arxiv.org/pdf/2606.08505.pdf",
+      "year": 2026,
+      "authors": [
+        "Fumiaki Yamaguchi"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Assessing the Energy and Carbon Emissions of Neural Speaker Verification Model in Training and Inference",
+      "arxiv_id": "2606.08087",
+      "url": "https://arxiv.org/abs/2606.08087",
+      "pdf_url": "https://arxiv.org/pdf/2606.08087.pdf",
+      "year": 2026,
+      "authors": [
+        "Hugo Leguillier",
+        "Driss Matrouf",
+        "Guillaume Lechien"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "On Low-Bit Quantization Errors in Speaker Verification: Diagnostic and Mitigation",
+      "arxiv_id": "2606.08078",
+      "url": "https://arxiv.org/abs/2606.08078",
+      "pdf_url": "https://arxiv.org/pdf/2606.08078.pdf",
+      "year": 2026,
+      "authors": [
+        "Hugo Leguillier",
+        "Driss Matrouf",
+        "Guillaume Lechien"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "A Large-Scale Per-Speaker Analysis of Re-identification Risk in Speech Anonymization",
+      "arxiv_id": "2606.07210",
+      "url": "https://arxiv.org/abs/2606.07210",
+      "pdf_url": "https://arxiv.org/pdf/2606.07210.pdf",
+      "year": 2026,
+      "authors": [
+        "Orane Dufour",
+        "Paul Magron",
+        "Mickael Rouvier"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "BiEAR: A Human Auditory-Inspired Adaptive Binaural Front-end for Multi-Speaker Localisation and Distance Estimation",
+      "arxiv_id": "2606.06795",
+      "url": "https://arxiv.org/abs/2606.06795",
+      "pdf_url": "https://arxiv.org/pdf/2606.06795.pdf",
+      "year": 2026,
+      "authors": [
+        "Hanyu Meng",
+        "Eliathamby Ambikairajah",
+        "Vidhyasaharan Sethu"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Multilingual Multi-Speaker Unit Vocoders: A Systematic Analysis of Discrete Speech Representations",
+      "arxiv_id": "2606.06740",
+      "url": "https://arxiv.org/abs/2606.06740",
+      "pdf_url": "https://arxiv.org/pdf/2606.06740.pdf",
+      "year": 2026,
+      "authors": [
+        "Naman Kothari",
+        "Arjun Gangwar",
+        "Adarsh Arigala"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "FiLM-Based Speaker Conditioning of a SpeechLLM for Pathological Speech Recognition",
+      "arxiv_id": "2606.06211",
+      "url": "https://arxiv.org/abs/2606.06211",
+      "pdf_url": "https://arxiv.org/pdf/2606.06211.pdf",
+      "year": 2026,
+      "authors": [
+        "Fernando López",
+        "Santosh Kesiraju",
+        "Jordi Luque"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Do speech foundation models perceive speaker similarity as humans do?",
+      "arxiv_id": "2606.05739",
+      "url": "https://arxiv.org/abs/2606.05739",
+      "pdf_url": "https://arxiv.org/pdf/2606.05739.pdf",
+      "year": 2026,
+      "authors": [
+        "Minoru Kishi",
+        "Hayato Yagi",
+        "Shinnosuke Takamichi"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "SpeakerCard-1M: An Evidence-Grounded Speaker Card Corpus for In-the-Wild Speaker Verification",
+      "arxiv_id": "2606.03283",
+      "url": "https://arxiv.org/abs/2606.03283",
+      "pdf_url": "https://arxiv.org/pdf/2606.03283.pdf",
+      "year": 2026,
+      "authors": [
+        "Junyi Peng",
+        "Oldřich Plchot",
+        "Xiao Song"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "SoulX-Transcriber: A Robust End-to-End Framework for Multi-Speaker Speech Transcription",
+      "arxiv_id": "2606.02400",
+      "url": "https://arxiv.org/abs/2606.02400",
+      "pdf_url": "https://arxiv.org/pdf/2606.02400.pdf",
+      "year": 2026,
+      "authors": [
+        "Yuhang Dai",
+        "Haopeng Lin",
+        "Zhennan Lin"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Breaking the Pair: Evaluating Dyadic Interaction via Speaker Switching",
+      "arxiv_id": "2606.02185",
+      "url": "https://arxiv.org/abs/2606.02185",
+      "pdf_url": "https://arxiv.org/pdf/2606.02185.pdf",
+      "year": 2026,
+      "authors": [
+        "Nishchay Nilabh",
+        "Neeraj Kumar Sharma"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Echo: A Joint-Embedding Predictive Architecture for Speaker Diarization and Speech Recognition in a Shared Latent Space",
+      "arxiv_id": "2606.01909",
+      "url": "https://arxiv.org/abs/2606.01909",
+      "pdf_url": "https://arxiv.org/pdf/2606.01909.pdf",
+      "year": 2026,
+      "authors": [
+        "Louis Mouchon"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "FalAR: A Large-scale Speaker-Annotated European Portuguese Speech Corpus of Parliamentary Sessions",
+      "arxiv_id": "2605.27062",
+      "url": "https://arxiv.org/abs/2605.27062",
+      "pdf_url": "https://arxiv.org/pdf/2605.27062.pdf",
+      "year": 2026,
+      "authors": [
+        "Francisco Teixeira",
+        "Carlos Carvalho",
+        "Mariana Julião"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    }
+  ],
+  "sound_separation": [
+    {
+      "title": "DREAM: Dense Retrieval Embeddings via Autoregressive Modeling",
+      "arxiv_id": "2606.24667",
+      "url": "https://arxiv.org/abs/2606.24667",
+      "pdf_url": "https://arxiv.org/pdf/2606.24667.pdf",
+      "year": 2026,
+      "authors": [
+        "Yixuan Tang",
+        "Yi Yang"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Uncertainty-Aware Longitudinal Forecasting of Alzheimer's Disease Progression Using Deep Learning",
+      "arxiv_id": "2606.24604",
+      "url": "https://arxiv.org/abs/2606.24604",
+      "pdf_url": "https://arxiv.org/pdf/2606.24604.pdf",
+      "year": 2026,
+      "authors": [
+        "Arya Hariharan",
+        "Shreyank N Gowda",
+        "Anala M R"
+      ],
+      "category": "cs.AI",
+      "venue": "arXiv"
+    },
+    {
+      "title": "A Multi-Stage Separation-and-Classification Framework Guided by Complementary Acoustic-to-Semantic Clues",
+      "arxiv_id": "2606.24512",
+      "url": "https://arxiv.org/abs/2606.24512",
+      "pdf_url": "https://arxiv.org/pdf/2606.24512.pdf",
+      "year": 2026,
+      "authors": [
+        "Younghoo Kwon",
+        "Junwoo Park",
+        "Han Yin"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "UOL@IDEM at BEA 2026 Shared Task 1: Neural Fusion and Feature-Rich Modeling for L1-Aware Vocabulary Difficulty Prediction",
+      "arxiv_id": "2606.24501",
+      "url": "https://arxiv.org/abs/2606.24501",
+      "pdf_url": "https://arxiv.org/pdf/2606.24501.pdf",
+      "year": 2026,
+      "authors": [
+        "Nouran Khallaf",
+        "Serge Sharoff"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Beyond Logprobs: A Multi-Signal Confidence Engine for LLM-Based Document Field Extraction",
+      "arxiv_id": "2606.24420",
+      "url": "https://arxiv.org/abs/2606.24420",
+      "pdf_url": "https://arxiv.org/pdf/2606.24420.pdf",
+      "year": 2026,
+      "authors": [
+        "Nitesh Kumar"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "When Helpfulness Overrides Causal Caution: Context-Dependent Suppression and Recovery in LLMs",
+      "arxiv_id": "2606.24370",
+      "url": "https://arxiv.org/abs/2606.24370",
+      "pdf_url": "https://arxiv.org/pdf/2606.24370.pdf",
+      "year": 2026,
+      "authors": [
+        "Hiroshi Okumura"
+      ],
+      "category": "cs.AI",
+      "venue": "arXiv"
+    },
+    {
+      "title": "MVG-KAN: Multi-View Geo-Wind Guided KAN for PM$_{2.5}$ Forecasting",
+      "arxiv_id": "2606.24347",
+      "url": "https://arxiv.org/abs/2606.24347",
+      "pdf_url": "https://arxiv.org/pdf/2606.24347.pdf",
+      "year": 2026,
+      "authors": [
+        "Cheng Huang",
+        "Muyao Guan",
+        "Jairus Yougui Railey"
+      ],
+      "category": "cs.AI",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Transformer-Based Language Models Across Domain Verticals: Architectures, Applications and Critical Assessment",
+      "arxiv_id": "2606.24331",
+      "url": "https://arxiv.org/abs/2606.24331",
+      "pdf_url": "https://arxiv.org/pdf/2606.24331.pdf",
+      "year": 2026,
+      "authors": [
+        "Guruprakash J",
+        "Krithika L. B"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Towards Federated Long-Tailed Graph Learning: An Energy-Guided Dual Decoupling Approach",
+      "arxiv_id": "2606.24237",
+      "url": "https://arxiv.org/abs/2606.24237",
+      "pdf_url": "https://arxiv.org/pdf/2606.24237.pdf",
+      "year": 2026,
+      "authors": [
+        "Lianshuai Guo",
+        "Zhongzheng Yuan",
+        "Xunkai Li"
+      ],
+      "category": "cs.AI",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Project Ariadne: Prompt-Conditioned Route Generation for Synthesis Planning",
+      "arxiv_id": "2606.24184",
+      "url": "https://arxiv.org/abs/2606.24184",
+      "pdf_url": "https://arxiv.org/pdf/2606.24184.pdf",
+      "year": 2026,
+      "authors": [
+        "Anton Morgunov",
+        "Victor S. Batista"
+      ],
+      "category": "cs.LG",
+      "venue": "arXiv"
+    },
+    {
+      "title": "ParaPairAudioBench: Paralinguistic Pairwise Audio Benchmark for LALM-as-a-Judge",
+      "arxiv_id": "2606.24648",
+      "url": "https://arxiv.org/abs/2606.24648",
+      "pdf_url": "https://arxiv.org/pdf/2606.24648.pdf",
+      "year": 2026,
+      "authors": [
+        "Jisu Jeon",
+        "Seungyeon Jwa",
+        "Joosung Lee"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Poster: Exploring the Limits of Audio-Based Detection of Turkish Phone Call Scams",
+      "arxiv_id": "2606.24523",
+      "url": "https://arxiv.org/abs/2606.24523",
+      "pdf_url": "https://arxiv.org/pdf/2606.24523.pdf",
+      "year": 2026,
+      "authors": [
+        "Arda Eren",
+        "Micheal Cheung",
+        "Youqian Zhang"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "AVOC: Enhancing Hour-Level Audio-Video Understanding in Omni-Modal LLMs via Retrieval-Inspired Token Compression",
+      "arxiv_id": "2606.24286",
+      "url": "https://arxiv.org/abs/2606.24286",
+      "pdf_url": "https://arxiv.org/pdf/2606.24286.pdf",
+      "year": 2026,
+      "authors": [
+        "Yijing Chen",
+        "Wenhui Tan",
+        "Xiaoyi Yu"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Lightweight Transformer Models for On-Device Fault Detection: A Benchmark Study on Resource-Constrained Deployment",
+      "arxiv_id": "2606.24173",
+      "url": "https://arxiv.org/abs/2606.24173",
+      "pdf_url": "https://arxiv.org/pdf/2606.24173.pdf",
+      "year": 2026,
+      "authors": [
+        "Disha Patel"
+      ],
+      "category": "cs.LG",
+      "venue": "arXiv"
+    },
+    {
+      "title": "L3Cube-MahaPOS: A Marathi Part-of-Speech Tagging Dataset and BERT Models",
+      "arxiv_id": "2606.24825",
+      "url": "https://arxiv.org/abs/2606.24825",
+      "pdf_url": "https://arxiv.org/pdf/2606.24825.pdf",
+      "year": 2026,
+      "authors": [
+        "Hariom Ingle",
+        "Ronit Ghode",
+        "Ishwari Gondkar"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Beyond U-Net: A Latent-Representation-Aligned Skip-Free Backbone for Flow-Matching Speech Enhancement",
+      "arxiv_id": "2606.24745",
+      "url": "https://arxiv.org/abs/2606.24745",
+      "pdf_url": "https://arxiv.org/pdf/2606.24745.pdf",
+      "year": 2026,
+      "authors": [
+        "Wangyi Pu",
+        "Michele Scarpiniti"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Measuring User's Mental Models of Speech Translation in Human-AI Collaboration",
+      "arxiv_id": "2606.24644",
+      "url": "https://arxiv.org/abs/2606.24644",
+      "pdf_url": "https://arxiv.org/pdf/2606.24644.pdf",
+      "year": 2026,
+      "authors": [
+        "HyoJung Han",
+        "Nishant Balepur",
+        "Jordan Boyd-Graber"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Automatic Part-of-Speech Tagging of Arabic-English Dictionary Senses through WordNet",
+      "arxiv_id": "2606.24359",
+      "url": "https://arxiv.org/abs/2606.24359",
+      "pdf_url": "https://arxiv.org/pdf/2606.24359.pdf",
+      "year": 2026,
+      "authors": [
+        "Diaa M. Fayed",
+        "Aly A. Fahmy",
+        "Mohsen A. Rashwan"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "DeMix: Debugging Training Data with Mixed Data Error Types by Investigating Influence Vectors",
+      "arxiv_id": "2606.11616",
+      "url": "https://arxiv.org/abs/2606.11616",
+      "pdf_url": "https://arxiv.org/pdf/2606.11616.pdf",
+      "year": 2026,
+      "authors": [
+        "Jiale Deng",
+        "Yanyan Shen",
+        "Xiaogang Shi"
+      ],
+      "category": "cs.LG",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Blind Deconvolution Demixing using Modulated Inputs",
+      "arxiv_id": "2602.13481",
+      "url": "https://arxiv.org/abs/2602.13481",
+      "pdf_url": "https://arxiv.org/pdf/2602.13481.pdf",
+      "year": 2026,
+      "authors": [
+        "Humera Hameed",
+        "Ali Ahmed"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Sub-band and Full-band Interactive U-Net with DPRNN for Demixing Cross-talk Stereo Music",
+      "arxiv_id": "2401.08678",
+      "url": "https://arxiv.org/abs/2401.08678",
+      "pdf_url": "https://arxiv.org/pdf/2401.08678.pdf",
+      "year": 2024,
+      "authors": [
+        "Han Yin",
+        "Mou Wang",
+        "Jisheng Bai"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "The ICASSP SP Cadenza Challenge: Music Demixing/Remixing for Hearing Aids",
+      "arxiv_id": "2310.03480",
+      "url": "https://arxiv.org/abs/2310.03480",
+      "pdf_url": "https://arxiv.org/pdf/2310.03480.pdf",
+      "year": 2023,
+      "authors": [
+        "Gerardo Roa Dabike",
+        "Michael A. Akeroyd",
+        "Scott Bannister"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "The Sound Demixing Challenge 2023 $\\unicode{x2013}$ Cinematic Demixing Track",
+      "arxiv_id": "2308.06981",
+      "url": "https://arxiv.org/abs/2308.06981",
+      "pdf_url": "https://arxiv.org/pdf/2308.06981.pdf",
+      "year": 2023,
+      "authors": [
+        "Stefan Uhlich",
+        "Giorgio Fabbro",
+        "Masato Hirano"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "The Sound Demixing Challenge 2023 $\\unicode{x2013}$ Music Demixing Track",
+      "arxiv_id": "2308.06979",
+      "url": "https://arxiv.org/abs/2308.06979",
+      "pdf_url": "https://arxiv.org/pdf/2308.06979.pdf",
+      "year": 2023,
+      "authors": [
+        "Giorgio Fabbro",
+        "Stefan Uhlich",
+        "Chieh-Hsin Lai"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "All-In-One Metrical And Functional Structure Analysis With Neighborhood Attentions on Demixed Audio",
+      "arxiv_id": "2307.16425",
+      "url": "https://arxiv.org/abs/2307.16425",
+      "pdf_url": "https://arxiv.org/pdf/2307.16425.pdf",
+      "year": 2023,
+      "authors": [
+        "Taejun Kim",
+        "Juhan Nam"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Sound Demixing Challenge 2023 Music Demixing Track Technical Report: TFC-TDF-UNet v3",
+      "arxiv_id": "2306.09382",
+      "url": "https://arxiv.org/abs/2306.09382",
+      "pdf_url": "https://arxiv.org/pdf/2306.09382.pdf",
+      "year": 2023,
+      "authors": [
+        "Minseok Kim",
+        "Jun Hyung Lee",
+        "Soonyoung Jung"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Benchmarks and leaderboards for sound demixing tasks",
+      "arxiv_id": "2305.07489",
+      "url": "https://arxiv.org/abs/2305.07489",
+      "pdf_url": "https://arxiv.org/pdf/2305.07489.pdf",
+      "year": 2023,
+      "authors": [
+        "Roman Solovyev",
+        "Alexander Stempkovskiy",
+        "Tatiana Habruseva"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Joint Learning of Covariance Estimation and White Noise Gain for Robust MVDR Beamforming",
+      "arxiv_id": "2606.24137",
+      "url": "https://arxiv.org/abs/2606.24137",
+      "pdf_url": "https://arxiv.org/pdf/2606.24137.pdf",
+      "year": 2026,
+      "authors": [
+        "Yongyi Deng",
+        "Hanchen Pei",
+        "Jianbo Ma"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Generative Site-Specific Beamforming for UPAs via Decoupled Channel Sensing",
+      "arxiv_id": "2606.22522",
+      "url": "https://arxiv.org/abs/2606.22522",
+      "pdf_url": "https://arxiv.org/pdf/2606.22522.pdf",
+      "year": 2026,
+      "authors": [
+        "Yao Tang",
+        "Zhaolin Wang"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Degrees of Freedom and Beamforming for Large Intelligent Surfaces",
+      "arxiv_id": "2606.19666",
+      "url": "https://arxiv.org/abs/2606.19666",
+      "pdf_url": "https://arxiv.org/pdf/2606.19666.pdf",
+      "year": 2026,
+      "authors": [
+        "Jiawang Li",
+        "Alireza Saberkari",
+        "Buon Kiong Lau"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Beamforming and RIS-Aided Ambient Backscatter Communications with Residual-Feature SVM Detection",
+      "arxiv_id": "2606.20741",
+      "url": "https://arxiv.org/abs/2606.20741",
+      "pdf_url": "https://arxiv.org/pdf/2606.20741.pdf",
+      "year": 2026,
+      "authors": [
+        "Aobakwe Makgarapa",
+        "Burhan Wafai",
+        "Sangarapillai Lambotharan"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Exploiting RIS Optimization Limits for Multi-User Beamforming and Signal Suppression",
+      "arxiv_id": "2606.17484",
+      "url": "https://arxiv.org/abs/2606.17484",
+      "pdf_url": "https://arxiv.org/pdf/2606.17484.pdf",
+      "year": 2026,
+      "authors": [
+        "Subham Sabud",
+        "Mengni Zhao",
+        "Chu Ma"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Robust Beamforming Design for Secure Uplink NOMA-ISAC",
+      "arxiv_id": "2606.17306",
+      "url": "https://arxiv.org/abs/2606.17306",
+      "pdf_url": "https://arxiv.org/pdf/2606.17306.pdf",
+      "year": 2026,
+      "authors": [
+        "Azadeh Tabeshnezhad",
+        "Milad Tatar Mamaghani",
+        "A. Lee Swindlehurst"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Sensing-Assisted Predictive Beamforming for UAV-Enabled Ocean Monitoring Networks",
+      "arxiv_id": "2606.16717",
+      "url": "https://arxiv.org/abs/2606.16717",
+      "pdf_url": "https://arxiv.org/pdf/2606.16717.pdf",
+      "year": 2026,
+      "authors": [
+        "Bohan Li",
+        "Guangfei Gao",
+        "Jinpeng Zhang"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Universal adaptive beamforming: A Bayesian approach",
+      "arxiv_id": "2606.15477",
+      "url": "https://arxiv.org/abs/2606.15477",
+      "pdf_url": "https://arxiv.org/pdf/2606.15477.pdf",
+      "year": 2026,
+      "authors": [
+        "Diego A. Cuji",
+        "Andrew C. Singer",
+        "John R. Buck"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Beamforming Design for Stem-Connected Microwave Linear Analog Computer (MiLAC)-Aided Multiuser MISO Downlinks",
+      "arxiv_id": "2606.14499",
+      "url": "https://arxiv.org/abs/2606.14499",
+      "pdf_url": "https://arxiv.org/pdf/2606.14499.pdf",
+      "year": 2026,
+      "authors": [
+        "Yuchen Zhang",
+        "Zheyu Wu",
+        "Bruno Clerckx"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Bending the Rules of Propagation: Caustic Beamforming for Next-Generation Wireless Systems",
+      "arxiv_id": "2606.12321",
+      "url": "https://arxiv.org/abs/2606.12321",
+      "pdf_url": "https://arxiv.org/pdf/2606.12321.pdf",
+      "year": 2026,
+      "authors": [
+        "Shicong Liu",
+        "Xianghao Yu",
+        "Robert Schober"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Parametric Channel Estimation with Hardware Impaired Hybrid Beamformers: Sensing, Communications, and Power Efficiency Tradeoffs",
+      "arxiv_id": "2606.11829",
+      "url": "https://arxiv.org/abs/2606.11829",
+      "pdf_url": "https://arxiv.org/pdf/2606.11829.pdf",
+      "year": 2026,
+      "authors": [
+        "Enrique T. R. Pinto",
+        "Silvio Mandelli",
+        "Marcus Henninger"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Beamforming Gain with Single-RF Movable Arrays",
+      "arxiv_id": "2606.11342",
+      "url": "https://arxiv.org/abs/2606.11342",
+      "pdf_url": "https://arxiv.org/pdf/2606.11342.pdf",
+      "year": 2026,
+      "authors": [
+        "Zhenqiao Cheng",
+        "Chongjun Ouyang",
+        "Hao Jiang"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Throughput Analysis for Near-Field Mobile Communications: Beamfocusing or Caustic Beamforming?",
+      "arxiv_id": "2606.09652",
+      "url": "https://arxiv.org/abs/2606.09652",
+      "pdf_url": "https://arxiv.org/pdf/2606.09652.pdf",
+      "year": 2026,
+      "authors": [
+        "Jiannan Wang",
+        "Xianghao Yu",
+        "Robert Schober"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "A Switching Beamformer for Highly Non-Stationary Environments",
+      "arxiv_id": "2606.08385",
+      "url": "https://arxiv.org/abs/2606.08385",
+      "pdf_url": "https://arxiv.org/pdf/2606.08385.pdf",
+      "year": 2026,
+      "authors": [
+        "Manan Mittal",
+        "Ryan M. Corey",
+        "John R. Buck"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Robust Secure Beamforming for Movable Antenna Enhanced Integrated Sensing and Communications",
+      "arxiv_id": "2606.07104",
+      "url": "https://arxiv.org/abs/2606.07104",
+      "pdf_url": "https://arxiv.org/pdf/2606.07104.pdf",
+      "year": 2026,
+      "authors": [
+        "Yuan Chen",
+        "Ning Wei",
+        "Ahmad Bazzi"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Angular Sector-Based Sparse Array Design for Adaptive Beamforming Using Deep Learning",
+      "arxiv_id": "2606.06732",
+      "url": "https://arxiv.org/abs/2606.06732",
+      "pdf_url": "https://arxiv.org/pdf/2606.06732.pdf",
+      "year": 2026,
+      "authors": [
+        "John Kobak",
+        "Ethan Atiyeh",
+        "Syed A Hamza"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Deep Learning Based Sparse Array Design with Pre-Steering for Adaptive Beamforming",
+      "arxiv_id": "2606.06723",
+      "url": "https://arxiv.org/abs/2606.06723",
+      "pdf_url": "https://arxiv.org/pdf/2606.06723.pdf",
+      "year": 2026,
+      "authors": [
+        "Ian Straub",
+        "Syed A Hamza"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Subarray based Wideband Beamforming and Variational Sparse CSI Estimation for Low-Resolution MU THz MIMO Systems",
+      "arxiv_id": "2606.06110",
+      "url": "https://arxiv.org/abs/2606.06110",
+      "pdf_url": "https://arxiv.org/pdf/2606.06110.pdf",
+      "year": 2026,
+      "authors": [
+        "Abhisha Garg",
+        "Suraj Srivastava",
+        "Akash Kumar"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "SHB-AE: Spherical harmonic beamforming based Ambisonics encoding and upscaling method for smartphone microphone array",
+      "arxiv_id": "2606.04584",
+      "url": "https://arxiv.org/abs/2606.04584",
+      "pdf_url": "https://arxiv.org/pdf/2606.04584.pdf",
+      "year": 2026,
+      "authors": [
+        "Yuhuan You",
+        "Yufan Qian",
+        "Tianshu Qu"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Deconstructing the Composite Channel for Beyond Diagonal RIS: Channel Estimation and Beamforming Design",
+      "arxiv_id": "2606.01564",
+      "url": "https://arxiv.org/abs/2606.01564",
+      "pdf_url": "https://arxiv.org/pdf/2606.01564.pdf",
+      "year": 2026,
+      "authors": [
+        "Fazal-E Asim",
+        "André L. F. de Almeida",
+        "Bruno Sokal"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Hybrid Digital and Analog Airy Beamforming for Near-Field Multi-User Communications",
+      "arxiv_id": "2605.29481",
+      "url": "https://arxiv.org/abs/2605.29481",
+      "pdf_url": "https://arxiv.org/pdf/2605.29481.pdf",
+      "year": 2026,
+      "authors": [
+        "Shupei Zhang",
+        "Boya Di",
+        "Lingyang Song"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Time Segmented Beamforming via Dynamic Programming: Theory and Implementation",
+      "arxiv_id": "2605.24825",
+      "url": "https://arxiv.org/abs/2605.24825",
+      "pdf_url": "https://arxiv.org/pdf/2605.24825.pdf",
+      "year": 2026,
+      "authors": [
+        "Manan Mittal",
+        "Ryan M. Corey",
+        "Diego Cuji"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Movable-Antenna-Enhanced ISAC: Optimal Antenna Trajectory and Beamforming Design",
+      "arxiv_id": "2605.23427",
+      "url": "https://arxiv.org/abs/2605.23427",
+      "pdf_url": "https://arxiv.org/pdf/2605.23427.pdf",
+      "year": 2026,
+      "authors": [
+        "Yifei Wu",
+        "Dongfang Xu",
+        "Derrick Wing Kwan Ng"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Low-Complexity Tensor Beamforming for RIS-Aided Multiuser Multistream MIMO Systems",
+      "arxiv_id": "2605.22360",
+      "url": "https://arxiv.org/abs/2605.22360",
+      "pdf_url": "https://arxiv.org/pdf/2605.22360.pdf",
+      "year": 2026,
+      "authors": [
+        "Bruno Sokal",
+        "André L. F. de Almeida",
+        "Martin Haardt"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Site-Specific Beamforming for Full-Duplex Massive MIMO Systems via Implicit Channel Estimation",
+      "arxiv_id": "2605.21831",
+      "url": "https://arxiv.org/abs/2605.21831",
+      "pdf_url": "https://arxiv.org/pdf/2605.21831.pdf",
+      "year": 2026,
+      "authors": [
+        "Samuel H. Li",
+        "Ian P. Roberts"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Linearly Constrained Deep Beamformer for Multi-Speaker Scenarios",
+      "arxiv_id": "2605.21141",
+      "url": "https://arxiv.org/abs/2605.21141",
+      "pdf_url": "https://arxiv.org/pdf/2605.21141.pdf",
+      "year": 2026,
+      "authors": [
+        "Ilai Zaidel",
+        "Ori Engel",
+        "Bar Engel"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Microwave Linear Analog Computer (MiLAC)-Aided MIMO Radar Sensing: Transmit Beamforming Design and DoA Estimation",
+      "arxiv_id": "2605.21020",
+      "url": "https://arxiv.org/abs/2605.21020",
+      "pdf_url": "https://arxiv.org/pdf/2605.21020.pdf",
+      "year": 2026,
+      "authors": [
+        "Ziang Liu",
+        "Zheyu Wu",
+        "Bruno Clerckx"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "DJSCC-Enabled Multi-User Semantic CSI Feedback for Hybrid Beamforming in Dual-Polarized cmWave Massive MIMO",
+      "arxiv_id": "2605.19489",
+      "url": "https://arxiv.org/abs/2605.19489",
+      "pdf_url": "https://arxiv.org/pdf/2605.19489.pdf",
+      "year": 2026,
+      "authors": [
+        "Ziqi Han",
+        "Ziwei Wan",
+        "Hengwei Zhang"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Holographic Airy Beamforming: Curved Trajectory Optimization for Blockage-Resilient Terahertz Communications",
+      "arxiv_id": "2605.16057",
+      "url": "https://arxiv.org/abs/2605.16057",
+      "pdf_url": "https://arxiv.org/pdf/2605.16057.pdf",
+      "year": 2026,
+      "authors": [
+        "Xinyuan Hu",
+        "Boya Di",
+        "Lingyang Song"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Reciprocal Beyond Diagonal Reconfigurable Intelligent Surface: Distributed Scattering Matrix Design and MIMO Beamforming via Fractional Programming and Manifold Optimization",
+      "arxiv_id": "2605.16006",
+      "url": "https://arxiv.org/abs/2605.16006",
+      "pdf_url": "https://arxiv.org/pdf/2605.16006.pdf",
+      "year": 2026,
+      "authors": [
+        "Iván Alexander Morales Sandoval",
+        "Marko Fidanovski",
+        "Hyeon Seok Rou"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Robust Beamforming for Near-Field STAR-RIS-Enabled ISCPT",
+      "arxiv_id": "2605.15954",
+      "url": "https://arxiv.org/abs/2605.15954",
+      "pdf_url": "https://arxiv.org/pdf/2605.15954.pdf",
+      "year": 2026,
+      "authors": [
+        "Zahra Rostamikafaki",
+        "Francois Chan",
+        "Claude D'Amours"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Joint Mobile User Positioning and Passive Target Sensing using Optimized Sequential Beamforming",
+      "arxiv_id": "2605.15808",
+      "url": "https://arxiv.org/abs/2605.15808",
+      "pdf_url": "https://arxiv.org/pdf/2605.15808.pdf",
+      "year": 2026,
+      "authors": [
+        "Aymen Hamrouni",
+        "Sofie Pollin",
+        "Hazem Sallouha"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Transmit Beamforming for High-Rate Underwater Acoustic Communications",
+      "arxiv_id": "2605.14919",
+      "url": "https://arxiv.org/abs/2605.14919",
+      "pdf_url": "https://arxiv.org/pdf/2605.14919.pdf",
+      "year": 2026,
+      "authors": [
+        "Diego A. Cuji",
+        "Andrew C. Singer",
+        "Milica Stojanovic"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Adaptive Diagonal Loading using Krylov Subspaces for Robust Beamforming",
+      "arxiv_id": "2605.11286",
+      "url": "https://arxiv.org/abs/2605.11286",
+      "pdf_url": "https://arxiv.org/pdf/2605.11286.pdf",
+      "year": 2026,
+      "authors": [
+        "Manan Mittal",
+        "Ryan M. Corey",
+        "John R. Buck"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Online Segmented Beamforming via Dynamic Programming",
+      "arxiv_id": "2605.08554",
+      "url": "https://arxiv.org/abs/2605.08554",
+      "pdf_url": "https://arxiv.org/pdf/2605.08554.pdf",
+      "year": 2026,
+      "authors": [
+        "Manan Mittal",
+        "Ryan M. Corey",
+        "Diego Cuji"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Joint Beamforming and Antenna Placement Optimization in Pinching Antenna Systems with User Mobility: A Deep Reinforcement Learning Approach",
+      "arxiv_id": "2605.08039",
+      "url": "https://arxiv.org/abs/2605.08039",
+      "pdf_url": "https://arxiv.org/pdf/2605.08039.pdf",
+      "year": 2026,
+      "authors": [
+        "Ali Amhaz",
+        "Mohamed Elhattab",
+        "Chadi Assi"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    }
+  ],
+  "sound_classification": [
+    {
+      "title": "Sonus Health: Calibrated Heart-Murmur Detection from Smartphone-Based Veterinary Auscultation",
+      "arxiv_id": "2606.24885",
+      "url": "https://arxiv.org/abs/2606.24885",
+      "pdf_url": "https://arxiv.org/pdf/2606.24885.pdf",
+      "year": 2026,
+      "authors": [
+        "Aswin Jose",
+        "Roeland P-J E. Decorte",
+        "Laurent Locquet"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "A Methodology for Characterizing Underwater Radiated Noise from Submerged Electric Vehicles in a Coastal Environment: An AUV Test Case",
+      "arxiv_id": "2606.24813",
+      "url": "https://arxiv.org/abs/2606.24813",
+      "pdf_url": "https://arxiv.org/pdf/2606.24813.pdf",
+      "year": 2026,
+      "authors": [
+        "Mark Shipton",
+        "Amir Boag",
+        "Roee Diamant"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Grad Detect: Gradient-Based Hallucination Detection in LLMs",
+      "arxiv_id": "2606.24790",
+      "url": "https://arxiv.org/abs/2606.24790",
+      "pdf_url": "https://arxiv.org/pdf/2606.24790.pdf",
+      "year": 2026,
+      "authors": [
+        "Anand Kamat",
+        "Daniel Blake",
+        "Brent M. Werness"
+      ],
+      "category": "cs.LG",
+      "venue": "arXiv"
+    },
+    {
+      "title": "ParaPairAudioBench: Paralinguistic Pairwise Audio Benchmark for LALM-as-a-Judge",
+      "arxiv_id": "2606.24648",
+      "url": "https://arxiv.org/abs/2606.24648",
+      "pdf_url": "https://arxiv.org/pdf/2606.24648.pdf",
+      "year": 2026,
+      "authors": [
+        "Jisu Jeon",
+        "Seungyeon Jwa",
+        "Joosung Lee"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "When CQs Go Wrong: Challenges in CQ Verification with OE-Assist",
+      "arxiv_id": "2606.24619",
+      "url": "https://arxiv.org/abs/2606.24619",
+      "pdf_url": "https://arxiv.org/pdf/2606.24619.pdf",
+      "year": 2026,
+      "authors": [
+        "Anna Sofia Lippolis",
+        "Mohammad Javad Saeedizade",
+        "Robin Keskisärkkä"
+      ],
+      "category": "cs.AI",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Poster: Exploring the Limits of Audio-Based Detection of Turkish Phone Call Scams",
+      "arxiv_id": "2606.24523",
+      "url": "https://arxiv.org/abs/2606.24523",
+      "pdf_url": "https://arxiv.org/pdf/2606.24523.pdf",
+      "year": 2026,
+      "authors": [
+        "Arda Eren",
+        "Micheal Cheung",
+        "Youqian Zhang"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "A Fair Evaluation of Graph Foundation Models for Node Property Prediction",
+      "arxiv_id": "2606.24509",
+      "url": "https://arxiv.org/abs/2606.24509",
+      "pdf_url": "https://arxiv.org/pdf/2606.24509.pdf",
+      "year": 2026,
+      "authors": [
+        "Oleg Platonov",
+        "Gleb Bazhenov",
+        "Dmitry Eremeev"
+      ],
+      "category": "cs.LG",
+      "venue": "arXiv"
+    },
+    {
+      "title": "WiWorld-RealData: A Real-World Multi-Modal Dataset for 6G Wireless World Models",
+      "arxiv_id": "2606.24476",
+      "url": "https://arxiv.org/abs/2606.24476",
+      "pdf_url": "https://arxiv.org/pdf/2606.24476.pdf",
+      "year": 2026,
+      "authors": [
+        "Yinyin Jiao",
+        "Huixin Xu",
+        "Jianhua Zhang"
+      ],
+      "category": "eess.SP",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Meet UD_Czech-PDTC: A Large and Genre-Rich Treebank in Universal Dependencies",
+      "arxiv_id": "2606.24337",
+      "url": "https://arxiv.org/abs/2606.24337",
+      "pdf_url": "https://arxiv.org/pdf/2606.24337.pdf",
+      "year": 2026,
+      "authors": [
+        "Marie Mikulová",
+        "Barbora Štěpánková",
+        "Daniel Zeman"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Prague Dependency Treebank -- Consolidated 2.0: Enriching a Complex Annotation Scheme",
+      "arxiv_id": "2606.24324",
+      "url": "https://arxiv.org/abs/2606.24324",
+      "pdf_url": "https://arxiv.org/pdf/2606.24324.pdf",
+      "year": 2026,
+      "authors": [
+        "Marie Mikulová",
+        "Jiří Mírovský",
+        "Milan Straka"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Real-Time Interactive Music Generation via Data-Free Streaming Consistency Distillation",
+      "arxiv_id": "2606.24307",
+      "url": "https://arxiv.org/abs/2606.24307",
+      "pdf_url": "https://arxiv.org/pdf/2606.24307.pdf",
+      "year": 2026,
+      "authors": [
+        "Baisen Wang",
+        "Chenxi Bao",
+        "Qisong Han"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "DTT-BSR+: A Generative-Regression Cascade for Music Source Restoration",
+      "arxiv_id": "2606.24127",
+      "url": "https://arxiv.org/abs/2606.24127",
+      "pdf_url": "https://arxiv.org/pdf/2606.24127.pdf",
+      "year": 2026,
+      "authors": [
+        "Youran Ni",
+        "Shihong Tan",
+        "Yuzhu Wang"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Text Dictates, Music Decorates: Energy-based Attention for Editable Dance Motion Generation",
+      "arxiv_id": "2606.22726",
+      "url": "https://arxiv.org/abs/2606.22726",
+      "pdf_url": "https://arxiv.org/pdf/2606.22726.pdf",
+      "year": 2026,
+      "authors": [
+        "Seong Jong Yoo",
+        "Siyuan Peng",
+        "Felix Gu"
+      ],
+      "category": "cs.AI",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Libretto: Giving LLM Agents a Sense of Musical Structure",
+      "arxiv_id": "2606.22708",
+      "url": "https://arxiv.org/abs/2606.22708",
+      "pdf_url": "https://arxiv.org/pdf/2606.22708.pdf",
+      "year": 2026,
+      "authors": [
+        "Yichen Xu"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Music Playlist Captioning at Scale with Large Language Models",
+      "arxiv_id": "2606.22460",
+      "url": "https://arxiv.org/abs/2606.22460",
+      "pdf_url": "https://arxiv.org/pdf/2606.22460.pdf",
+      "year": 2026,
+      "authors": [
+        "Mathieu Delcluze",
+        "Léa Briand",
+        "Benjamin Chapus"
+      ],
+      "category": "cs.IR",
+      "venue": "arXiv"
+    },
+    {
+      "title": "MixedPEFT: Combining Multiple PEFT Methods with Mixed Objectives for Unsupervised Domain Adaptation",
+      "arxiv_id": "2606.22272",
+      "url": "https://arxiv.org/abs/2606.22272",
+      "pdf_url": "https://arxiv.org/pdf/2606.22272.pdf",
+      "year": 2026,
+      "authors": [
+        "Mohammed Rawhani",
+        "Dervis Karaboga",
+        "Ozkan Ufuk Nalbantoglu"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Improving Text-to-Music Generation with Human Preference Rewards",
+      "arxiv_id": "2606.21670",
+      "url": "https://arxiv.org/abs/2606.21670",
+      "pdf_url": "https://arxiv.org/pdf/2606.21670.pdf",
+      "year": 2026,
+      "authors": [
+        "Yonghyun Kim",
+        "Junwon Lee",
+        "Haiwen Xia"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "LK Jam: System Architecture and Implementation of a Real-Time Human-AI Interactive Music Generation System using Role-Aware GRU",
+      "arxiv_id": "2606.21018",
+      "url": "https://arxiv.org/abs/2606.21018",
+      "pdf_url": "https://arxiv.org/pdf/2606.21018.pdf",
+      "year": 2026,
+      "authors": [
+        "Yakun Liu",
+        "Zhiyu Jin",
+        "Dong Liu"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Augmenting Game AI with Deep Reinforcement Learning",
+      "arxiv_id": "2606.20210",
+      "url": "https://arxiv.org/abs/2606.20210",
+      "pdf_url": "https://arxiv.org/pdf/2606.20210.pdf",
+      "year": 2026,
+      "authors": [
+        "Alessandro Sestini",
+        "Joakim Bergdahl",
+        "Amir Baghi"
+      ],
+      "category": "cs.AI",
+      "venue": "arXiv"
+    },
+    {
+      "title": "MiqraBERT: Regression-Based Sentence-BERT Finetuning for Biblical Hebrew Parallel Detection",
+      "arxiv_id": "2606.19638",
+      "url": "https://arxiv.org/abs/2606.19638",
+      "pdf_url": "https://arxiv.org/pdf/2606.19638.pdf",
+      "year": 2026,
+      "authors": [
+        "David M. Smiley"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "SingFox: A Multi-Lingual Singfake Detection Corpus",
+      "arxiv_id": "2606.18985",
+      "url": "https://arxiv.org/abs/2606.18985",
+      "pdf_url": "https://arxiv.org/pdf/2606.18985.pdf",
+      "year": 2026,
+      "authors": [
+        "Arth J. Shah",
+        "Devanshi K. Trivedi",
+        "Himanshi U. Borad"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Closing the Loop: PID Feedback Control for Interpretable Activation Steering in Symbolic Music Generation",
+      "arxiv_id": "2606.18790",
+      "url": "https://arxiv.org/abs/2606.18790",
+      "pdf_url": "https://arxiv.org/pdf/2606.18790.pdf",
+      "year": 2026,
+      "authors": [
+        "Ioannis Prokopiou",
+        "Pantelis Vikatos",
+        "Maximos Kaliakatsos-Papakostas"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Darshana Graph: A Parallel Commentary Corpus for Comparative Indian Philosophy, with Stylometric and Exploratory Graph Analyses",
+      "arxiv_id": "2606.18222",
+      "url": "https://arxiv.org/abs/2606.18222",
+      "pdf_url": "https://arxiv.org/pdf/2606.18222.pdf",
+      "year": 2026,
+      "authors": [
+        "Joy Bose"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Turning music identification into a neural forward pass",
+      "arxiv_id": "2606.17301",
+      "url": "https://arxiv.org/abs/2606.17301",
+      "pdf_url": "https://arxiv.org/pdf/2606.17301.pdf",
+      "year": 2026,
+      "authors": [
+        "Muhammad Taimoor Haseeb",
+        "Ahmad Hammoudeh",
+        "Gus Xia"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "TuneJury: An Open Metric for Improving Music Generation Preference Alignment",
+      "arxiv_id": "2606.17006",
+      "url": "https://arxiv.org/abs/2606.17006",
+      "pdf_url": "https://arxiv.org/pdf/2606.17006.pdf",
+      "year": 2026,
+      "authors": [
+        "Yonghyun Kim",
+        "Junwon Lee",
+        "Haiwen Xia"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "PIANO: Personalized Reranking via Information Aggregation Node for Music Search Optimization",
+      "arxiv_id": "2606.16641",
+      "url": "https://arxiv.org/abs/2606.16641",
+      "pdf_url": "https://arxiv.org/pdf/2606.16641.pdf",
+      "year": 2026,
+      "authors": [
+        "Weisheng Li",
+        "Chuqiao Huang",
+        "Pengcheng Li"
+      ],
+      "category": "cs.IR",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Beyond Artifacts: Towards Generalizable Synthetic Song Detection via Music-Intrinsic Features",
+      "arxiv_id": "2606.16612",
+      "url": "https://arxiv.org/abs/2606.16612",
+      "pdf_url": "https://arxiv.org/pdf/2606.16612.pdf",
+      "year": 2026,
+      "authors": [
+        "Yan Han",
+        "Zhibin Wen",
+        "Yuan Wang"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Learning Input-Channel Permutation Equivariance for Multi-Channel Source Separation: Reducing Bleeding in Small Music Ensembles",
+      "arxiv_id": "2606.16551",
+      "url": "https://arxiv.org/abs/2606.16551",
+      "pdf_url": "https://arxiv.org/pdf/2606.16551.pdf",
+      "year": 2026,
+      "authors": [
+        "Ruchi Pandey",
+        "Jaime Garcia-Martinez",
+        "Pablo Cabanas-Molero"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "When the Same Musical Knowledge Forgets Differently: A Clean Probe of Pathway-Dependent Forgetting",
+      "arxiv_id": "2606.15088",
+      "url": "https://arxiv.org/abs/2606.15088",
+      "pdf_url": "https://arxiv.org/pdf/2606.15088.pdf",
+      "year": 2026,
+      "authors": [
+        "Yu Liu",
+        "Zhiwei Yang",
+        "Wenxiao Zhang"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Mood-Aware Music Recommendation: Integrating User Affective Signals into Ranking Systems",
+      "arxiv_id": "2606.13858",
+      "url": "https://arxiv.org/abs/2606.13858",
+      "pdf_url": "https://arxiv.org/pdf/2606.13858.pdf",
+      "year": 2026,
+      "authors": [
+        "Terence Zeng",
+        "Abhishek K. Umrawal"
+      ],
+      "category": "cs.IR",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Generative Modeling of Bach-Style Symbolic Music: A Comparative Study of Autoregressive, Latent-Variable, and Adversarial Approaches",
+      "arxiv_id": "2606.13626",
+      "url": "https://arxiv.org/abs/2606.13626",
+      "pdf_url": "https://arxiv.org/pdf/2606.13626.pdf",
+      "year": 2026,
+      "authors": [
+        "Dezhi Yu",
+        "Kyuil Lee",
+        "Yongkang Huang"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "SciR: A Controllable Benchmark for Scientific Reasoning in LLMs",
+      "arxiv_id": "2606.13020",
+      "url": "https://arxiv.org/abs/2606.13020",
+      "pdf_url": "https://arxiv.org/pdf/2606.13020.pdf",
+      "year": 2026,
+      "authors": [
+        "Pierre Beckmann",
+        "Marco Valentino",
+        "Andre Freitas"
+      ],
+      "category": "cs.AI",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Snapping Matters: Context-Aware Onset Refinement for Automatic Music Transcription",
+      "arxiv_id": "2606.11903",
+      "url": "https://arxiv.org/abs/2606.11903",
+      "pdf_url": "https://arxiv.org/pdf/2606.11903.pdf",
+      "year": 2026,
+      "authors": [
+        "Abhirup Saha",
+        "Hans-Ulrich Berendes",
+        "Meinard Müller"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Real-Time Language Model Jamming: A Case Study for Live Music Accompaniment Generation",
+      "arxiv_id": "2606.11886",
+      "url": "https://arxiv.org/abs/2606.11886",
+      "pdf_url": "https://arxiv.org/pdf/2606.11886.pdf",
+      "year": 2026,
+      "authors": [
+        "Bowen Zheng",
+        "Andrew H. Yang",
+        "Jiaqi Ruan"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "DeRA-MOS: Optimizing Text-to-Music Evaluation via Decoupled Listwise Ranking and Modality Alignment",
+      "arxiv_id": "2606.10010",
+      "url": "https://arxiv.org/abs/2606.10010",
+      "pdf_url": "https://arxiv.org/pdf/2606.10010.pdf",
+      "year": 2026,
+      "authors": [
+        "Chien-Chun Wang",
+        "Hung-Shin Lee",
+        "Hsin-Min Wang"
+      ],
+      "category": "eess.AS",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Can LLMs understand LilyPond? A benchmark for symbolic music generation and understanding",
+      "arxiv_id": "2606.08722",
+      "url": "https://arxiv.org/abs/2606.08722",
+      "pdf_url": "https://arxiv.org/pdf/2606.08722.pdf",
+      "year": 2026,
+      "authors": [
+        "Matteo Spanio",
+        "Mohammad Torabi",
+        "Andrea Poltronieri"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Probing Token Spaces under Generator Shift in AI-Generated Music Detection",
+      "arxiv_id": "2606.08663",
+      "url": "https://arxiv.org/abs/2606.08663",
+      "pdf_url": "https://arxiv.org/pdf/2606.08663.pdf",
+      "year": 2026,
+      "authors": [
+        "Joonyong Park",
+        "Jungwoo Kim",
+        "Junyoung Koh"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Arabic Sentence Segmentation Across Genres and Punctuation Conditions",
+      "arxiv_id": "2606.08025",
+      "url": "https://arxiv.org/abs/2606.08025",
+      "pdf_url": "https://arxiv.org/pdf/2606.08025.pdf",
+      "year": 2026,
+      "authors": [
+        "Mohammed Elkholy",
+        "Khalid N. Elmadani",
+        "Nizar Habash"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Making the Most of Limited Data: Score-Aware Training for Text-to-Music Generation",
+      "arxiv_id": "2606.07387",
+      "url": "https://arxiv.org/abs/2606.07387",
+      "pdf_url": "https://arxiv.org/pdf/2606.07387.pdf",
+      "year": 2026,
+      "authors": [
+        "Yun-Chen Cheng",
+        "Tzu-Hung Huang",
+        "Chih-Pin Tan"
+      ],
+      "category": "cs.LG",
+      "venue": "arXiv"
+    },
+    {
+      "title": "How Far Can Chord-Symbol Time-Series Adaptation Carry Genre Identity? Capabilities and Boundaries in Multi-Genre Chord-Symbol Modeling",
+      "arxiv_id": "2606.07334",
+      "url": "https://arxiv.org/abs/2606.07334",
+      "pdf_url": "https://arxiv.org/pdf/2606.07334.pdf",
+      "year": 2026,
+      "authors": [
+        "Jinju Lee"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Entropy as a Structural Prior: How a Log-Barrier on DiT Belief Space Drives Musical Diversity and Development",
+      "arxiv_id": "2606.07207",
+      "url": "https://arxiv.org/abs/2606.07207",
+      "pdf_url": "https://arxiv.org/pdf/2606.07207.pdf",
+      "year": 2026,
+      "authors": [
+        "Zixi Li",
+        "Youzhen Li"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "FIGMA: Towards FIne-Grained Music retrievAl",
+      "arxiv_id": "2606.06615",
+      "url": "https://arxiv.org/abs/2606.06615",
+      "pdf_url": "https://arxiv.org/pdf/2606.06615.pdf",
+      "year": 2026,
+      "authors": [
+        "Nishit Anand",
+        "Ashish Seth",
+        "Sreyan Ghosh"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Exploring LLMs for South Asian Music Understanding and Generation",
+      "arxiv_id": "2606.05522",
+      "url": "https://arxiv.org/abs/2606.05522",
+      "pdf_url": "https://arxiv.org/pdf/2606.05522.pdf",
+      "year": 2026,
+      "authors": [
+        "Faria Binte Kader",
+        "Mohtasim Hadi Rafi",
+        "Shah Wasif Sajjad"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Building The Ph(ysical)AI Layer Of Machine Intelligence",
+      "arxiv_id": "2606.04106",
+      "url": "https://arxiv.org/abs/2606.04106",
+      "pdf_url": "https://arxiv.org/pdf/2606.04106.pdf",
+      "year": 2026,
+      "authors": [
+        "Ulbert Jose Botero",
+        "Liam Smith",
+        "Brooks Olney"
+      ],
+      "category": "cs.LG",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Channel-Oriented Design for EEG-to-Music Reconstruction",
+      "arxiv_id": "2606.04040",
+      "url": "https://arxiv.org/abs/2606.04040",
+      "pdf_url": "https://arxiv.org/pdf/2606.04040.pdf",
+      "year": 2026,
+      "authors": [
+        "Jiaxin Qing",
+        "Junwei Lu",
+        "Lexin Li"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "HAIM: Human-AI Music Datasets for AI Music Production Tracking Benchmark",
+      "arxiv_id": "2606.01686",
+      "url": "https://arxiv.org/abs/2606.01686",
+      "pdf_url": "https://arxiv.org/pdf/2606.01686.pdf",
+      "year": 2026,
+      "authors": [
+        "Seonghyeon Go",
+        "Yumin Kim"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "A Minimalist Brain-Computer Musical Interface for Real-Time Emotion-Driven Sonification: System Design and Preliminary Evaluation",
+      "arxiv_id": "2606.01473",
+      "url": "https://arxiv.org/abs/2606.01473",
+      "pdf_url": "https://arxiv.org/pdf/2606.01473.pdf",
+      "year": 2026,
+      "authors": [
+        "Pablo A. Monroy-D'Croz",
+        "Rafael Ramirez-Melendez",
+        "Julian Cespedes-Guevara"
+      ],
+      "category": "cs.AI",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Dr. DocBench: A Comprehensive Benchmark for Expert-Level and Difficult Document Parsing",
+      "arxiv_id": "2606.01393",
+      "url": "https://arxiv.org/abs/2606.01393",
+      "pdf_url": "https://arxiv.org/pdf/2606.01393.pdf",
+      "year": 2026,
+      "authors": [
+        "Minglai Yang",
+        "Xinyan Velocity Yu",
+        "Pengyuan Li"
+      ],
+      "category": "cs.CL",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Latent Space Disentanglement via Activation Steering for Interpretable Attribute Control in Symbolic Music Generation",
+      "arxiv_id": "2605.31295",
+      "url": "https://arxiv.org/abs/2605.31295",
+      "pdf_url": "https://arxiv.org/pdf/2605.31295.pdf",
+      "year": 2026,
+      "authors": [
+        "Ioannis Prokopiou",
+        "Pantelis Vikatos",
+        "Maximos Kaliakatsos-Papakostas"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    },
+    {
+      "title": "AnchorSteer: Self-Discovered Concept Injection for Structure-Preserving Music Editing",
+      "arxiv_id": "2605.31053",
+      "url": "https://arxiv.org/abs/2605.31053",
+      "pdf_url": "https://arxiv.org/pdf/2605.31053.pdf",
+      "year": 2026,
+      "authors": [
+        "Chih-Heng Chang",
+        "Keng-Seng Ho",
+        "Chih-Yu Tsai"
+      ],
+      "category": "cs.SD",
+      "venue": "arXiv"
+    }
+  ]
+}

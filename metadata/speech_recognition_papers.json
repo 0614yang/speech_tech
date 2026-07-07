@@ -1,0 +1,602 @@
+[
+  {
+    "arxiv_id": "2303.14307",
+    "title": "Auto-AVSR: Audio-Visual Speech Recognition with Automatic Labels",
+    "year": 2023,
+    "url": "https://arxiv.org/abs/2303.14307"
+  },
+  {
+    "arxiv_id": "2305.10788",
+    "title": "DQ-Whisper: Joint Distillation and Quantization for Efficient Multilingual Speech Recognition",
+    "year": 2023,
+    "url": "https://arxiv.org/abs/2305.10788"
+  },
+  {
+    "arxiv_id": "2305.13516",
+    "title": "Scaling Speech Technology to 1,000+ Languages",
+    "year": 2023,
+    "url": "https://arxiv.org/abs/2305.13516"
+  },
+  {
+    "arxiv_id": "2306.10073",
+    "title": "Thrilled by Your Progress! Large Language Models (GPT-4) No Longer Struggle to Pass Assessments in Higher Education Programming Courses",
+    "year": 2023,
+    "url": "https://arxiv.org/abs/2306.10073"
+  },
+  {
+    "arxiv_id": "2306.15912",
+    "title": "Protein-DNA binding sites prediction based on pre-trained protein language model and contrastive learning",
+    "year": 2023,
+    "url": "https://arxiv.org/abs/2306.15912"
+  },
+  {
+    "arxiv_id": "2307.08323",
+    "title": "TST: Time-Sparse Transducer for Automatic Speech Recognition",
+    "year": 2023,
+    "url": "https://arxiv.org/abs/2307.08323"
+  },
+  {
+    "arxiv_id": "2309.11756",
+    "title": "Sparsely Shared LoRA on Whisper for Child Speech Recognition",
+    "year": 2023,
+    "url": "https://arxiv.org/abs/2309.11756"
+  },
+  {
+    "arxiv_id": "2310.17953",
+    "title": "Developing a Multilingual Dataset and Evaluation Metrics for Code-Switching: A Focus on Hong Kong's Polylingual Dynamics",
+    "year": 2023,
+    "url": "https://arxiv.org/abs/2310.17953"
+  },
+  {
+    "arxiv_id": "2311.00430",
+    "title": "Distil-Whisper: Robust Knowledge Distillation via Large-Scale Pseudo Labelling",
+    "year": 2023,
+    "url": "https://arxiv.org/abs/2311.00430"
+  },
+  {
+    "arxiv_id": "2311.01070",
+    "title": "Multilingual DistilWhisper: Efficient Distillation of Multi-task Speech Models via Language-Specific Experts",
+    "year": 2023,
+    "url": "https://arxiv.org/abs/2311.01070"
+  },
+  {
+    "arxiv_id": "2311.03810",
+    "title": "Rethinking and Improving Multi-task Learning for End-to-end Speech Translation",
+    "year": 2023,
+    "url": "https://arxiv.org/abs/2311.03810"
+  },
+  {
+    "arxiv_id": "2311.04936",
+    "title": "Transducer, Whisper, and wav2vec2 for Child Speech Recognition",
+    "year": 2023,
+    "url": "https://arxiv.org/abs/2311.04936"
+  },
+  {
+    "arxiv_id": "2402.07658",
+    "title": "The sound of healthcare: Improving medical transcription asr accuracy with large language models",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2402.07658"
+  },
+  {
+    "arxiv_id": "2402.08846",
+    "title": "An Embarrassingly Simple Approach for LLM with Strong ASR Capacity",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2402.08846"
+  },
+  {
+    "arxiv_id": "2405.15216",
+    "title": "Revisiting ASR Error Correction with Specialized Models",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2405.15216"
+  },
+  {
+    "arxiv_id": "2406.06619",
+    "title": "LoRA-Whisper: Parameter-Efficient and Extensible Multilingual ASR",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2406.06619"
+  },
+  {
+    "arxiv_id": "2406.12387",
+    "title": "Performant asr models for medical entities in accented speech",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2406.12387"
+  },
+  {
+    "arxiv_id": "2406.19674",
+    "title": "Less is More: Accurate Speech Recognition & Translation without Web-Scale Data",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2406.19674"
+  },
+  {
+    "arxiv_id": "2407.09732",
+    "title": "Speech Slytherin: Examining the Performance and Efficiency of Mamba for Speech Separation, Recognition, and Synthesis",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2407.09732"
+  },
+  {
+    "arxiv_id": "2407.10759",
+    "title": "Qwen2-Audio Technical Report",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2407.10759"
+  },
+  {
+    "arxiv_id": "2409.05674",
+    "title": "Evaluation of real-time transcriptions using end-to-end asr models",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2409.05674"
+  },
+  {
+    "arxiv_id": "2409.06656",
+    "title": "Sortformer: A Novel Approach for Permutation-Resolved Speaker Supervision in Speech-to-Text Systems",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2409.06656"
+  },
+  {
+    "arxiv_id": "2410.03751",
+    "title": "Recent Advances in Speech Language Models: A Survey",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2410.03751"
+  },
+  {
+    "arxiv_id": "2410.05101",
+    "title": "CR-CTC: Consistency regularization on CTC for improved speech recognition",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2410.05101"
+  },
+  {
+    "arxiv_id": "2411.17846",
+    "title": "Disentangled-Transformer: An Explainable End-to-End Automatic Speech Recognition Model with Speech Content-Context Separation",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2411.17846"
+  },
+  {
+    "arxiv_id": "2501.03257",
+    "title": "Breaking Through the Spike: Spike Window Decoding for Accelerated and Precise Automatic Speech Recognition",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2501.03257"
+  },
+  {
+    "arxiv_id": "2501.11378",
+    "title": "Investigation of whisper asr hallucinations induced by non-speech audio",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2501.11378"
+  },
+  {
+    "arxiv_id": "2501.17304",
+    "title": "Summary of the NOTSOFAR-1 Challenge: Highlights and Learnings",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2501.17304"
+  },
+  {
+    "arxiv_id": "2502.01649",
+    "title": "From Speech to Text Corpora: Evaluating ASR-Based Data Acquisition for Low-Resource Fongbe and Hausa",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2502.01649"
+  },
+  {
+    "arxiv_id": "2502.05232",
+    "title": "Aligner-Encoders: Self-Attention Transformers Can Be Self-Transducers",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2502.05232"
+  },
+  {
+    "arxiv_id": "2503.05931",
+    "title": "Training and Inference Efficiency of Encoder-Decoder Speech Models",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2503.05931"
+  },
+  {
+    "arxiv_id": "2503.14353",
+    "title": "Unified Analysis of Decentralized Gradient Descent: a Contraction Mapping Framework",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2503.14353"
+  },
+  {
+    "arxiv_id": "2503.17886",
+    "title": "Elevating Robust Multi-Talker ASR by Decoupling Speaker Separation and Speech Recognition",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2503.17886"
+  },
+  {
+    "arxiv_id": "2503.18485",
+    "title": "Whispering in Amharic: Fine-tuning Whisper for Low-resource Language",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2503.18485"
+  },
+  {
+    "arxiv_id": "2503.23542",
+    "title": "Whisper-LM: Improving ASR Models with Language Models for Low-Resource Languages",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2503.23542"
+  },
+  {
+    "arxiv_id": "2504.03206",
+    "title": "Enhancing Personalized Multi-Turn Dialogue with Curiosity Reward",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2504.03206"
+  },
+  {
+    "arxiv_id": "2505.10975",
+    "title": "Survey of End-to-End Multi-Speaker Automatic Speech Recognition for Monaural Audio",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2505.10975"
+  },
+  {
+    "arxiv_id": "2505.13181",
+    "title": "Efficient Speech Language Modeling via Energy Distance in Continuous Latent Space",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2505.13181"
+  },
+  {
+    "arxiv_id": "2505.14723",
+    "title": "QUADS: QUAntized Distillation Framework for Efficient Speech Language Understanding",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2505.14723"
+  },
+  {
+    "arxiv_id": "2505.21527",
+    "title": "VietASR: Achieving Industry-level Vietnamese ASR with 50-hour labeled data and Large-Scale Speech Pretraining",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2505.21527"
+  },
+  {
+    "arxiv_id": "2506.02157",
+    "title": "HENT-SRT: Hierarchical Efficient Neural Transducer with Self-Distillation for Joint Speech Recognition and Translation",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2506.02157"
+  },
+  {
+    "arxiv_id": "2506.02248",
+    "title": "Analysis of in-vivo skin anisotropy using elastic wave measurements and Bayesian modelling",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2506.02248"
+  },
+  {
+    "arxiv_id": "2506.02339",
+    "title": "Enhancing Lyrics Transcription on Music Mixtures with Consistency Loss",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2506.02339"
+  },
+  {
+    "arxiv_id": "2506.15912",
+    "title": "Early Attentive Sparsification Accelerates Neural Speech Transcription",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2506.15912"
+  },
+  {
+    "arxiv_id": "2507.06670",
+    "title": "STARS: A Unified Framework for Singing Transcription, Alignment, and Refined Style Annotation",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2507.06670"
+  },
+  {
+    "arxiv_id": "2507.07741",
+    "title": "Code-Switching in End-to-End Automatic Speech Recognition: A Systematic Literature Review",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2507.07741"
+  },
+  {
+    "arxiv_id": "2507.14815",
+    "title": "FastLongSpeech: Enhancing Large Speech-Language Models for Efficient Long-Speech Processing",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2507.14815"
+  },
+  {
+    "arxiv_id": "2508.03542",
+    "title": "New Models and Datasets for Converting Spoken Equations and Sentences",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2508.03542"
+  },
+  {
+    "arxiv_id": "2508.07014",
+    "title": "TurboBias: Universal ASR Context-Biasing powered by GPU-accelerated Phrase-Boosting Tree",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2508.07014"
+  },
+  {
+    "arxiv_id": "2508.08027",
+    "title": "Bridging ASR and LLMs for Dysarthric Speech Recognition",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2508.08027"
+  },
+  {
+    "arxiv_id": "2508.15882",
+    "title": "Beyond Transcription: Mechanistic Interpretability in ASR",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2508.15882"
+  },
+  {
+    "arxiv_id": "2508.17863",
+    "title": "Speech Discrete Tokens or Continuous Features? A Comparative Analysis for Spoken Language Understanding in SpeechLLMs",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2508.17863"
+  },
+  {
+    "arxiv_id": "2508.20474",
+    "title": "Unifying Diarization, Separation, and ASR with Multi-Speaker Encoder",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2508.20474"
+  },
+  {
+    "arxiv_id": "2509.00988",
+    "title": "A Unified Denoising and Adaptation Framework for Self-Supervised Bengali Dialectal ASR",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2509.00988"
+  },
+  {
+    "arxiv_id": "2509.02523",
+    "title": "Flavors of Moonshine: Tiny Specialized ASR Models for Edge Devices",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2509.02523"
+  },
+  {
+    "arxiv_id": "2509.04392",
+    "title": "Denoising GER: A Noise-Robust Generative Error Correction with LLM for Speech Recognition",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2509.04392"
+  },
+  {
+    "arxiv_id": "2509.24310",
+    "title": "Code-switching Speech Recognition Under the Lens: Model- and Data-Centric Perspectives",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2509.24310"
+  },
+  {
+    "arxiv_id": "2509.24613",
+    "title": "HiKE: Hierarchical Evaluation Framework for Korean-English Code-Switching Speech Recognition",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2509.24613"
+  },
+  {
+    "arxiv_id": "2509.25878",
+    "title": "ASR Under Noise: Exploring Robustness for Sundanese and Javanese",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2509.25878"
+  },
+  {
+    "arxiv_id": "2510.01145",
+    "title": "Automatic Speech Recognition (ASR) for African Low-Resource Languages: A Systematic Literature Review",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2510.01145"
+  },
+  {
+    "arxiv_id": "2510.03630",
+    "title": "Scaling Multi-Talker ASR with Speaker-Agnostic Activity Streams",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2510.03630"
+  },
+  {
+    "arxiv_id": "2510.03723",
+    "title": "Adapting Diarization-Conditioned Whisper for End-to-End Multi-Talker Speech Recognition",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2510.03723"
+  },
+  {
+    "arxiv_id": "2510.06961",
+    "title": "Open ASR Leaderboard: Towards Reproducible and Transparent Multilingual and Long-Form Speech Recognition Evaluation",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2510.06961"
+  },
+  {
+    "arxiv_id": "2510.08047",
+    "title": "Pseudo2Real: Task Arithmetic for Pseudo-Label Correction in Automatic Speech Recognition",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2510.08047"
+  },
+  {
+    "arxiv_id": "2510.08618",
+    "title": "VAPO: End-to-end Slide-Enhanced Speech Recognition with Omni-modal Large Language Models",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2510.08618"
+  },
+  {
+    "arxiv_id": "2510.12827",
+    "title": "Automatic Speech Recognition in the Modern Era: Architectures, Training, and Evaluation",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2510.12827"
+  },
+  {
+    "arxiv_id": "2510.13281",
+    "title": "Two Heads Are Better Than One: Audio-Visual Speech Error Correction with Dual Hypotheses",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2510.13281"
+  },
+  {
+    "arxiv_id": "2510.24992",
+    "title": "POWSM: A Phonetic Open Whisper-Style Speech Foundation Model",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2510.24992"
+  },
+  {
+    "arxiv_id": "2511.09690",
+    "title": "Omnilingual ASR: Open-Source Multilingual Speech Recognition for 1600+ Languages",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2511.09690"
+  },
+  {
+    "arxiv_id": "2511.14219",
+    "title": "Listen Like a Teacher: Mitigating Whisper Hallucinations using Adaptive Layer Attention and Knowledge Distillation",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2511.14219"
+  },
+  {
+    "arxiv_id": "2511.16046",
+    "title": "Train Short, Infer Long: Speech-LLM Enables Zero-Shot Streamable Joint ASR and Diarization on Long Audio",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2511.16046"
+  },
+  {
+    "arxiv_id": "2512.16401",
+    "title": "Navigating the Reality Gap: On-Device Continual Adaptation of ASR for Clinical Telephony",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2512.16401"
+  },
+  {
+    "arxiv_id": "2601.04373",
+    "title": "Dialect Matters: Cross-Lingual ASR Transfer for Low-Resource Indic Language Varieties",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2601.04373"
+  },
+  {
+    "arxiv_id": "2601.06896",
+    "title": "TagSpeech: End-to-End Multi-Speaker ASR and Diarization with Fine-Grained Temporal Grounding",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2601.06896"
+  },
+  {
+    "arxiv_id": "2601.13044",
+    "title": "Typhoon ASR Real-time: FastConformer-Transducer for Thai Automatic Speech Recognition",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2601.13044"
+  },
+  {
+    "arxiv_id": "2601.21337",
+    "title": "Qwen3-ASR Technical Report",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2601.21337"
+  },
+  {
+    "arxiv_id": "2602.06602",
+    "title": "Scaling Speech Tokenizers with Diffusion Autoencoders",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2602.06602"
+  },
+  {
+    "arxiv_id": "2602.11546",
+    "title": "TC-BiMamba: Trans-Chunk bidirectionally within BiMamba for unified streaming and non-streaming ASR",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2602.11546"
+  },
+  {
+    "arxiv_id": "2602.12546",
+    "title": "Decoder-only Conformer with Modality-aware Sparse Mixtures of Experts for ASR",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2602.12546"
+  },
+  {
+    "arxiv_id": "2602.18952",
+    "title": "MDM-ASR: Bridging Accuracy and Efficiency in ASR with Diffusion-Based Non-Autoregressive Decoding",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2602.18952"
+  },
+  {
+    "arxiv_id": "2602.22522",
+    "title": "Efficient Dialect-Aware Modeling and Conditioning for Low-Resource Taiwanese Hakka Speech Processing",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2602.22522"
+  },
+  {
+    "arxiv_id": "2603.22709",
+    "title": "Who Spoke What When? Evaluating Spoken Language Models for Conversational ASR with Semantic and Overlap-Aware Metrics",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2603.22709"
+  },
+  {
+    "arxiv_id": "2603.27981",
+    "title": "On the Role of Encoder Depth: Pruning Whisper and LoRA Fine-Tuning in SLAM-ASR",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2603.27981"
+  },
+  {
+    "arxiv_id": "2604.08003",
+    "title": "Rethinking Entropy Allocation in LLM-based ASR: Understanding the Dynamics between Speech Encoders and LLMs",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2604.08003"
+  },
+  {
+    "arxiv_id": "2604.18105",
+    "title": "NIM4-ASR: Towards Efficient, Robust, and Customizable Real-Time LLM-Based ASR",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2604.18105"
+  },
+  {
+    "arxiv_id": "2605.27874",
+    "title": "Syllabic-Structure Decoder for Automatic Speech Recognition in Vietnamese",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2605.27874"
+  },
+  {
+    "arxiv_id": "2605.28833",
+    "title": "Transcribing Children's Speech: ASR Performance and Speech-to-Text Readability",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2605.28833"
+  },
+  {
+    "arxiv_id": "2606.05846",
+    "title": "Towards Truly Multilingual ASR: Generalizing Code-Switching ASR to Unseen Language Pairs",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2606.05846"
+  },
+  {
+    "arxiv_id": "2606.10368",
+    "title": "Speech Meets ELF: Audio Conditional Continuous-Target Diffusion for Speech Recognition and Translation",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2606.10368"
+  },
+  {
+    "arxiv_id": "2606.10853",
+    "title": "Speech Encoder Fusion for LLM-based Automatic Speech Recognition",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2606.10853"
+  },
+  {
+    "arxiv_id": "2606.15984",
+    "title": "ROMPAR: Morphological Completion and Demographic Unlearning for Romanian-Accented Speech Recognition",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2606.15984"
+  },
+  {
+    "arxiv_id": "2606.21990",
+    "title": "Adding Robust Code-Switching Capabilities to High Performance Multilingual ASR",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2606.21990"
+  },
+  {
+    "arxiv_id": "2606.23048",
+    "title": "HALAS: A Human-Annotated Dataset of Hallucinations of Modern ASR Systems",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2606.23048"
+  },
+  {
+    "arxiv_id": "2606.23948",
+    "title": "Layer-wise Probing of wav2vec 2.0 and Whisper for Consonant Cluster Reduction in African American English",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2606.23948"
+  },
+  {
+    "arxiv_id": "2606.24080",
+    "title": "Audio--Image Alignment as a Continued-Pretraining Stage Improves Low-Resource ASR",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2606.24080"
+  },
+  {
+    "arxiv_id": "2606.24088",
+    "title": "Autoencoder based optimized SSL representations: Complexity Minimization and improved Dysarthric ASR",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2606.24088"
+  },
+  {
+    "arxiv_id": "2606.24147",
+    "title": "Progressive Alignment Objectives for Aligner-Encoder based ASR",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2606.24147"
+  },
+  {
+    "arxiv_id": "2606.24169",
+    "title": "Data Scale, Not Latency, Shapes Cross-Lingual Encoder Transfer in Streaming ASR",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2606.24169"
+  },
+  {
+    "arxiv_id": "2503.20212",
+    "title": "Dolphin: A Large-Scale Automatic Speech Recognition Model for Multilingual Speech",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2503.20212"
+  },
+  {
+    "arxiv_id": "2604.10736",
+    "title": "An Open Benchmark for Irish Speech Recognition",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2604.10736"
+  }
+]

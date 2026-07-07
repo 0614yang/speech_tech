@@ -1,0 +1,176 @@
+{
+  "search_date": "2025-07-07",
+  "domain": "speech_recognition",
+  "existing_count": 21,
+  "new_count": 42,
+  "new_papers": [
+    {
+      "arxiv_id": "2604.08003",
+      "title": "Rethinking Entropy Allocation in LLM-based ASR"
+    },
+    {
+      "arxiv_id": "2602.11546",
+      "title": "TC-BiMamba: Trans-Chunk for streaming ASR"
+    },
+    {
+      "arxiv_id": "2508.04721",
+      "title": "Low-Latency Voice Agents with Streaming ASR"
+    },
+    {
+      "arxiv_id": "2505.13181",
+      "title": "Efficient Speech Language Modeling via Energy Distance"
+    },
+    {
+      "arxiv_id": "2509.16375",
+      "title": "Whisper-UT: Unified Translation for Speech and Text"
+    },
+    {
+      "arxiv_id": "2508.02013",
+      "title": "SpeechRole: Speech Role-Playing Agents"
+    },
+    {
+      "arxiv_id": "2502.12050",
+      "title": "Findings of First Mentorship in Speech Translation"
+    },
+    {
+      "arxiv_id": "2507.19616",
+      "title": "HITSZ End-To-End Speech Translation IWSLT 2025"
+    },
+    {
+      "arxiv_id": "2606.10368",
+      "title": "Audio Conditional Diffusion for ASR and Translation"
+    },
+    {
+      "arxiv_id": "2405.15216",
+      "title": "Revisiting ASR Error Correction with Specialized Models"
+    },
+    {
+      "arxiv_id": "2602.18952",
+      "title": "MDM-ASR: Diffusion-Based Non-Autoregressive ASR"
+    },
+    {
+      "arxiv_id": "2606.10853",
+      "title": "Speech Encoder Fusion for LLM-based ASR"
+    },
+    {
+      "arxiv_id": "2602.12546",
+      "title": "Decoder-only Conformer with Modality-aware Sparse MoE"
+    },
+    {
+      "arxiv_id": "2510.06961",
+      "title": "Open ASR Leaderboard: Reproducible Multilingual ASR"
+    },
+    {
+      "arxiv_id": "2503.17886",
+      "title": "Elevating Robust Multi-Talker ASR"
+    },
+    {
+      "arxiv_id": "2508.07014",
+      "title": "Universal ASR Context-Biasing with GPU PB Tree"
+    },
+    {
+      "arxiv_id": "2510.12827",
+      "title": "Automatic Speech Recognition in the Modern Era (Survey)"
+    },
+    {
+      "arxiv_id": "2410.05101",
+      "title": "CR-CTC: Consistency Regularization for ASR"
+    },
+    {
+      "arxiv_id": "2307.08323",
+      "title": "TST: Time-Sparse Transducer for ASR"
+    },
+    {
+      "arxiv_id": "2311.01070",
+      "title": "Multilingual DistilWhisper via Language Experts"
+    },
+    {
+      "arxiv_id": "2503.23542",
+      "title": "WHISPER-LM: Improving ASR with Language Models"
+    },
+    {
+      "arxiv_id": "2503.05931",
+      "title": "Training and Inference Efficiency of Encoder-Decoder Speech"
+    },
+    {
+      "arxiv_id": "2603.27981",
+      "title": "Pruning Whisper and LoRA Fine-Tuning in SLAM-ASR"
+    },
+    {
+      "arxiv_id": "2406.19674",
+      "title": "Less is More: Accurate ASR without Web-scale Data"
+    },
+    {
+      "arxiv_id": "2305.10788",
+      "title": "DQ-Whisper: Joint Distillation and Quantization for ASR"
+    },
+    {
+      "arxiv_id": "2409.08153",
+      "title": "Dark Experience for Incremental Keyword Spotting"
+    },
+    {
+      "arxiv_id": "2402.08846",
+      "title": "Embarrassingly Simple Approach for LLM with Strong ASR"
+    },
+    {
+      "arxiv_id": "2509.04392",
+      "title": "Denoising GER with LLM for Speech Recognition"
+    },
+    {
+      "arxiv_id": "2404.11619",
+      "title": "Advancing Speech Translation: Mandarin-English Corpus"
+    },
+    {
+      "arxiv_id": "2502.03945",
+      "title": "AfriSpeech-Dialog: Benchmark for Healthcare ASR"
+    },
+    {
+      "arxiv_id": "2505.14723",
+      "title": "Quads: Quantized Distillation for Speech Language Understanding"
+    },
+    {
+      "arxiv_id": "2407.09732",
+      "title": "Speech Slytherin: Mamba for Speech Recognition"
+    },
+    {
+      "arxiv_id": "2311.03810",
+      "title": "Rethinking Multi-Task Learning for Speech Translation"
+    },
+    {
+      "arxiv_id": "2412.15726",
+      "title": "Fine-tuning Whisper for Low-Resource ASR"
+    },
+    {
+      "arxiv_id": "2309.11756",
+      "title": "Sparsely Shared LoRA on Whisper for Child ASR"
+    },
+    {
+      "arxiv_id": "2310.17953",
+      "title": "MADGF: Multi-Agent Data Generation Framework"
+    },
+    {
+      "arxiv_id": "2210.13352",
+      "title": "ESB: Benchmark for Multi-Domain End-to-End ASR"
+    },
+    {
+      "arxiv_id": "2602.22522",
+      "title": "Taiwanese Hakka Speech Processing with ASR"
+    },
+    {
+      "arxiv_id": "2509.19271",
+      "title": "WolBanking77: ASR for Wolof Banking"
+    },
+    {
+      "arxiv_id": "2506.02157",
+      "title": "HENT-SRT: Hierarchical Neural Transducer for ASR+ST"
+    },
+    {
+      "arxiv_id": "2406.06619",
+      "title": "LoRaWhisper: Parameter-Efficient Multilingual ASR"
+    },
+    {
+      "arxiv_id": "2305.13516",
+      "title": "Scaling Speech Technology to 1000+ Languages"
+    }
+  ]
+}

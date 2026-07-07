@@ -1,0 +1,532 @@
+[
+  {
+    "arxiv_id": "2305.07447",
+    "title": "Universal source separation with weakly labelled data",
+    "year": 2023
+  },
+  {
+    "arxiv_id": "2307.15913",
+    "title": "MoisesDB: A Dataset for Source Separation Beyond 4-Stems",
+    "year": 2023
+  },
+  {
+    "arxiv_id": "2310.01809",
+    "title": "Mel-Band RoFormer for Music Source Separation",
+    "year": 2023
+  },
+  {
+    "arxiv_id": "2401.00758",
+    "title": "Music Source Separation with Band-Split RoPE Transformer",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2406.18747",
+    "title": "A Stem-Agnostic Single-Decoder System for Music Source Separation Beyond Four Stems",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2412.06965",
+    "title": "Improving Music Source Separation with Diffusion and Flow Matching",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2505.21827",
+    "title": "Music Source Restoration: A New Challenge",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2505.23625",
+    "title": "ZeroSep: separate anything in audio with zero training",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2510.10509",
+    "title": "MARS-Sep: Multimodal-Aligned Reinforced Sound Separation",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2601.22599",
+    "title": "A Semantically Consistent Dataset for Query-Based Universal Sound Separation",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2604.01120",
+    "title": "Diff-VS: Efficient Audio-Aware Diffusion U-Net for Vocals Separation",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2305.07489",
+    "title": "Benchmarks and leaderboards for sound demixing tasks",
+    "year": 2023
+  },
+  {
+    "arxiv_id": "2306.09382",
+    "title": "Sound Demixing Challenge 2023 Music Demixing Track Technical Report: TFC-TDF-UNet v3",
+    "year": 2023
+  },
+  {
+    "arxiv_id": "2308.06979",
+    "title": "The Sound Demixing Challenge 2023 Music Demixing Track",
+    "year": 2023
+  },
+  {
+    "arxiv_id": "2308.06981",
+    "title": "The Sound Demixing Challenge 2023 Cinematic Demixing Track",
+    "year": 2023
+  },
+  {
+    "arxiv_id": "2310.03480",
+    "title": "The ICASSP SP Cadenza Challenge: Music Demixing/Remixing for Hearing Aids",
+    "year": 2023
+  },
+  {
+    "arxiv_id": "2209.15174",
+    "title": "Music Source Separation with Band-Split RNN",
+    "year": 2022
+  },
+  {
+    "arxiv_id": "1909.01174",
+    "title": "Demucs: Deep Extractor for Music Sources",
+    "year": 2019
+  },
+  {
+    "arxiv_id": "1908.06593",
+    "title": "Audio Query-Based Music Source Separation",
+    "year": 2019
+  },
+  {
+    "arxiv_id": "2509.26580",
+    "title": "Source Separation for A Cappella Music",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2510.25745",
+    "title": "Efficient Vocal Source Separation Through Windowed Sink Attention",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2510.10995",
+    "title": "MSRBench: A Benchmarking Dataset for Music Source Restoration",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2601.04343",
+    "title": "Summary of the Inaugural Music Source Restoration Challenge",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2602.09042",
+    "title": "The SJTU X-LANCE Lab System for MSR Challenge 2025",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2602.19825",
+    "title": "DTT-BSR: GAN-Based DTTNet with RoPE Transformer Enhancement for Music Source Restoration",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2603.09187",
+    "title": "Music Source Separation Based on a Lightweight Deep Learning Framework (DTTNet)",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2401.08678",
+    "title": "Sub-band and Full-band Interactive U-Net with DPRNN for Demixing Cross-talk Stereo Music",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2508.03448",
+    "title": "SonicMaster: Towards Controllable All-in-One Music Restoration and Mastering",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2403.18636",
+    "title": "A Diffusion-Based Generative Equalizer for Music Restoration",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2111.03600",
+    "title": "Hybrid Spectrogram and Waveform Source Separation",
+    "year": 2021
+  },
+  {
+    "arxiv_id": "2302.02257",
+    "title": "Multi-Source Diffusion Models for Simultaneous Music Generation and Separation",
+    "year": 2023
+  },
+  {
+    "arxiv_id": "2505.07631",
+    "title": "Is MixIT Really Unsuitable for Correlated Sources? Exploring MixIT for Unsupervised Pre-training in Music Source Separation",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2406.05983",
+    "title": "Separate and Reconstruct: Asymmetric Encoder-Decoder for Speech Separation",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2305.16932",
+    "title": "A Neural State-Space Model Approach to Efficient Speech Separation",
+    "year": 2023
+  },
+  {
+    "arxiv_id": "2209.03952",
+    "title": "TF-GridNet: Integrating Full- and Sub-Band Modeling for Speech Separation",
+    "year": 2022
+  },
+  {
+    "arxiv_id": "2007.13975",
+    "title": "Dual-Path Transformer Network: Direct Context-Aware Modeling for End-to-End Monaural Speech Separation",
+    "year": 2020
+  },
+  {
+    "arxiv_id": "1907.01160",
+    "title": "WHAM!: Extending Speech Separation to Noisy Environments",
+    "year": 2019
+  },
+  {
+    "arxiv_id": "2005.11262",
+    "title": "LibriMix: An Open-Source Dataset for Generalizable Speech Separation",
+    "year": 2020
+  },
+  {
+    "arxiv_id": "2508.10830",
+    "title": "Advances in Speech Separation: Techniques, Challenges, and Future Trends",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2601.16603",
+    "title": "Omni-directional Attention Mechanism Based on Mamba for Speech Separation",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2505.05657",
+    "title": "ArrayDPS: Unsupervised Blind Speech Separation with a Diffusion Prior",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2505.05114",
+    "title": "Listen to Extract: Onset-Prompted Target Speaker Extraction",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2502.16611",
+    "title": "Target Speaker Extraction through Comparing Noisy Positive and Negative Audio Enrollments",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2409.02615",
+    "title": "USEF-TSE: Universal Speaker Embedding Free Target Speaker Extraction",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2507.01857",
+    "title": "SpeakerBeam-SS: Real-time Target Speaker Extraction with Lightweight Conv-TasNet",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2505.19314",
+    "title": "SoloSpeech: Enhancing Intelligibility and Quality in Target Speech Extraction",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2603.12837",
+    "title": "Mask2Flow-TSE: Two-Stage Target Speaker Extraction with Masking and Flow Matching",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2504.07402",
+    "title": "Lauratse: Target Speaker Extraction Using Auto-Regressive Decoder-Only Language Models",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2512.04945",
+    "title": "TripleC Learning and Lightweight Speech Enhancement for Multi-Condition Target Speech Extraction",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2505.21805",
+    "title": "An Investigation on Speaker Augmentation for End-to-End Speaker Extraction",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2507.20926",
+    "title": "End-to-End DOA-Guided Speech Extraction in Noisy Multi-Talker Scenarios",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2307.16516",
+    "title": "SpatialNet: Extensively Learning Spatial Information for Multichannel Joint Speech Separation",
+    "year": 2023
+  },
+  {
+    "arxiv_id": "2408.08143",
+    "title": "IIANet: An Intra-and Inter-Modality Attention Network for Audio-Visual Speech Separation",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2504.18501",
+    "title": "Audio-Visual Target Speaker Extraction with Reverse Selective Auditory Attention",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2506.06689",
+    "title": "A Fast and Lightweight Model for Causal Audio-Visual Speech Separation",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2509.23610",
+    "title": "Dolphin: Efficient Audio-Visual Speech Separation with Discrete Lip Semantics",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2602.01394",
+    "title": "SSNAPS: Audio-Visual Separation of Speech and Background Noise with Diffusion",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2509.14379",
+    "title": "Diffusion-based Unsupervised Audio-Visual Speech Separation",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2505.12079",
+    "title": "SepPrune: Structured Pruning for Efficient Deep Speech Separation",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2508.19528",
+    "title": "FLASepformer: Efficient Speech Separation with Gated Focused Linear Attention Transformer",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2601.19533",
+    "title": "SLM-SS: Speech Language Model for Generative Speech Separation",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2602.08671",
+    "title": "Input-Adaptive Spectral Feature Compression by Sequence Modeling for Source Separation",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2504.19605",
+    "title": "A Comparative Study on Positional Encoding for Time-frequency Domain Dual-path Transformer-based Source Separation",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2407.01857",
+    "title": "SpeakerBeam-SS: Real-time Target Speaker Extraction",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2503.23762",
+    "title": "UniSep: Universal Target Audio Separation with Language Models at Scale",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2203.15147",
+    "title": "Separate What You Describe: Language-Queried Audio Source Separation",
+    "year": 2022
+  },
+  {
+    "arxiv_id": "2308.05037",
+    "title": "Separate Anything You Describe",
+    "year": 2023
+  },
+  {
+    "arxiv_id": "2408.05037",
+    "title": "Separate Anything You Describe (IEEE TASLP version)",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2407.04936",
+    "title": "A Reference-Free Metric for Language-Queried Audio Source Separation",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2212.07891",
+    "title": "Zero-Shot Audio Source Separation through Query-Based Learning",
+    "year": 2022
+  },
+  {
+    "arxiv_id": "2506.02858",
+    "title": "DGMO: Training-Free Audio Source Separation Through Diffusion-Guided Mask Optimization",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2510.09065",
+    "title": "MMAudioSep: Taming Video-to-Audio Generative Model for Sound Separation",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2512.18099",
+    "title": "SAM Audio: Segment Anything in Audio",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2509.17247",
+    "title": "DeepASA: An Object-Oriented One-for-All Network for Auditory Scene Analysis",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2504.17782",
+    "title": "Unleashing the Power of Natural Audio Featuring Multiple Sound Sources",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2509.13741",
+    "title": "Self-Guided Target Sound Extraction and Classification",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2509.15899",
+    "title": "Sound Separation and Classification with Object and Semantic Guidance",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2409.12528",
+    "title": "SoundBeam meets M2D: Target Sound Extraction with Audio Foundation Model",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2604.04973",
+    "title": "StrADiff: Structured Source-Wise Adaptive Diffusion for Blind Source Separation",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2501.05959",
+    "title": "Estimation and Restoration of Unknown Nonlinear Distortion Using Diffusion",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2504.04751",
+    "title": "Unsupervised Estimation of Nonlinear Audio Effects: Comparing Diffusion-Based and Adversarial Approaches",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2408.07472",
+    "title": "Unsupervised Blind Joint Dereverberation and Room Acoustics Estimation with Diffusion Models",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2508.02071",
+    "title": "Unsupervised Multi-channel Speech Dereverberation via Diffusion",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2311.07345",
+    "title": "Zero-Shot Duet Singing Voices Separation with Diffusion Models",
+    "year": 2023
+  },
+  {
+    "arxiv_id": "2505.15417",
+    "title": "AnyEnhance: A Unified Generative Model with Prompt-Guidance and Self-Critic for Voice Enhancement",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2505.19476",
+    "title": "FlowSE: Efficient and High-Quality Speech Enhancement via Flow Matching",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2509.24708",
+    "title": "SenSE: Semantic-Aware High-Fidelity Universal Speech Enhancement",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2503.00493",
+    "title": "LLaSE-g1: Incentivizing Generalization Capability for LLaMA-Based Speech Enhancement",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2506.19398",
+    "title": "ClearerVoice-Studio: Bridging Advanced Speech Processing Research and Practical Deployment",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2407.16516",
+    "title": "SpatialNet: Extensively Learning Spatial Information for Multichannel Joint Speech Separation",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2308.10415",
+    "title": "TokenSplit: Using Discrete Speech Representations for Direct Speech Separation and Recognition",
+    "year": 2023
+  },
+  {
+    "arxiv_id": "2104.08506",
+    "title": "Visually Guided Sound Source Separation and Localization Using Self-Supervised Motion Representations",
+    "year": 2021
+  },
+  {
+    "arxiv_id": "2503.12837",
+    "title": "Mask2Flow-TSE: Two-Stage Target Speaker Extraction with Masking and Flow Matching",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2504.16936",
+    "title": "Multifaceted Evaluation of Audio-Visual Capability for MLLMs",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2509.16715",
+    "title": "QASTAnet: A DNN-based Quality Metric for Spatial Audio",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2505.11286",
+    "title": "Adaptive Diagonal Loading Using Krylov Subspaces for Robust Beamforming",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2505.15969",
+    "title": "All-In-One Metrical And Functional Structure Analysis With Neighborhood Attentions on Demixed Audio",
+    "year": 2023
+  },
+  {
+    "arxiv_id": "2601.22504",
+    "title": "CLASS-AWARE PERMUTATION-INVARIANT SIGNAL-TO-DISTORTION RATIO FOR SEMANTIC SEGMENTATION OF SOUND SCENE",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2601.19702",
+    "title": "Musical Source Separation Bake-off: Quality Metrics with Human Perception",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2503.22088",
+    "title": "Baseline Systems and Evaluation Metrics for Spatial Semantic Segmentation of Sound Scenes",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2506.10676",
+    "title": "Description and Discussion on DCASE2025 Challenge Task 4",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2407.09732",
+    "title": "Speech Slytherin: Examining the Performance and Efficiency of Mamba for Speech Separation",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2504.08801",
+    "title": "Learnable Multi-Scale Wavelet Transformer: A Novel Alternative to Self-Attention",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2502.20583",
+    "title": "LiteASR: Efficient Automatic Speech Recognition with Low-Rank Approximation",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2501.14350",
+    "title": "FireRedASR: Open-source Industrial-grade Mandarin Speech Recognition",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2501.02832",
+    "title": "Samba-ASR: State-of-the-art Speech Recognition Leveraging Structured State-Space Models",
+    "year": 2025
+  }
+]

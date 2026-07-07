@@ -1,0 +1,990 @@
+[
+  {
+    "title": "ECAPA-TDNN: Emphasized channel attention, propagation and aggregation in TDNN",
+    "url": "https://arxiv.org/abs/2005.07143",
+    "year": 2020,
+    "venue": "Interspeech"
+  },
+  {
+    "title": "A Review of Speaker Diarization: Recent Advances with Deep Learning",
+    "url": "https://arxiv.org/abs/2202.05407",
+    "year": 2022,
+    "venue": "CSL"
+  },
+  {
+    "arxiv_id": "2205.14294",
+    "title": "Deep Representation Decomposition for Rate-Invariant Speaker Verification",
+    "year": 4205,
+    "category": "eess.AS",
+    "url": "https://arxiv.org/abs/2205.14294"
+  },
+  {
+    "arxiv_id": "2308.02160",
+    "title": "Speaker Diarization of Scripted Audiovisual Content",
+    "year": 4308,
+    "category": "cs.CL, cs.LG",
+    "url": "https://arxiv.org/abs/2308.02160"
+  },
+  {
+    "title": "TalTech-IRIT-LIS Speaker and Language Diarization Systems for DISPLACE 2024",
+    "url": "https://arxiv.org/abs/2407.12743",
+    "year": 2024,
+    "venue": "arXiv"
+  },
+  {
+    "title": "Sortformer: A Novel Approach for Permutation-Resolved Speaker Supervision in Speech-to-Text Systems",
+    "url": "https://arxiv.org/abs/2409.14476",
+    "year": 2024,
+    "venue": "arXiv"
+  },
+  {
+    "title": "Bilingual Text-dependent Speaker Verification with Pre-trained Models",
+    "url": "https://arxiv.org/abs/2411.10828",
+    "year": 2024,
+    "venue": "arXiv"
+  },
+  {
+    "arxiv_id": "2501.17893",
+    "title": "Language Modelling for Speaker Diarization in Telephonic Interviews",
+    "year": 4501,
+    "category": "eess.AS, cs.LG, cs.SD",
+    "url": "https://arxiv.org/abs/2501.17893"
+  },
+  {
+    "title": "3D-Speaker-Toolkit: An Open-Source Toolkit for Multimodal Speaker Verification",
+    "url": "https://arxiv.org/abs/2501.06282",
+    "year": 2025,
+    "venue": "ICASSP"
+  },
+  {
+    "title": "Whisper-based Discriminative Speaker Embedding Framework for Open-Set Speaker Verification",
+    "url": "https://arxiv.org/abs/2503.10446",
+    "year": 2025,
+    "venue": "arXiv"
+  },
+  {
+    "title": "Multi-Channel Sequence-to-Sequence Neural Diarization",
+    "url": "https://arxiv.org/abs/2505.16387",
+    "year": 2025,
+    "venue": "arXiv"
+  },
+  {
+    "arxiv_id": "2506.02621",
+    "title": "Cross-attention and Self-attention for Audio-visual Speaker Diarization in MISP-Meeting Challenge",
+    "year": 4506,
+    "category": "cs.SD",
+    "url": "https://arxiv.org/abs/2506.02621"
+  },
+  {
+    "arxiv_id": "2506.05796",
+    "title": "Diarization-Aware Multi-Speaker Automatic Speech Recognition via Large Language Models",
+    "year": 4506,
+    "category": "eess.AS",
+    "url": "https://arxiv.org/abs/2506.05796"
+  },
+  {
+    "title": "SpeakerLM: End-to-End Versatile Speaker Diarization and Recognition",
+    "url": "https://arxiv.org/abs/2508.06372",
+    "year": 2025,
+    "venue": "arXiv"
+  },
+  {
+    "arxiv_id": "2509.24650",
+    "title": "VoxCPM: Tokenizer-Free TTS for Context-Aware Speech Generation and True-to-Life Voice Cloning",
+    "year": 4509,
+    "category": "cs.SD",
+    "url": "https://arxiv.org/abs/2509.24650"
+  },
+  {
+    "title": "Interactive In-Meeting Speaker Correction with Human Feedback",
+    "url": "https://arxiv.org/abs/2509.18377",
+    "year": 2026,
+    "venue": "arXiv"
+  },
+  {
+    "arxiv_id": "2510.03723",
+    "title": "Adapting Diarization-Conditioned Whisper for End-to-End Multi-Talker Speech Recognition",
+    "year": 4510,
+    "category": "eess.AS, cs.CL, cs.SD",
+    "url": "https://arxiv.org/abs/2510.03723"
+  },
+  {
+    "title": "Enhancing Speaker Verification with w2v-BERT 2.0 and Knowledge Distillation",
+    "url": "https://arxiv.org/abs/2510.04213",
+    "year": 2025,
+    "venue": "arXiv"
+  },
+  {
+    "arxiv_id": "2601.06896",
+    "title": "TagSpeech: End-to-End Multi-Speaker ASR and Diarization with Fine-Grained Temporal Grounding",
+    "year": 4601,
+    "category": "eess.AS, cs.CL",
+    "url": "https://arxiv.org/abs/2601.06896"
+  },
+  {
+    "arxiv_id": "2601.19194",
+    "title": "SE-DiCoW: Self-Enrolled Diarization-Conditioned Whisper",
+    "year": 4601,
+    "category": "eess.AS, cs.LG",
+    "url": "https://arxiv.org/abs/2601.19194"
+  },
+  {
+    "arxiv_id": "2603.14033",
+    "title": "What Counts as Real? Speech Restoration and Voice Quality Conversion Pose New Challenges to Deepfake Detection",
+    "year": 4603,
+    "category": "cs.SD, cs.AI, cs.LG, eess.AS",
+    "url": "https://arxiv.org/abs/2603.14033"
+  },
+  {
+    "arxiv_id": "2603.16966",
+    "title": "CineSRD: Leveraging Visual, Acoustic, and Linguistic Cues for Open-World Visual Media Speaker Diarization",
+    "year": 4603,
+    "category": "cs.CV, cs.AI, cs.MM, cs.SD, eess.AS",
+    "url": "https://arxiv.org/abs/2603.16966"
+  },
+  {
+    "arxiv_id": "2603.21875",
+    "title": "Disentangling Speaker Traits for Deepfake Source Verification via Chebyshev Polynomial and Riemannian Metric Learning",
+    "year": 4603,
+    "category": "eess.AS, cs.CL, cs.SD",
+    "url": "https://arxiv.org/abs/2603.21875"
+  },
+  {
+    "arxiv_id": "2604.26136",
+    "title": "One Voice, Many Tongues: Cross-Lingual Voice Cloning for Scientific Speech",
+    "year": 4604,
+    "category": "eess.AS, cs.CL",
+    "url": "https://arxiv.org/abs/2604.26136"
+  },
+  {
+    "title": "DM-ASR: Diarization-aware Multi-speaker ASR with Large Language Models",
+    "url": "https://arxiv.org/abs/2604.22467",
+    "year": 2026,
+    "venue": "arXiv"
+  },
+  {
+    "title": "FalAR: A Large-scale Speaker-Annotated European Portuguese Speech Corpus of Parliamentary Sessions",
+    "arxiv_id": "2605.27062",
+    "url": "https://arxiv.org/abs/2605.27062",
+    "pdf_url": "https://arxiv.org/pdf/2605.27062.pdf",
+    "year": 2026,
+    "authors": [
+      "Francisco Teixeira",
+      "Carlos Carvalho",
+      "Mariana Julião"
+    ],
+    "category": "cs.CL",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Echo: A Joint-Embedding Predictive Architecture for Speaker Diarization and Speech Recognition in a Shared Latent Space",
+    "arxiv_id": "2606.01909",
+    "url": "https://arxiv.org/abs/2606.01909",
+    "pdf_url": "https://arxiv.org/pdf/2606.01909.pdf",
+    "year": 2026,
+    "authors": [
+      "Louis Mouchon"
+    ],
+    "category": "cs.SD",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Breaking the Pair: Evaluating Dyadic Interaction via Speaker Switching",
+    "arxiv_id": "2606.02185",
+    "url": "https://arxiv.org/abs/2606.02185",
+    "pdf_url": "https://arxiv.org/pdf/2606.02185.pdf",
+    "year": 2026,
+    "authors": [
+      "Nishchay Nilabh",
+      "Neeraj Kumar Sharma"
+    ],
+    "category": "eess.AS",
+    "venue": "arXiv"
+  },
+  {
+    "title": "SoulX-Transcriber: A Robust End-to-End Framework for Multi-Speaker Speech Transcription",
+    "arxiv_id": "2606.02400",
+    "url": "https://arxiv.org/abs/2606.02400",
+    "pdf_url": "https://arxiv.org/pdf/2606.02400.pdf",
+    "year": 2026,
+    "authors": [
+      "Yuhang Dai",
+      "Haopeng Lin",
+      "Zhennan Lin"
+    ],
+    "category": "eess.AS",
+    "venue": "arXiv"
+  },
+  {
+    "title": "SpeakerCard-1M: An Evidence-Grounded Speaker Card Corpus for In-the-Wild Speaker Verification",
+    "arxiv_id": "2606.03283",
+    "url": "https://arxiv.org/abs/2606.03283",
+    "pdf_url": "https://arxiv.org/pdf/2606.03283.pdf",
+    "year": 2026,
+    "authors": [
+      "Junyi Peng",
+      "Oldřich Plchot",
+      "Xiao Song"
+    ],
+    "category": "eess.AS",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Do speech foundation models perceive speaker similarity as humans do?",
+    "arxiv_id": "2606.05739",
+    "url": "https://arxiv.org/abs/2606.05739",
+    "pdf_url": "https://arxiv.org/pdf/2606.05739.pdf",
+    "year": 2026,
+    "authors": [
+      "Minoru Kishi",
+      "Hayato Yagi",
+      "Shinnosuke Takamichi"
+    ],
+    "category": "cs.SD",
+    "venue": "arXiv"
+  },
+  {
+    "title": "FiLM-Based Speaker Conditioning of a SpeechLLM for Pathological Speech Recognition",
+    "arxiv_id": "2606.06211",
+    "url": "https://arxiv.org/abs/2606.06211",
+    "pdf_url": "https://arxiv.org/pdf/2606.06211.pdf",
+    "year": 2026,
+    "authors": [
+      "Fernando López",
+      "Santosh Kesiraju",
+      "Jordi Luque"
+    ],
+    "category": "cs.CL",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Multilingual Multi-Speaker Unit Vocoders: A Systematic Analysis of Discrete Speech Representations",
+    "arxiv_id": "2606.06740",
+    "url": "https://arxiv.org/abs/2606.06740",
+    "pdf_url": "https://arxiv.org/pdf/2606.06740.pdf",
+    "year": 2026,
+    "authors": [
+      "Naman Kothari",
+      "Arjun Gangwar",
+      "Adarsh Arigala"
+    ],
+    "category": "cs.SD",
+    "venue": "arXiv"
+  },
+  {
+    "title": "BiEAR: A Human Auditory-Inspired Adaptive Binaural Front-end for Multi-Speaker Localisation and Distance Estimation",
+    "arxiv_id": "2606.06795",
+    "url": "https://arxiv.org/abs/2606.06795",
+    "pdf_url": "https://arxiv.org/pdf/2606.06795.pdf",
+    "year": 2026,
+    "authors": [
+      "Hanyu Meng",
+      "Eliathamby Ambikairajah",
+      "Vidhyasaharan Sethu"
+    ],
+    "category": "eess.AS",
+    "venue": "arXiv"
+  },
+  {
+    "title": "A Large-Scale Per-Speaker Analysis of Re-identification Risk in Speech Anonymization",
+    "arxiv_id": "2606.07210",
+    "url": "https://arxiv.org/abs/2606.07210",
+    "pdf_url": "https://arxiv.org/pdf/2606.07210.pdf",
+    "year": 2026,
+    "authors": [
+      "Orane Dufour",
+      "Paul Magron",
+      "Mickael Rouvier"
+    ],
+    "category": "cs.SD",
+    "venue": "arXiv"
+  },
+  {
+    "title": "On Low-Bit Quantization Errors in Speaker Verification: Diagnostic and Mitigation",
+    "arxiv_id": "2606.08078",
+    "url": "https://arxiv.org/abs/2606.08078",
+    "pdf_url": "https://arxiv.org/pdf/2606.08078.pdf",
+    "year": 2026,
+    "authors": [
+      "Hugo Leguillier",
+      "Driss Matrouf",
+      "Guillaume Lechien"
+    ],
+    "category": "cs.SD",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Assessing the Energy and Carbon Emissions of Neural Speaker Verification Model in Training and Inference",
+    "arxiv_id": "2606.08087",
+    "url": "https://arxiv.org/abs/2606.08087",
+    "pdf_url": "https://arxiv.org/pdf/2606.08087.pdf",
+    "year": 2026,
+    "authors": [
+      "Hugo Leguillier",
+      "Driss Matrouf",
+      "Guillaume Lechien"
+    ],
+    "category": "cs.SD",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Fast and Robust On-Device Speaker Diarization: Relative Minimum Cluster Size for Stride-Accelerated Pipelines",
+    "arxiv_id": "2606.08505",
+    "url": "https://arxiv.org/abs/2606.08505",
+    "pdf_url": "https://arxiv.org/pdf/2606.08505.pdf",
+    "year": 2026,
+    "authors": [
+      "Fumiaki Yamaguchi"
+    ],
+    "category": "eess.AS",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Speaker-Invariant Representation Learning for Spoofing Detection via Gradient Reversal and A Variational Information Bottleneck",
+    "arxiv_id": "2606.08678",
+    "url": "https://arxiv.org/abs/2606.08678",
+    "pdf_url": "https://arxiv.org/pdf/2606.08678.pdf",
+    "year": 2026,
+    "authors": [
+      "Anh-Tuan Dao",
+      "Driss Matrouf",
+      "Mickael Rouvier"
+    ],
+    "category": "cs.SD",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Automated Pronunciation Evaluation for Korean Toddler Speech using Speech Diarization and Self-Supervised Learning",
+    "arxiv_id": "2606.10213",
+    "url": "https://arxiv.org/abs/2606.10213",
+    "pdf_url": "https://arxiv.org/pdf/2606.10213.pdf",
+    "year": 2026,
+    "authors": [
+      "Diane Myung-kyung Woodbridge",
+      "Jee Hyun Suh"
+    ],
+    "category": "cs.SD",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Speaker Group Encoding in Self-supervised Speech Recognition Models",
+    "arxiv_id": "2606.10654",
+    "url": "https://arxiv.org/abs/2606.10654",
+    "pdf_url": "https://arxiv.org/pdf/2606.10654.pdf",
+    "year": 2026,
+    "authors": [
+      "Felix Herron",
+      "Solange Rossato Alexandre Allauzen",
+      "Benoit Favre"
+    ],
+    "category": "cs.CL",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Tight Boundary Prediction in Speaker Diarization Using Causal-Anticausal Consistency",
+    "arxiv_id": "2606.11795",
+    "url": "https://arxiv.org/abs/2606.11795",
+    "pdf_url": "https://arxiv.org/pdf/2606.11795.pdf",
+    "year": 2026,
+    "authors": [
+      "Shota Horiguchi",
+      "Marc Delcroix",
+      "Naohiro Tawara"
+    ],
+    "category": "eess.AS",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Missing-Token Prompted Reliability-Aware Fusion for Robust Polyglot Speaker Identification",
+    "arxiv_id": "2606.12495",
+    "url": "https://arxiv.org/abs/2606.12495",
+    "pdf_url": "https://arxiv.org/pdf/2606.12495.pdf",
+    "year": 2026,
+    "authors": [
+      "Peng Jia",
+      "Li Dai",
+      "Jia Li"
+    ],
+    "category": "cs.SD",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Balancing ASR and diarization in end-to-end LLMs for multi-talker speech recognition",
+    "arxiv_id": "2606.13095",
+    "url": "https://arxiv.org/abs/2606.13095",
+    "pdf_url": "https://arxiv.org/pdf/2606.13095.pdf",
+    "year": 2026,
+    "authors": [
+      "Naijun Zheng",
+      "Yuke Lin",
+      "Sanli Tian"
+    ],
+    "category": "eess.AS",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Multimodal Speaker Identification in Classroom Environments",
+    "arxiv_id": "2606.13712",
+    "url": "https://arxiv.org/abs/2606.13712",
+    "pdf_url": "https://arxiv.org/pdf/2606.13712.pdf",
+    "year": 2026,
+    "authors": [
+      "Michael L. Chrzan",
+      "Meghavarshini Krishnaswamy",
+      "Robert Gibboni"
+    ],
+    "category": "cs.SD",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Efficiency-Performance Trade-offs in Neural Speaker Diarization via Structured Pruning and Low-Bit Quantization",
+    "arxiv_id": "2606.14030",
+    "url": "https://arxiv.org/abs/2606.14030",
+    "pdf_url": "https://arxiv.org/pdf/2606.14030.pdf",
+    "year": 2026,
+    "authors": [
+      "Rishit Chatterjee",
+      "Tahiya Chowdhury"
+    ],
+    "category": "cs.SD",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Who Spoke When in Multi-Conversation: Target Speaker Tagging Task and Benchmark",
+    "arxiv_id": "2606.14091",
+    "url": "https://arxiv.org/abs/2606.14091",
+    "pdf_url": "https://arxiv.org/pdf/2606.14091.pdf",
+    "year": 2026,
+    "authors": [
+      "Minjae Lee",
+      "Hee-Soo Heo",
+      "Youngki Kwon"
+    ],
+    "category": "eess.AS",
+    "venue": "arXiv"
+  },
+  {
+    "title": "MaskedFOP: Polyglot Speaker Identification under Missing Visual Modality via Cascaded Graph Label Propagation",
+    "arxiv_id": "2606.14321",
+    "url": "https://arxiv.org/abs/2606.14321",
+    "pdf_url": "https://arxiv.org/pdf/2606.14321.pdf",
+    "year": 2026,
+    "authors": [
+      "Ayoub Elkhouzari",
+      "Youssef Iraqi",
+      "Loubna Mekouar"
+    ],
+    "category": "cs.SD",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Dynamic Prosody Prediction in LLM-based TTS for Improving Speaker Similarity",
+    "arxiv_id": "2606.15267",
+    "url": "https://arxiv.org/abs/2606.15267",
+    "pdf_url": "https://arxiv.org/pdf/2606.15267.pdf",
+    "year": 2026,
+    "authors": [
+      "Zhenwei Mou",
+      "Liping Chen",
+      "Yajun Hu"
+    ],
+    "category": "eess.AS",
+    "venue": "arXiv"
+  },
+  {
+    "title": "DDPO-VC: Speaker De-Identification via Diffusion Denoising Policy Optimization",
+    "arxiv_id": "2606.15313",
+    "url": "https://arxiv.org/abs/2606.15313",
+    "pdf_url": "https://arxiv.org/pdf/2606.15313.pdf",
+    "year": 2026,
+    "authors": [
+      "Liming Wang",
+      "Cody Karjadi",
+      "Rhoda Au"
+    ],
+    "category": "eess.AS",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Stabilizing Short Duration Speaker Verification through Neural Re-scoring with Hybrid Enrollment",
+    "arxiv_id": "2606.16115",
+    "url": "https://arxiv.org/abs/2606.16115",
+    "pdf_url": "https://arxiv.org/pdf/2606.16115.pdf",
+    "year": 2026,
+    "authors": [
+      "Zhiqi Ai",
+      "Han Cheng",
+      "Shiyi Mu"
+    ],
+    "category": "eess.AS",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Decoding while Adapting: Zero-Shot Online Speaker Adaptation via Audio-Textual Prompts for Elderly Speech Recognition",
+    "arxiv_id": "2606.16539",
+    "url": "https://arxiv.org/abs/2606.16539",
+    "pdf_url": "https://arxiv.org/pdf/2606.16539.pdf",
+    "year": 2026,
+    "authors": [
+      "Chengxi Deng",
+      "Xurong Xie",
+      "Shujie Hu"
+    ],
+    "category": "eess.AS",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Confidence Score Guided Incremental and Speaker Adaptive Pseudo-Labeling for Semi-Supervised Elderly Speech Recognition",
+    "arxiv_id": "2606.16546",
+    "url": "https://arxiv.org/abs/2606.16546",
+    "pdf_url": "https://arxiv.org/pdf/2606.16546.pdf",
+    "year": 2026,
+    "authors": [
+      "Chengxi Deng",
+      "Xurong Xie",
+      "Shujie Hu"
+    ],
+    "category": "eess.AS",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Single frequency filtering based multi-speaker direction of arrival estimation from stereo recordings",
+    "arxiv_id": "2606.17258",
+    "url": "https://arxiv.org/abs/2606.17258",
+    "pdf_url": "https://arxiv.org/pdf/2606.17258.pdf",
+    "year": 2026,
+    "authors": [
+      "Sushmita Thakallapalli",
+      "Sudarsana Reddy Kadiri",
+      "Nilesh Madhu"
+    ],
+    "category": "eess.AS",
+    "venue": "arXiv"
+  },
+  {
+    "title": "L-Proto: Language-Aware Episodic Prototypical Training for Multilingual Speaker Verification",
+    "arxiv_id": "2606.17416",
+    "url": "https://arxiv.org/abs/2606.17416",
+    "pdf_url": "https://arxiv.org/pdf/2606.17416.pdf",
+    "year": 2026,
+    "authors": [
+      "Hyung-Seok Oh",
+      "Deok-Hyeon Cho",
+      "Seung-Bin Kim"
+    ],
+    "category": "cs.SD",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Evaluating Large Language Models Abilities for Addressee, Turn-change, and Next Speaker Prediction in Meetings",
+    "arxiv_id": "2606.17542",
+    "url": "https://arxiv.org/abs/2606.17542",
+    "pdf_url": "https://arxiv.org/pdf/2606.17542.pdf",
+    "year": 2026,
+    "authors": [
+      "Ryo Fukuda",
+      "Takatomo Kano",
+      "Siddhant Arora"
+    ],
+    "category": "cs.CL",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Grounding Spoken LLMs in Multi-Speaker Audio via Diarization Conditioning",
+    "arxiv_id": "2606.18134",
+    "url": "https://arxiv.org/abs/2606.18134",
+    "pdf_url": "https://arxiv.org/pdf/2606.18134.pdf",
+    "year": 2026,
+    "authors": [
+      "Alexander Polok",
+      "Samuele Cornell",
+      "Sathvik Udupa"
+    ],
+    "category": "eess.AS",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Reference-Driven Multi-Speaker Audio Scene Generation from In-the-Wild Priors",
+    "arxiv_id": "2606.19325",
+    "url": "https://arxiv.org/abs/2606.19325",
+    "pdf_url": "https://arxiv.org/pdf/2606.19325.pdf",
+    "year": 2026,
+    "authors": [
+      "Michael Finkelson",
+      "Daniel Segal",
+      "Eitan Richardson"
+    ],
+    "category": "cs.SD",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Interpreting Content and Speaker Characteristics in Factorised Self-Supervised Subspaces",
+    "arxiv_id": "2606.19974",
+    "url": "https://arxiv.org/abs/2606.19974",
+    "pdf_url": "https://arxiv.org/pdf/2606.19974.pdf",
+    "year": 2026,
+    "authors": [
+      "Kyle Janse van Rensburg",
+      "Herman Kamper"
+    ],
+    "category": "eess.AS",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Personalized Keyword Spotting for User-Defined Keywords Leveraging Text-Independent Speaker Verification",
+    "arxiv_id": "2606.20106",
+    "url": "https://arxiv.org/abs/2606.20106",
+    "pdf_url": "https://arxiv.org/pdf/2606.20106.pdf",
+    "year": 2026,
+    "authors": [
+      "Ming-Hsiang Hu",
+      "Kuan-Tang Huang",
+      "Chien-Chun Wang"
+    ],
+    "category": "eess.AS",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Zero-VC: Zero-Lookahead Streaming Voice Conversion via Speaker Anonymization",
+    "arxiv_id": "2606.20218",
+    "url": "https://arxiv.org/abs/2606.20218",
+    "pdf_url": "https://arxiv.org/pdf/2606.20218.pdf",
+    "year": 2026,
+    "authors": [
+      "Yudong Li",
+      "Zihao Fang",
+      "Junwen Qiu"
+    ],
+    "category": "cs.SD",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Beyond Speaker Independence: Evaluating Cross-Lingual Acoustic-to-Articulatory Inversion Across Finnish and Russian",
+    "arxiv_id": "2606.20478",
+    "url": "https://arxiv.org/abs/2606.20478",
+    "pdf_url": "https://arxiv.org/pdf/2606.20478.pdf",
+    "year": 2026,
+    "authors": [
+      "Ruchi Pandey",
+      "Tomi Kinnunen"
+    ],
+    "category": "eess.AS",
+    "venue": "arXiv"
+  },
+  {
+    "title": "SDP-Codec: A Speaker-Decoupled Speech Codec with Pitch Injection for Low-Bitrate Coding and Zero-Shot Voice Conversion",
+    "arxiv_id": "2606.21157",
+    "url": "https://arxiv.org/abs/2606.21157",
+    "pdf_url": "https://arxiv.org/pdf/2606.21157.pdf",
+    "year": 2026,
+    "authors": [
+      "Hounsu Kim",
+      "Juhan Nam"
+    ],
+    "category": "cs.SD",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Speaker Identity in Non-Verbal Vocalizations: Conditional Distillation and Mixture of Experts Approach",
+    "arxiv_id": "2606.21215",
+    "url": "https://arxiv.org/abs/2606.21215",
+    "pdf_url": "https://arxiv.org/pdf/2606.21215.pdf",
+    "year": 2026,
+    "authors": [
+      "Tzu-Chieh Wei",
+      "Yi-Cheng Lin",
+      "Huang-Cheng Chou"
+    ],
+    "category": "eess.AS",
+    "venue": "arXiv"
+  },
+  {
+    "title": "LISE : Listenable Interpretable Speaker Embeddings",
+    "arxiv_id": "2606.21305",
+    "url": "https://arxiv.org/abs/2606.21305",
+    "pdf_url": "https://arxiv.org/pdf/2606.21305.pdf",
+    "year": 2026,
+    "authors": [
+      "Xiaoliang Wu",
+      "Chongxin Gan",
+      "Ke Liu"
+    ],
+    "category": "cs.SD",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Toward Open-Set Speaker Attribute Prediction with Keyword-Appended LLM Embeddings",
+    "arxiv_id": "2606.21979",
+    "url": "https://arxiv.org/abs/2606.21979",
+    "pdf_url": "https://arxiv.org/pdf/2606.21979.pdf",
+    "year": 2026,
+    "authors": [
+      "Byoungjun So",
+      "Jaejun Lee",
+      "Kyogu Lee"
+    ],
+    "category": "cs.SD",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Kiwano: A Cutting-Edge Open-Source Toolkit for Speaker Verification",
+    "arxiv_id": "2606.22369",
+    "url": "https://arxiv.org/abs/2606.22369",
+    "pdf_url": "https://arxiv.org/pdf/2606.22369.pdf",
+    "year": 2026,
+    "authors": [
+      "Mickael Rouvier",
+      "Pierre Michel Bousquet"
+    ],
+    "category": "cs.SD",
+    "venue": "arXiv"
+  },
+  {
+    "title": "MSU-Bench: Towards Speaker-Centric Understanding in Conversational Multi-Speaker Scenarios",
+    "arxiv_id": "2606.22868",
+    "url": "https://arxiv.org/abs/2606.22868",
+    "pdf_url": "https://arxiv.org/pdf/2606.22868.pdf",
+    "year": 2026,
+    "authors": [
+      "Zhaokai Sun",
+      "Shuai Wang",
+      "Zhennan Lin"
+    ],
+    "category": "eess.AS",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Explainable AI in Speaker Recognition -- Attention Map Visualisation and Evaluation",
+    "arxiv_id": "2606.22901",
+    "url": "https://arxiv.org/abs/2606.22901",
+    "pdf_url": "https://arxiv.org/pdf/2606.22901.pdf",
+    "year": 2026,
+    "authors": [
+      "Yanze Xu",
+      "Mark D. Plumbley",
+      "Wenwu Wang"
+    ],
+    "category": "eess.AS",
+    "venue": "arXiv"
+  },
+  {
+    "title": "VieSpeaker: A Large-Scale Vietnamese Speaker Recognition Dataset Beyond Visual Dependency",
+    "arxiv_id": "2606.24066",
+    "url": "https://arxiv.org/abs/2606.24066",
+    "pdf_url": "https://arxiv.org/pdf/2606.24066.pdf",
+    "year": 2026,
+    "authors": [
+      "Viet Hoang Pham",
+      "Tran Trung Nguyen",
+      "Bao Thu Ho"
+    ],
+    "category": "cs.SD",
+    "venue": "arXiv"
+  },
+  {
+    "title": "SphereVBx: Spherical Variational Bayes Clustering for Simplified EEND-VC Diarization",
+    "arxiv_id": "2606.24528",
+    "url": "https://arxiv.org/abs/2606.24528",
+    "pdf_url": "https://arxiv.org/pdf/2606.24528.pdf",
+    "year": 2026,
+    "authors": [
+      "Petr Pálka",
+      "Jiangyu Han",
+      "Prachi Singh"
+    ],
+    "category": "eess.AS",
+    "venue": "arXiv"
+  },
+  {
+    "arxiv_id": "2603.21664",
+    "title": "",
+    "year": 4603,
+    "url": "https://arxiv.org/abs/2603.21664"
+  },
+  {
+    "arxiv_id": "2505.03228",
+    "title": "",
+    "year": 4505,
+    "url": "https://arxiv.org/abs/2505.03228"
+  },
+  {
+    "arxiv_id": "2504.18950",
+    "title": "",
+    "year": 4504,
+    "url": "https://arxiv.org/abs/2504.18950"
+  },
+  {
+    "arxiv_id": "2501.05729",
+    "title": "",
+    "year": 4501,
+    "url": "https://arxiv.org/abs/2501.05729"
+  },
+  {
+    "arxiv_id": "2601.03712",
+    "title": "",
+    "year": 4601,
+    "url": "https://arxiv.org/abs/2601.03712"
+  },
+  {
+    "arxiv_id": "2309.10674",
+    "title": "",
+    "year": 4309,
+    "url": "https://arxiv.org/abs/2309.10674"
+  },
+  {
+    "arxiv_id": "2505.22013",
+    "title": "",
+    "year": 4505,
+    "url": "https://arxiv.org/abs/2505.22013"
+  },
+  {
+    "arxiv_id": "2406.14464",
+    "title": "",
+    "year": 4406,
+    "url": "https://arxiv.org/abs/2406.14464"
+  },
+  {
+    "arxiv_id": "2603.20165",
+    "title": "",
+    "year": 4603,
+    "url": "https://arxiv.org/abs/2603.20165"
+  },
+  {
+    "arxiv_id": "2505.13971",
+    "title": "",
+    "year": 4505,
+    "url": "https://arxiv.org/abs/2505.13971"
+  },
+  {
+    "arxiv_id": "2507.12743",
+    "title": "",
+    "year": 4507,
+    "url": "https://arxiv.org/abs/2507.12743"
+  },
+  {
+    "arxiv_id": "2509.09631",
+    "title": "",
+    "year": 4509,
+    "url": "https://arxiv.org/abs/2509.09631"
+  },
+  {
+    "arxiv_id": "2507.03887",
+    "title": "",
+    "year": 4507,
+    "url": "https://arxiv.org/abs/2507.03887"
+  },
+  {
+    "arxiv_id": "2601.02914",
+    "title": "",
+    "year": 4601,
+    "url": "https://arxiv.org/abs/2601.02914"
+  },
+  {
+    "arxiv_id": "2505.18273",
+    "title": "",
+    "year": 4505,
+    "url": "https://arxiv.org/abs/2505.18273"
+  },
+  {
+    "arxiv_id": "2606.09553",
+    "title": "",
+    "year": 4606,
+    "url": "https://arxiv.org/abs/2606.09553"
+  },
+  {
+    "arxiv_id": "2502.11094",
+    "title": "",
+    "year": 4502,
+    "url": "https://arxiv.org/abs/2502.11094"
+  },
+  {
+    "arxiv_id": "2504.20629",
+    "title": "",
+    "year": 4504,
+    "url": "https://arxiv.org/abs/2504.20629"
+  },
+  {
+    "arxiv_id": "2505.01263",
+    "title": "",
+    "year": 4505,
+    "url": "https://arxiv.org/abs/2505.01263"
+  },
+  {
+    "arxiv_id": "2505.14910",
+    "title": "",
+    "year": 4505,
+    "url": "https://arxiv.org/abs/2505.14910"
+  },
+  {
+    "arxiv_id": "2505.17589",
+    "title": "",
+    "year": 4505,
+    "url": "https://arxiv.org/abs/2505.17589"
+  },
+  {
+    "arxiv_id": "2506.01020",
+    "title": "",
+    "year": 4506,
+    "url": "https://arxiv.org/abs/2506.01020"
+  },
+  {
+    "arxiv_id": "2502.06012",
+    "title": "Speaker Embedding Informed Audiovisual Active Speaker Detection for Egocentric Recordings",
+    "year": 4502,
+    "url": "https://arxiv.org/abs/2502.06012"
+  },
+  {
+    "arxiv_id": "2509.24781",
+    "title": "",
+    "year": 4509,
+    "url": "https://arxiv.org/abs/2509.24781"
+  },
+  {
+    "arxiv_id": "2509.24391",
+    "title": "",
+    "year": 4509,
+    "url": "https://arxiv.org/abs/2509.24391"
+  },
+  {
+    "arxiv_id": "2509.26514",
+    "title": "",
+    "year": 4509,
+    "url": "https://arxiv.org/abs/2509.26514"
+  },
+  {
+    "arxiv_id": "2510.06927",
+    "title": "",
+    "year": 4510,
+    "url": "https://arxiv.org/abs/2510.06927"
+  },
+  {
+    "arxiv_id": "2508.05554",
+    "title": "",
+    "year": 4508,
+    "url": "https://arxiv.org/abs/2508.05554"
+  },
+  {
+    "arxiv_id": "2505.16387",
+    "title": "",
+    "year": 4505,
+    "url": "https://arxiv.org/abs/2505.16387"
+  },
+  {
+    "arxiv_id": "2509.06656",
+    "title": "",
+    "year": 4509,
+    "url": "https://arxiv.org/abs/2509.06656"
+  },
+  {
+    "arxiv_id": "2505.23036",
+    "title": "Diarization paper moved from ASR",
+    "year": 4505,
+    "url": "https://arxiv.org/abs/2505.23036"
+  },
+  {
+    "arxiv_id": "2601.19194",
+    "title": "Diarization paper moved from ASR",
+    "year": 4601,
+    "url": "https://arxiv.org/abs/2601.19194"
+  }
+]

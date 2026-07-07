@@ -1,0 +1,546 @@
+[
+  {
+    "arxiv_id": "2010.05646",
+    "title": "HiFi-GAN: Generative Adversarial Networks for Efficient and High Fidelity Speech Synthesis",
+    "year": 4010,
+    "category": "cs.SD, cs.LG, eess.AS",
+    "url": "https://arxiv.org/abs/2010.05646"
+  },
+  {
+    "arxiv_id": "2206.04658",
+    "title": "BigVGAN: A Universal Neural Vocoder with Large-Scale Training",
+    "year": 4206,
+    "category": "cs.SD, cs.CL, cs.LG, eess.AS",
+    "url": "https://arxiv.org/abs/2206.04658"
+  },
+  {
+    "title": "VALL-E: Neural codec language models are zero-shot text to speech synthesizers",
+    "url": "https://arxiv.org/abs/2301.02111",
+    "year": 2023,
+    "venue": "arXiv"
+  },
+  {
+    "title": "StyleTTS 2: Towards human-level text-to-speech through style diffusion",
+    "url": "https://arxiv.org/abs/2306.07691",
+    "year": 2023,
+    "venue": "arXiv"
+  },
+  {
+    "title": "Voicebox: Text-Guided Multilingual Universal Speech Generation at Scale",
+    "url": "https://arxiv.org/abs/2306.15687",
+    "year": 2023,
+    "venue": "NeurIPS"
+  },
+  {
+    "title": "CLaM-TTS: Improving Neural Codec Language Model for Zero-Shot Text-to-Speech",
+    "url": "https://arxiv.org/abs/2401.00758",
+    "year": 2024,
+    "venue": "ICLR"
+  },
+  {
+    "title": "BASE TTS: Lessons from building a billion-parameter TTS model on 100K hours",
+    "url": "https://arxiv.org/abs/2402.08093",
+    "year": 2024,
+    "venue": "arXiv"
+  },
+  {
+    "arxiv_id": "2403.16973",
+    "title": "VoiceCraft: Zero-Shot Speech Editing and Text-to-Speech in the Wild",
+    "year": 4403,
+    "category": "eess.AS, cs.AI, cs.CL, cs.LG, cs.SD",
+    "url": "https://arxiv.org/abs/2403.16973"
+  },
+  {
+    "arxiv_id": "2406.04904",
+    "title": "XTTS: a Massively Multilingual Zero-Shot Text-to-Speech Model",
+    "year": 4406,
+    "category": "eess.AS, cs.CL, cs.SD",
+    "url": "https://arxiv.org/abs/2406.04904"
+  },
+  {
+    "arxiv_id": "2406.05551",
+    "title": "Autoregressive Diffusion Transformer for Text-to-Speech Synthesis",
+    "year": 4406,
+    "category": "eess.AS, cs.AI, cs.CL, cs.LG, cs.SD",
+    "url": "https://arxiv.org/abs/2406.05551"
+  },
+  {
+    "arxiv_id": "2406.07855",
+    "title": "VALL-E R: Robust and Efficient Zero-Shot Text-to-Speech Synthesis via Monotonic Alignment",
+    "year": 4406,
+    "category": "cs.CL, cs.SD, eess.AS",
+    "url": "https://arxiv.org/abs/2406.07855"
+  },
+  {
+    "title": "Seed-TTS: A family of high-quality versatile speech generation models",
+    "url": "https://arxiv.org/abs/2406.02430",
+    "year": 2024,
+    "venue": "arXiv"
+  },
+  {
+    "title": "VALL-E 2: Neural codec language models are human parity zero-shot TTS",
+    "url": "https://arxiv.org/abs/2406.05370",
+    "year": 2024,
+    "venue": "arXiv"
+  },
+  {
+    "title": "E2 TTS: Embarrassingly easy fully non-autoregressive zero-shot TTS",
+    "url": "https://arxiv.org/abs/2406.18088",
+    "year": 2024,
+    "venue": "SLT"
+  },
+  {
+    "arxiv_id": "2407.08551",
+    "title": "Autoregressive Speech Synthesis without Vector Quantization",
+    "year": 4407,
+    "category": "cs.CL, cs.SD, eess.AS",
+    "url": "https://arxiv.org/abs/2407.08551"
+  },
+  {
+    "title": "CosyVoice: A scalable multilingual zero-shot TTS synthesizer",
+    "url": "https://arxiv.org/abs/2407.05407",
+    "year": 2024,
+    "venue": "arXiv"
+  },
+  {
+    "arxiv_id": "2409.15977",
+    "title": "TCSinger: Zero-Shot Singing Voice Synthesis with Style Transfer and Multi-Level Style Control",
+    "year": 4409,
+    "category": "eess.AS, cs.CL, cs.SD",
+    "url": "https://arxiv.org/abs/2409.15977"
+  },
+  {
+    "title": "MaskGCT: Zero-Shot Text-to-Speech with Masked Generative Codec Transformer",
+    "url": "https://arxiv.org/abs/2409.00750",
+    "year": 2024,
+    "venue": "ICLR"
+  },
+  {
+    "title": "FireRedTTS: A Foundation Text-to-Speech Framework for Industry-Level Generative Speech Applications",
+    "url": "https://arxiv.org/abs/2409.03283",
+    "year": 2024,
+    "venue": "arXiv"
+  },
+  {
+    "arxiv_id": "2410.21641",
+    "title": "RDSinger: Reference-based Diffusion Network for Singing Voice Synthesis",
+    "year": 4410,
+    "category": "cs.SD, cs.AI, eess.AS",
+    "url": "https://arxiv.org/abs/2410.21641"
+  },
+  {
+    "arxiv_id": "2410.21951",
+    "title": "Fast and High-Quality Auto-Regressive Speech Synthesis via Speculative Decoding",
+    "year": 4410,
+    "category": "eess.AS, cs.AI, cs.SD",
+    "url": "https://arxiv.org/abs/2410.21951"
+  },
+  {
+    "title": "F5-TTS: A fairytaler that fakes fluent and faithful speech with flow matching",
+    "url": "https://arxiv.org/abs/2410.06885",
+    "year": 2024,
+    "venue": "ACL"
+  },
+  {
+    "arxiv_id": "2412.08237",
+    "title": "TouchTTS: An Embarrassingly Simple TTS Framework that Everyone Can Touch",
+    "year": 4412,
+    "category": "cs.SD, cs.CL, eess.AS",
+    "url": "https://arxiv.org/abs/2412.08237"
+  },
+  {
+    "arxiv_id": "2412.16102",
+    "title": "Interleaved Speech-Text Language Models for Simple Streaming Text-to-Speech Synthesis",
+    "year": 4412,
+    "category": "eess.AS",
+    "url": "https://arxiv.org/abs/2412.16102"
+  },
+  {
+    "arxiv_id": "2412.16846",
+    "title": "KALL-E:Autoregressive Speech Synthesis with Next-Distribution Prediction",
+    "year": 4412,
+    "category": "eess.AS, cs.CL, cs.SD",
+    "url": "https://arxiv.org/abs/2412.16846"
+  },
+  {
+    "title": "CosyVoice 2: Scalable streaming speech synthesis with large language models",
+    "url": "https://arxiv.org/abs/2412.10117",
+    "year": 2024,
+    "venue": "arXiv"
+  },
+  {
+    "arxiv_id": "2502.05512",
+    "title": "IndexTTS: An Industrial-Level Controllable and Efficient Zero-Shot Text-To-Speech System",
+    "year": 4502,
+    "category": "cs.SD, cs.AI, eess.AS",
+    "url": "https://arxiv.org/abs/2502.05512"
+  },
+  {
+    "arxiv_id": "2502.07562",
+    "title": "LoRP-TTS: Low-Rank Personalized Text-To-Speech",
+    "year": 4502,
+    "category": "cs.SD, cs.AI, eess.AS",
+    "url": "https://arxiv.org/abs/2502.07562"
+  },
+  {
+    "arxiv_id": "2502.11094",
+    "title": "SyncSpeech: Efficient and Low-Latency Text-to-Speech based on Temporal Masked Transformer",
+    "year": 4502,
+    "category": "cs.SD, cs.AI",
+    "url": "https://arxiv.org/abs/2502.11094"
+  },
+  {
+    "arxiv_id": "2502.11128",
+    "title": "FELLE: Autoregressive Speech Synthesis with Token-Wise Coarse-to-Fine Flow Matching",
+    "year": 4502,
+    "category": "cs.CL, cs.SD, eess.AS",
+    "url": "https://arxiv.org/abs/2502.11128"
+  },
+  {
+    "title": "Llasa: Scaling train-time and inference-time compute for Llama-based speech synthesis",
+    "url": "https://arxiv.org/abs/2502.04128",
+    "year": 2025,
+    "venue": "arXiv"
+  },
+  {
+    "title": "MegaTTS 3: Sparse Alignment Enhanced Latent Diffusion Transformer for Zero-Shot Speech Synthesis",
+    "url": "https://arxiv.org/abs/2502.18924",
+    "year": 2025,
+    "venue": "arXiv"
+  },
+  {
+    "title": "DiTTo-TTS: Diffusion Transformers for Scalable Text-to-Speech",
+    "url": "https://arxiv.org/abs/2502.20583",
+    "year": 2025,
+    "venue": "ICLR"
+  },
+  {
+    "arxiv_id": "2503.16689",
+    "title": "WaveFM: A High-Fidelity and Efficient Vocoder Based on Flow Matching",
+    "year": 4503,
+    "category": "cs.SD, cs.CL, eess.AS",
+    "url": "https://arxiv.org/abs/2503.16689"
+  },
+  {
+    "arxiv_id": "2504.10352",
+    "title": "Pseudo-Autoregressive Neural Codec Language Models for Efficient Zero-Shot Text-to-Speech Synthesis",
+    "year": 4504,
+    "category": "eess.AS, cs.CL",
+    "url": "https://arxiv.org/abs/2504.10352"
+  },
+  {
+    "arxiv_id": "2504.20629",
+    "title": "AlignDiT: Multimodal Aligned Diffusion Transformer for Synchronized Speech Generation",
+    "year": 4504,
+    "category": "cs.CV, cs.AI, cs.MM",
+    "url": "https://arxiv.org/abs/2504.20629"
+  },
+  {
+    "arxiv_id": "2505.07916",
+    "title": "MiniMax-Speech: Intrinsic Zero-Shot Text-to-Speech with a Learnable Speaker Encoder",
+    "year": 4505,
+    "category": "eess.AS, cs.SD",
+    "url": "https://arxiv.org/abs/2505.07916"
+  },
+  {
+    "arxiv_id": "2505.14910",
+    "title": "TCSinger 2: Customizable Multilingual Zero-shot Singing Voice Synthesis",
+    "year": 4505,
+    "category": "eess.AS, cs.CL, cs.SD",
+    "url": "https://arxiv.org/abs/2505.14910"
+  },
+  {
+    "arxiv_id": "2505.17589",
+    "title": "CosyVoice 3: Towards In-the-wild Speech Generation via Scaling-up and Post-training",
+    "year": 4505,
+    "category": "cs.SD, cs.AI, eess.AS",
+    "url": "https://arxiv.org/abs/2505.17589"
+  },
+  {
+    "arxiv_id": "2506.01020",
+    "title": "DS-TTS: Zero-Shot Speaker Style Adaptation from Voice Clips via Dynamic Dual-Style Feature Modulation",
+    "year": 4506,
+    "category": "cs.SD, eess.AS",
+    "url": "https://arxiv.org/abs/2506.01020"
+  },
+  {
+    "arxiv_id": "2507.03887",
+    "title": "Traceable TTS: Toward Watermark-Free TTS with Strong Traceability",
+    "year": 4507,
+    "category": "eess.AS",
+    "url": "https://arxiv.org/abs/2507.03887"
+  },
+  {
+    "arxiv_id": "2507.20140",
+    "title": "Do Not Mimic My Voice: Speaker Identity Unlearning for Zero-Shot Text-to-Speech",
+    "year": 4507,
+    "category": "cs.SD, cs.AI, eess.AS",
+    "url": "https://arxiv.org/abs/2507.20140"
+  },
+  {
+    "arxiv_id": "2507.22746",
+    "title": "Next Tokens Denoising for Speech Synthesis",
+    "year": 4507,
+    "category": "cs.SD, cs.CL, eess.AS",
+    "url": "https://arxiv.org/abs/2507.22746"
+  },
+  {
+    "arxiv_id": "2508.19098",
+    "title": "CLEAR: Continuous Latent Autoregressive Modeling for High-quality and Low-latency Speech Synthesis",
+    "year": 4508,
+    "category": "eess.AS",
+    "url": "https://arxiv.org/abs/2508.19098"
+  },
+  {
+    "arxiv_id": "2509.09631",
+    "title": "DiFlow-TTS: Compact and Low-Latency Zero-Shot Text-to-Speech with Discrete Flow Matching",
+    "year": 4509,
+    "category": "cs.SD, cs.CL, cs.CV",
+    "url": "https://arxiv.org/abs/2509.09631"
+  },
+  {
+    "arxiv_id": "2509.15969",
+    "title": "VoXtream: Full-Stream Text-to-Speech with Extremely Low Latency",
+    "year": 4509,
+    "category": "eess.AS, cs.CL, cs.HC, cs.LG, cs.SD",
+    "url": "https://arxiv.org/abs/2509.15969"
+  },
+  {
+    "arxiv_id": "2509.19883",
+    "title": "CoMelSinger: Discrete Token-Based Zero-Shot Singing Synthesis With Structured Melody Control and Guidance",
+    "year": 4509,
+    "category": "cs.SD, cs.AI",
+    "url": "https://arxiv.org/abs/2509.19883"
+  },
+  {
+    "arxiv_id": "2509.22062",
+    "title": "Comprehend and Talk: Text to Speech Synthesis via Dual Language Modeling",
+    "year": 4509,
+    "category": "cs.SD, eess.AS",
+    "url": "https://arxiv.org/abs/2509.22062"
+  },
+  {
+    "arxiv_id": "2509.24391",
+    "title": "UniFlow-Audio: Unified Flow Matching for Audio Generation from Omni-Modalities",
+    "year": 4509,
+    "category": "cs.SD",
+    "url": "https://arxiv.org/abs/2509.24391"
+  },
+  {
+    "arxiv_id": "2509.26514",
+    "title": "BatonVoice: An Operationalist Framework for Enhancing Controllable Speech Synthesis with Linguistic Intelligence from LLMs",
+    "year": 4509,
+    "category": "cs.CL",
+    "url": "https://arxiv.org/abs/2509.26514"
+  },
+  {
+    "arxiv_id": "2510.04593",
+    "title": "UniVoice: Unifying Autoregressive ASR and Flow-Matching based TTS with Large Language Models",
+    "year": 4510,
+    "category": "eess.AS, cs.SD",
+    "url": "https://arxiv.org/abs/2510.04593"
+  },
+  {
+    "arxiv_id": "2510.06927",
+    "title": "Position: Towards Responsible Evaluation for Text-to-Speech",
+    "year": 4510,
+    "category": "eess.AS",
+    "url": "https://arxiv.org/abs/2510.06927"
+  },
+  {
+    "arxiv_id": "2510.12210",
+    "title": "DiSTAR: Diffusion over a Scalable Token Autoregressive Representation for Speech Generation",
+    "year": 4510,
+    "category": "eess.AS, cs.CL, cs.LG",
+    "url": "https://arxiv.org/abs/2510.12210"
+  },
+  {
+    "arxiv_id": "2511.07099",
+    "title": "E2E-VGuard: Adversarial Prevention for Production LLM-based End-To-End Speech Synthesis",
+    "year": 4511,
+    "category": "cs.SD, cs.AI, cs.CR, cs.LG",
+    "url": "https://arxiv.org/abs/2511.07099"
+  },
+  {
+    "arxiv_id": "2512.13251",
+    "title": "DisCo-Speech: Controllable Zero-Shot Speech Generation with A Disentangled Speech Codec",
+    "year": 4512,
+    "category": "cs.SD",
+    "url": "https://arxiv.org/abs/2512.13251"
+  },
+  {
+    "title": "Qwen3-TTS Technical Report",
+    "url": "https://arxiv.org/abs/2601.15621",
+    "year": 2026,
+    "venue": "arXiv"
+  },
+  {
+    "title": "LLaDA-TTS: Unifying Speech Synthesis and Zero-Shot Editing via Masked Diffusion Modeling",
+    "arxiv_id": "2603.26364",
+    "url": "https://arxiv.org/abs/2603.26364",
+    "pdf_url": "https://arxiv.org/pdf/2603.26364.pdf",
+    "year": 2026,
+    "authors": [
+      "Xiaoyu Fan",
+      "Huizhi Xie",
+      "Wei Zou"
+    ],
+    "category": "cs.SD",
+    "venue": "arXiv"
+  },
+  {
+    "title": "T5Gemma-TTS Technical Report",
+    "arxiv_id": "2604.01760",
+    "url": "https://arxiv.org/abs/2604.01760",
+    "pdf_url": "https://arxiv.org/pdf/2604.01760.pdf",
+    "year": 2026,
+    "authors": [
+      "Chihiro Arata",
+      "Kiyoshi Kurihara"
+    ],
+    "category": "eess.AS",
+    "venue": "arXiv"
+  },
+  {
+    "title": "MAGIC-TTS: Fine-Grained Controllable Speech Synthesis with Explicit Local Duration and Pause Control",
+    "arxiv_id": "2604.21164",
+    "url": "https://arxiv.org/abs/2604.21164",
+    "pdf_url": "https://arxiv.org/pdf/2604.21164.pdf",
+    "year": 2026,
+    "authors": [
+      "Jialong Mai",
+      "Xiaofen Xing",
+      "Xiangmin Xu"
+    ],
+    "category": "cs.SD",
+    "venue": "arXiv"
+  },
+  {
+    "title": "UniSonate: A Unified Model for Speech, Music, and Sound Effect Generation with Text Instructions",
+    "arxiv_id": "2604.22209",
+    "url": "https://arxiv.org/abs/2604.22209",
+    "pdf_url": "https://arxiv.org/pdf/2604.22209.pdf",
+    "year": 2026,
+    "authors": [
+      "Chunyu Qiang",
+      "Xiaopeng Wang",
+      "Kang Yin"
+    ],
+    "category": "eess.AS",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Sparse Autoencoders for Interpretable Emotion Control in Text-to-Speech",
+    "arxiv_id": "2606.01479",
+    "url": "https://arxiv.org/abs/2606.01479",
+    "pdf_url": "https://arxiv.org/pdf/2606.01479.pdf",
+    "year": 2026,
+    "authors": [
+      "Hongfei Du",
+      "Jiacheng Shi",
+      "Sidi Lu"
+    ],
+    "category": "cs.CL",
+    "venue": "arXiv"
+  },
+  {
+    "title": "WavTTS: Towards High-Quality Zero-Shot TTS via Direct Raw Waveform Modeling",
+    "arxiv_id": "2606.03455",
+    "url": "https://arxiv.org/abs/2606.03455",
+    "pdf_url": "https://arxiv.org/pdf/2606.03455.pdf",
+    "year": 2026,
+    "authors": [
+      "Wenxi Chen",
+      "Dongya Jia",
+      "Yushen Chen"
+    ],
+    "category": "eess.AS",
+    "venue": "arXiv"
+  },
+  {
+    "title": "Optimality of FSQ Tokens for Continuous Diffusion for Categorical Data with Application to Text-to-Speech",
+    "arxiv_id": "2606.09962",
+    "url": "https://arxiv.org/abs/2606.09962",
+    "pdf_url": "https://arxiv.org/pdf/2606.09962.pdf",
+    "year": 2026,
+    "authors": [
+      "Vadim Popov",
+      "Wenju Gu",
+      "Tasnima Sadekova"
+    ],
+    "category": "cs.LG",
+    "venue": "arXiv"
+  },
+  {
+    "arxiv_id": "2512.14291",
+    "title": "",
+    "year": 4512,
+    "url": "https://arxiv.org/abs/2512.14291"
+  },
+  {
+    "arxiv_id": "2604.00688",
+    "title": "",
+    "year": 4604,
+    "url": "https://arxiv.org/abs/2604.00688"
+  },
+  {
+    "arxiv_id": "2606.09553",
+    "title": "",
+    "year": 4606,
+    "url": "https://arxiv.org/abs/2606.09553"
+  },
+  {
+    "arxiv_id": "2601.01459",
+    "title": "",
+    "year": 4601,
+    "url": "https://arxiv.org/abs/2601.01459"
+  },
+  {
+    "arxiv_id": "2512.20211",
+    "title": "",
+    "year": 4512,
+    "url": "https://arxiv.org/abs/2512.20211"
+  },
+  {
+    "arxiv_id": "2606.01677",
+    "title": "",
+    "year": 4606,
+    "url": "https://arxiv.org/abs/2606.01677"
+  },
+  {
+    "arxiv_id": "2605.25930",
+    "title": "",
+    "year": 4605,
+    "url": "https://arxiv.org/abs/2605.25930"
+  },
+  {
+    "arxiv_id": "2502.04519",
+    "title": "",
+    "year": 4502,
+    "url": "https://arxiv.org/abs/2502.04519"
+  },
+  {
+    "arxiv_id": "2509.02020",
+    "title": "",
+    "year": 4509,
+    "url": "https://arxiv.org/abs/2509.02020"
+  },
+  {
+    "arxiv_id": "2503.01710",
+    "title": "",
+    "year": 4503,
+    "url": "https://arxiv.org/abs/2503.01710"
+  },
+  {
+    "arxiv_id": "2502.03945",
+    "title": "TTS paper moved from ASR",
+    "year": 4502,
+    "url": "https://arxiv.org/abs/2502.03945"
+  },
+  {
+    "arxiv_id": "2508.04721",
+    "title": "TTS paper moved from ASR",
+    "year": 4508,
+    "url": "https://arxiv.org/abs/2508.04721"
+  }
+]

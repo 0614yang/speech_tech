@@ -1,0 +1,156 @@
+{
+  "batch": 3,
+  "existing_count": 63,
+  "new_count": 37,
+  "target_total": 100,
+  "new_papers": [
+    {
+      "arxiv_id": "2604.18105",
+      "title": "NIM4-ASR: Efficient Robust Real-Time LLM-Based ASR"
+    },
+    {
+      "arxiv_id": "2511.14219",
+      "title": "Listen Like a Teacher: Mitigating Whisper Hallucinations"
+    },
+    {
+      "arxiv_id": "2601.21337",
+      "title": "Qwen3-ASR Technical Report"
+    },
+    {
+      "arxiv_id": "2507.06670",
+      "title": "STARS: Singing Transcription Alignment Style"
+    },
+    {
+      "arxiv_id": "2508.15882",
+      "title": "Beyond Transcription: Mechanistic Interpretability in ASR"
+    },
+    {
+      "arxiv_id": "2509.25878",
+      "title": "Exploring Robustness for Sundanese and Javanese ASR"
+    },
+    {
+      "arxiv_id": "2603.22709",
+      "title": "Who Spoke What When: Conversational ASR with Semantic Metrics"
+    },
+    {
+      "arxiv_id": "2601.06896",
+      "title": "TagSpeech: End-to-End Multi-Speaker ASR and Diarization"
+    },
+    {
+      "arxiv_id": "2511.16046",
+      "title": "Speech-LLM Zero-Shot Joint ASR and Diarization"
+    },
+    {
+      "arxiv_id": "2510.03723",
+      "title": "Adapting DiCoW for End-to-End Multi-Talker ASR"
+    },
+    {
+      "arxiv_id": "2601.19194",
+      "title": "SE-DiCoW: Self-Enrolled Diarization-Conditioned Whisper"
+    },
+    {
+      "arxiv_id": "2508.17863",
+      "title": "Speech Discrete Tokens vs Continuous Features for SpeechLLMs"
+    },
+    {
+      "arxiv_id": "2604.05830",
+      "title": "Demographics-Agnostic Training for Bias Mitigation in ASR"
+    },
+    {
+      "arxiv_id": "2512.16401",
+      "title": "On-Device Continual Adaptation of ASR for Clinical Telephony"
+    },
+    {
+      "arxiv_id": "2602.06602",
+      "title": "Scaling Speech Tokenizers with Diffusion Autoencoders"
+    },
+    {
+      "arxiv_id": "2507.07741",
+      "title": "Code-Switching in End-to-End ASR: Systematic Review"
+    },
+    {
+      "arxiv_id": "2601.04373",
+      "title": "Cross-Lingual ASR Transfer for Low-Resource Indic Languages"
+    },
+    {
+      "arxiv_id": "2605.23235",
+      "title": "Convex Low-resource Accent-Robust Language Detection in ASR"
+    },
+    {
+      "arxiv_id": "2606.05846",
+      "title": "Generalizing Code-Switching ASR to Unseen Language Pairs"
+    },
+    {
+      "arxiv_id": "2509.24310",
+      "title": "Code-switching Speech Recognition Under the Lens"
+    },
+    {
+      "arxiv_id": "2509.24613",
+      "title": "Hierarchical Evaluation for Korean-English Code-Switching ASR"
+    },
+    {
+      "arxiv_id": "2509.02523",
+      "title": "Flavors of Moonshine: Tiny Specialized ASR for Edge"
+    },
+    {
+      "arxiv_id": "2502.01649",
+      "title": "Safeguarding Privacy in Edge Speech Understanding"
+    },
+    {
+      "arxiv_id": "2509.05488",
+      "title": "MambaLite-Micro: Memory-Optimized Mamba on MCUs"
+    },
+    {
+      "arxiv_id": "2510.07037",
+      "title": "Beyond Monolingual Assumptions: CS Survey in LLM Era"
+    },
+    {
+      "arxiv_id": "2409.06656",
+      "title": "Sortformer: Seamless Integration of Diarization and ASR"
+    },
+    {
+      "arxiv_id": "2507.18446",
+      "title": "Streaming Sortformer: Online Speaker Diarization"
+    },
+    {
+      "arxiv_id": "2510.03630",
+      "title": "Scaling Multi-Talker ASR with Speaker-Agnostic Activity"
+    },
+    {
+      "arxiv_id": "2505.23036",
+      "title": "AISHELL-5: Multi-Channel Multi-Speaker Dataset for ASR"
+    },
+    {
+      "arxiv_id": "2501.17304",
+      "title": "NOTSOFAR-I Challenge: Distant Meeting Transcription"
+    },
+    {
+      "arxiv_id": "2403.06387",
+      "title": "Decoupling Frontend Enhancement and Backend ASR"
+    },
+    {
+      "arxiv_id": "2408.08739",
+      "title": "ASVspoof 5: Crowdsourced Speech Data and Deepfakes"
+    },
+    {
+      "arxiv_id": "2405.21060",
+      "title": "Transformers are SSMs: Generalized Models and Algorithms"
+    },
+    {
+      "arxiv_id": "2407.10759",
+      "title": "Qwen2-Audio Technical Report"
+    },
+    {
+      "arxiv_id": "2503.20215",
+      "title": "Qwen2.5-Omni Technical Report"
+    },
+    {
+      "arxiv_id": "2508.20474",
+      "title": "Unifying Diarization, Separation and ASR with Multi-Speaker Encoder"
+    },
+    {
+      "arxiv_id": "2506.02339",
+      "title": "Enhancing Lyrics Transcription on Music Mixtures"
+    }
+  ]
+}

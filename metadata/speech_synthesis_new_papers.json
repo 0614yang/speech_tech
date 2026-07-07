@@ -1,0 +1,216 @@
+{
+  "batch": "tts_to_100",
+  "existing_count": 31,
+  "new_count": 52,
+  "target_total": 100,
+  "new_papers": [
+    {
+      "arxiv_id": "2603.08574",
+      "title": "RNDVoC: Scalable Neural Vocoder from Range-Null Space"
+    },
+    {
+      "arxiv_id": "2206.04658",
+      "title": "BigVGAN: Universal Neural Vocoder with Large-Scale Training"
+    },
+    {
+      "arxiv_id": "2010.05646",
+      "title": "HiFi-GAN: Generative Adversarial Networks for Speech Synthesis"
+    },
+    {
+      "arxiv_id": "2401.08281",
+      "title": "Vocos: High-Quality Neural Vocoder"
+    },
+    {
+      "arxiv_id": "2403.16973",
+      "title": "VoiceCraft: Zero-Shot Speech Editing and TTS in the Wild"
+    },
+    {
+      "arxiv_id": "2303.03926",
+      "title": "VALL-E X: Speak Foreign Languages with Your Own Voice"
+    },
+    {
+      "arxiv_id": "2406.07855",
+      "title": "VALL-E R: Robust and Efficient Zero-Shot TTS"
+    },
+    {
+      "arxiv_id": "2312.01479",
+      "title": "OpenVoice: Versatile Instant Voice Cloning"
+    },
+    {
+      "arxiv_id": "2406.04904",
+      "title": "XTTS: Massively Multilingual Zero-Shot TTS"
+    },
+    {
+      "arxiv_id": "2506.01020",
+      "title": "DS-TTS: Zero-Shot Speaker Style Adaptation"
+    },
+    {
+      "arxiv_id": "2502.07562",
+      "title": "Lorp-TTS: Low-Rank Personalized TTS"
+    },
+    {
+      "arxiv_id": "2604.11552",
+      "title": "MimicLM: Zero-Shot Voice Imitation via AR Modeling"
+    },
+    {
+      "arxiv_id": "2509.16010",
+      "title": "Fed-PISA: Federated Voice Cloning"
+    },
+    {
+      "arxiv_id": "2509.19883",
+      "title": "CoMelSinger: Discrete Token-Based Zero-Shot Singing Synthesis"
+    },
+    {
+      "arxiv_id": "2602.08233",
+      "title": "Expressive Multi-Singer Synthesis via Timbre Control"
+    },
+    {
+      "arxiv_id": "2602.19976",
+      "title": "SongEcho: Cover Song Generation"
+    },
+    {
+      "arxiv_id": "2601.13910",
+      "title": "Synthetic Singers: Review of DL Singing Voice Synthesis"
+    },
+    {
+      "arxiv_id": "2505.10793",
+      "title": "SongEval: Benchmark for Song Aesthetics"
+    },
+    {
+      "arxiv_id": "2409.15977",
+      "title": "TCSinger/StyleSinger: Zero-Shot Singing Voice Synthesis"
+    },
+    {
+      "arxiv_id": "2505.14910",
+      "title": "TCSinger 2: Customizable Multilingual Zero-Shot SVS"
+    },
+    {
+      "arxiv_id": "2504.19062",
+      "title": "Versatile Framework for Song Generation"
+    },
+    {
+      "arxiv_id": "2505.01263",
+      "title": "FlowDubber: Movie Dubbing with LLM and Flow Matching"
+    },
+    {
+      "arxiv_id": "2509.26514",
+      "title": "Operationalist Framework for Controllable TTS with LLMs"
+    },
+    {
+      "arxiv_id": "2606.09962",
+      "title": "FSQ Tokens for Continuous Diffusion in TTS"
+    },
+    {
+      "arxiv_id": "2508.19098",
+      "title": "CLEAR: Continuous Latent AR for Low-latency TTS"
+    },
+    {
+      "arxiv_id": "2410.00037",
+      "title": "Moshi: Speech-Text Foundation Model for Real-Time Dialogue"
+    },
+    {
+      "arxiv_id": "2402.05755",
+      "title": "Spirit LM: Interleaved Spoken and Written Language Model"
+    },
+    {
+      "arxiv_id": "2402.12786",
+      "title": "Paralinguistics-Enhanced LLM for Spoken Dialogue"
+    },
+    {
+      "arxiv_id": "2504.18425",
+      "title": "Kimi-Audio Technical Report"
+    },
+    {
+      "arxiv_id": "2505.07916",
+      "title": "Minimax-Speech: Intrinsic Zero-Shot TTS"
+    },
+    {
+      "arxiv_id": "2503.08638",
+      "title": "Yue: Open Foundation Models for Long-Form Music Generation"
+    },
+    {
+      "arxiv_id": "2402.01831",
+      "title": "Audio Flamingo: Audio Language Model with Few-Shot Learning"
+    },
+    {
+      "arxiv_id": "2511.07099",
+      "title": "E2E-VGuard: Adversarial Prevention for LLM-based TTS"
+    },
+    {
+      "arxiv_id": "2601.22556",
+      "title": "Generative Speech Watermarking via Parameter Injection"
+    },
+    {
+      "arxiv_id": "2602.00443",
+      "title": "RVCBench: Robustness of Voice Cloning Across Models"
+    },
+    {
+      "arxiv_id": "2508.16843",
+      "title": "Survey of Threats Against Voice Authentication"
+    },
+    {
+      "arxiv_id": "2509.04345",
+      "title": "AUDETER: Deepfake Audio Detection"
+    },
+    {
+      "arxiv_id": "2605.26136",
+      "title": "Eroding Trust: Human Audio Deepfake Perception"
+    },
+    {
+      "arxiv_id": "2606.01479",
+      "title": "Sparse Autoencoders for Emotion Control in TTS"
+    },
+    {
+      "arxiv_id": "2509.06926",
+      "title": "Continuous Audio Language Models"
+    },
+    {
+      "arxiv_id": "2508.15882",
+      "title": "Beyond Transcription: Mechanistic Interpretability"
+    },
+    {
+      "arxiv_id": "2502.11094",
+      "title": "SyncSpeech: Low-Latency Dual-Stream TTS"
+    },
+    {
+      "arxiv_id": "2412.08237",
+      "title": "TouchTTS: Embarrassingly Simple TTS Framework"
+    },
+    {
+      "arxiv_id": "2410.21951",
+      "title": "Fast AR Speech Synthesis via Speculative Decoding"
+    },
+    {
+      "arxiv_id": "2505.17589",
+      "title": "CosyVoice 3: In-the-Wild Speech Generation"
+    },
+    {
+      "arxiv_id": "2402.08093",
+      "title": "BASE TTS: Billion-Parameter TTS on 100K Hours"
+    },
+    {
+      "arxiv_id": "2406.05551",
+      "title": "Autoregressive Diffusion Transformer for TTS"
+    },
+    {
+      "arxiv_id": "2407.08551",
+      "title": "Autoregressive Speech Synthesis without Vector Quantization"
+    },
+    {
+      "arxiv_id": "2502.05512",
+      "title": "IndexTTS: Industrial Controllable Zero-Shot TTS"
+    },
+    {
+      "arxiv_id": "2512.13251",
+      "title": "DisCo-Speech: Controllable Zero-Shot with Disentangled Codec"
+    },
+    {
+      "arxiv_id": "2507.16632",
+      "title": "GSV: Generative Speech Vocoder"
+    },
+    {
+      "arxiv_id": "2604.18105",
+      "title": "NIM4-ASR (包含TTS部分)"
+    }
+  ]
+}

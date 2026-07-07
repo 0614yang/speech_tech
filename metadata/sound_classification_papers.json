@@ -1,0 +1,502 @@
+[
+  {
+    "arxiv_id": "2104.01778",
+    "title": "AST: Audio Spectrogram Transformer",
+    "year": 2021
+  },
+  {
+    "arxiv_id": "2212.09058",
+    "title": "BEATs: Audio Pre-Training with Acoustic Tokenizers",
+    "year": 2022
+  },
+  {
+    "arxiv_id": "2110.05069",
+    "title": "PaSST: Patchout Fast Spectrogram Transformer",
+    "year": 2021
+  },
+  {
+    "arxiv_id": "2110.09784",
+    "title": "SSAST: Self-Supervised Audio Spectrogram Transformer",
+    "year": 2021
+  },
+  {
+    "arxiv_id": "2202.00874",
+    "title": "HTS-AT: Hierarchical Token-Semantic Audio Transformer",
+    "year": 2022
+  },
+  {
+    "arxiv_id": "2210.03751",
+    "title": "Masked Modeling Duo: Universal Audio Pre-training Framework",
+    "year": 2022
+  },
+  {
+    "arxiv_id": "2203.16691",
+    "title": "MAE-AST: Masked Autoencoding Audio Spectrogram Transformer",
+    "year": 2022
+  },
+  {
+    "arxiv_id": "2207.06481",
+    "title": "Masked Autoencoders That Listen (Audio-MAE)",
+    "year": 2022
+  },
+  {
+    "arxiv_id": "2305.14032",
+    "title": "Patch-mix Contrastive Learning with AST on Respiratory Sound Classification",
+    "year": 2023
+  },
+  {
+    "arxiv_id": "2401.03497",
+    "title": "EAT: Self-Supervised Pre-Training with Efficient Audio Transformer",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2406.06992",
+    "title": "Scaling Up Masked Audio Encoder Learning for General Audio Classification",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2506.18843",
+    "title": "USAD: Universal Speech and Audio Representation via Distillation",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2506.00934",
+    "title": "GRAM: General-Purpose Audio Representation Models for Real-World Sound Scenes",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2506.12222",
+    "title": "SSLAM: Enhancing Self-Supervised Models with Audio Mixtures",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2605.14231",
+    "title": "AudioMosaic: Contrastive Masked Audio Representation Learning",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2602.16305",
+    "title": "BAT: Better Audio Transformer Guided by Convex Gated Probing",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2601.21612",
+    "title": "Representation-Regularized Convolutional Audio Transformer",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2510.25955",
+    "title": "SPEAR: A Unified SSL Framework for Speech and Audio Representations",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2511.16757",
+    "title": "Revisiting Audio-Language Pretraining for General-Purpose Audio Representation",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2606.14791",
+    "title": "AudioPG: Audio Learning with Synthetic Pre-training via Procedural Generation",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2507.02666",
+    "title": "ASDA: Audio Spectrogram Differential Attention",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2509.24793",
+    "title": "Sparse Autoencoders Make Audio Foundation Models More Interpretable",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2601.20867",
+    "title": "SEPT: Generalizable Prompt Tuning for Audio-Language Models",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.17160",
+    "title": "Transductive Zero-Shot Audio Classification with Audio-Language Models",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2504.01690",
+    "title": "Token Pruning in Audio Transformers",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2504.08801",
+    "title": "Learnable Multi-Scale Wavelet Transformer",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2204.12076",
+    "title": "ATST: Audio Representation Learning with Teacher-Student Transformer",
+    "year": 2022
+  },
+  {
+    "arxiv_id": "2403.02522",
+    "title": "HeAR: Health Acoustic Representations",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2606.09966",
+    "title": "RespiraMFM: Multimodal Foundation Model for Respiratory Disease Identification",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2505.11831",
+    "title": "SSAMBA: Self-Supervised Mamba for Audio",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2507.16343",
+    "title": "Open-Vocabulary Sound Event Detection with Multi-Modal Queries",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2509.18603",
+    "title": "SynSonic: Augmenting Sound Event Detection via Text-to-Audio Diffusion",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2507.12042",
+    "title": "Stereo SELD with Onscreen/Offscreen Classification",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2507.04845",
+    "title": "Spatial and Semantic Embedding for Stereo SELD",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2506.13455",
+    "title": "Stereo SELD based on PSELDnet and BiMamba",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2407.09021",
+    "title": "ResNet-Conformers for SELD and Distance Estimation",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2407.03657",
+    "title": "UCIL: Unsupervised Class Incremental Learning for SED",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2407.03654",
+    "title": "Mixstyle based Domain Generalization for SED",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2401.17129",
+    "title": "Enhanced SELD in Real 360-Degree Audio-Visual Soundscapes",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2504.02988",
+    "title": "Generating Diverse AV 360 Soundscapes for SELD",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2507.03661",
+    "title": "Continual Learning for Sound Source Localization",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2409.05034",
+    "title": "TF-Mamba: Time-Frequency Network for Sound Source Localization",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2505.14031",
+    "title": "Does It Work? A Fine-Grained Bioacoustics Case Study",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2505.18726",
+    "title": "Audio Geolocation: A Natural Sounds Benchmark",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2412.03771",
+    "title": "Embedding-Space Diffusion for Zero-Shot Environmental Sound Classification",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2509.19676",
+    "title": "Simple Test Time Scaling For Audio Classification",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2505.19203",
+    "title": "EnvSDD: Benchmarking Environmental Sound Deepfake Detection",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2411.07186",
+    "title": "NatureLM-audio: An Audio-Language Foundation Model for Bioacoustics",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2604.24096",
+    "title": "Meta-Ensemble Learning for Respiratory Sound Classification",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2604.19300",
+    "title": "HalluAudio: Benchmark for Hallucination Detection in LALMs",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2409.09213",
+    "title": "ReCLAP: Improving Zero-Shot Audio Classification by Describing Sounds",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2506.10423",
+    "title": "PAL: Probing Audio Encoders via LLMs",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2505.19598",
+    "title": "Evaluating Robustness of Large Audio Language Models to Audio Injection",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2603.27667",
+    "title": "EvA: Evidence-First Audio Understanding Paradigm for LALMs",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2504.01155",
+    "title": "FineLAP: Taming Heterogeneous Supervision for Fine-Grained Audio Classification",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2407.10759",
+    "title": "Qwen2-Audio: Advancing Universal Audio Understanding",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2311.07919",
+    "title": "Qwen-Audio: Advancing Universal Audio Understanding via ALM",
+    "year": 2023
+  },
+  {
+    "arxiv_id": "2505.15957",
+    "title": "Towards Holistic Evaluation of Large Audio-Language Models",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2501.15177",
+    "title": "Audio-Language Models for Audio-Centric Tasks: A Survey",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2409.19168",
+    "title": "MMAU: Massive Multi-Task Audio Understanding Benchmark",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2505.13032",
+    "title": "MMAR: Challenging Benchmark for Deep Reasoning in Audio",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2604.10905",
+    "title": "Audio Flamingo Next: Next-Generation Open Audio-Language Models",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2602.04683",
+    "title": "UniAudio 2.0: Unified Audio Language Model with Text-Aligned Factorization",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2010.00475",
+    "title": "FSD50K: An Open Dataset of Human-Labeled Sound Events",
+    "year": 2020
+  },
+  {
+    "arxiv_id": "2303.17395",
+    "title": "WavCaps: A ChatGPT-Assisted Weakly-Labelled Audio Captioning Dataset",
+    "year": 2023
+  },
+  {
+    "arxiv_id": "2312.14005",
+    "title": "On the Choice of Optimal Temporal Support for Audio Classification",
+    "year": 2023
+  },
+  {
+    "arxiv_id": "2302.14314",
+    "title": "Adapter Incremental Continual Learning of Efficient Audio Spectrogram Transformers",
+    "year": 2023
+  },
+  {
+    "arxiv_id": "2312.03694",
+    "title": "Parameter-Efficient Transfer Learning of Audio Spectrogram Transformers",
+    "year": 2023
+  },
+  {
+    "arxiv_id": "2410.02056",
+    "title": "Synthio: Augmenting Small-Scale Audio Classification with Synthetic Data",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2403.17864",
+    "title": "Synthesizing Soundscapes for Environmental Sound Classification",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2406.03272",
+    "title": "Multi-Microphone Speech Emotion Recognition using HTS-AT",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2404.10989",
+    "title": "FairSSD: Understanding Bias in Synthetic Speech Detectors",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2606.16612",
+    "title": "Beyond Artifacts: Generalizable Synthetic Song Detection",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.08663",
+    "title": "Probing Token Spaces in AI-Generated Music Detection",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.24885",
+    "title": "Sonus Health: Calibrated Heart-Murmur Detection from Veterinary Auscultation",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.24813",
+    "title": "Underwater Radiated Noise from Submerged Electric Vehicles",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.18985",
+    "title": "SingFox: A Multi-Lingual Singfake Detection Corpus",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2403.06856",
+    "title": "Concurrent Speaker Detection: A Multi-Microphone Transformer Approach",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2503.22088",
+    "title": "Baseline Systems for Spatial Semantic Segmentation of Sound Scenes",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2506.10676",
+    "title": "Description and Discussion on DCASE2025 Task 4",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2601.22504",
+    "title": "CLASS-AWARE PERMUTATION-INVARIANT SDR for Sound Scene Segmentation",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2401.02122",
+    "title": "Parameter-Efficient Transfer Learning Approaches for Audio",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2106.13043",
+    "title": "AudioCLIP: Extending CLIP to Image, Text and Audio",
+    "year": 2021
+  },
+  {
+    "arxiv_id": "2211.06687",
+    "title": "CLAP: Learning Audio Concepts from Natural Language Supervision",
+    "year": 2022
+  },
+  {
+    "arxiv_id": "2202.03555",
+    "title": "data2vec: A General Framework for Self-Supervised Learning",
+    "year": 2022
+  },
+  {
+    "arxiv_id": "2409.19132",
+    "title": "From Vision to Audio and Beyond: A Unified Model for AV Representation",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2403.14168",
+    "title": "M3AV: A Multimodal, Multigenre, Multipurpose Audio-Visual Dataset",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2309.00916",
+    "title": "BLSP: Bootstrapping Language-Speech Pre-training",
+    "year": 2023
+  },
+  {
+    "arxiv_id": "2305.16107",
+    "title": "Viola: Unified Codec Language Models for Speech Recognition, Synthesis, and Translation",
+    "year": 2023
+  },
+  {
+    "arxiv_id": "2506.01111",
+    "title": "FusionAudio-1.2M: Fine-Grained Audio Captioning with Multimodal Fusion",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2504.13181",
+    "title": "Perception Encoder: The Best Visual Embeddings",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2509.15899",
+    "title": "Sound Separation and Classification",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "1912.10211",
+    "title": "PANNs: Large-Scale Pretrained Audio Neural Networks for General-Purpose Audio Representation",
+    "year": 2019
+  },
+  {
+    "arxiv_id": "2401.04154",
+    "title": "Efficient Selective Audio Masked Multimodal Bottleneck Transformer for Audio-Video Classification",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2408.13201",
+    "title": "External Attention Vision Transformer for Audio Classification",
+    "year": 2024
+  },
+  {
+    "arxiv_id": "2502.16914",
+    "title": "Heart-ENsemble-based Assessment Using CNN and Transformer on Heart Sounds",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2505.23782",
+    "title": "4,500 Seconds: Small Data Training Approaches for Deep UAV Audio Classification",
+    "year": 2025
+  },
+  {
+    "arxiv_id": "2110.08862",
+    "title": "Deep Learning Based EDM Subgenre Classification using Mel-Spectrogram and Tempogram Features",
+    "year": 2021
+  },
+  {
+    "arxiv_id": "2108.11446",
+    "title": "BYOL-A: Self-Supervised Audio Representation Learning",
+    "year": 2021
+  },
+  {
+    "arxiv_id": "2201.02446",
+    "title": "Wav2CLIP: Learning Unified Audio-Visual Representations",
+    "year": 2022
+  }
+]
